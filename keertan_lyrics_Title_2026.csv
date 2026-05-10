@@ -1,0 +1,2440 @@
+﻿id,keertan_code,keertan_title,keertan_number,book_id,madhuri_id,page_number,is_active
+1,PRM_SAD_001,"As Ras Mahn, Mohi Sadguru Bori",1,1,1,1,1
+2,PRM_SAD_002,Are Man! Sun Guru Tatva Vichar,2,1,1,1,1
+3,PRM_SAD_003,"Jayati Jai, Jai Sadguru Maharaj",3,1,1,2,1
+4,PRM_SAD_004,"Jaun Guru, Charan Kamal Balihar",4,1,1,2,1
+5,PRM_SAD_005,Bali Shri Gurudev Kripal Ki,5,1,1,2,1
+6,PRM_SAD_006,Hamaro Aiso Hai Rakhvar,6,1,1,3,1
+7,PRM_AAR_001,"Aarti Aarti Haari Ki, Ki Vrindavan Bihari Ki",1,1,2,4,1
+8,PRM_AAR_002,"Aarti Preetam, Pyari Ki, Ki Banvari, Nathwari Ki",2,1,2,5,1
+9,PRM_AAR_003,"Aarti Bhanudulari Ki, Ki Shri Barsane Vari Ki",3,1,2,7,1
+10,PRM_SID_001,Achambho Ik Dekhyo Braj Mahin,1,1,3,9,1
+11,PRM_SID_002,Anjan Mudh Man Maan Re,2,1,3,9,1
+12,PRM_SID_003,Anokho Lakhyon Jagat Vyavhar,3,1,3,10,1
+13,PRM_SID_004,Anokho Hari Tumharo Khilvar,4,1,3,10,1
+14,PRM_SID_005,Amolak Ratan Milat Binu Mol,5,1,3,11,1
+15,PRM_SID_006,Are Man! Abahun Baat Le Maan,6,1,3,11,1
+16,PRM_SID_007,Are Man! Avasar Beetyo Jaat,7,1,3,11,1
+17,PRM_SID_008,Are Man! As Trishna Balwan,8,1,3,12,1
+18,PRM_SID_009,Are Man! Ihai Saar Sansar,9,1,3,12,1
+19,PRM_SID_010,Are Man! Ubhay Roop Jag Jaan,10,1,3,13,1
+20,PRM_SID_011,Are Man! Kahe Karat Guman,11,1,3,13,1
+21,PRM_SID_012,Are Man! Char Dina Ki Baat,12,1,3,14,1
+22,PRM_SID_013,Are Man! Tu Nij Swarath Sadh,13,1,3,14,1
+23,PRM_SID_014,Are Man! Tu Mero Mat Maan,14,1,3,14,1
+24,PRM_SID_015,Are Man! Manmohan Man Lay,15,1,3,15,1
+25,PRM_SID_016,Are Man! Moorakh Nipat Ganvar,16,1,3,15,1
+26,PRM_SID_017,Are Man! Yah Aiso Jag Jaan,17,1,3,16,1
+27,PRM_SID_018,Are Man! Yah Jag Ek Saray,18,1,3,16,1
+28,PRM_SID_019,Are Man! Yah Jeevan Din Char,19,1,3,17,1
+29,PRM_SID_020,Are Man! Yah Sansar Asar,20,1,3,17,1
+30,PRM_SID_021,Are Man! Sun Ik Atpat Baat,21,1,3,17,1
+31,PRM_SID_022,Are Man! Sun Upanishad Vichar,22,1,3,18,1
+32,PRM_SID_023,Are Man! Sun Sudhi Si Baat,23,1,3,18,1
+33,PRM_SID_024,"Are Man! Hari, Harijan Nahin Doy",24,1,3,19,1
+34,PRM_SID_025,Are Man! Haun Manat Haun Har,25,1,3,19,1
+35,PRM_SID_026,Are Man! Swarath Ko Sansar,26,1,3,19,1
+36,PRM_SID_027,Avadh Ke Ram Bane Braj Shyam,27,1,3,20,1
+37,PRM_SID_028,Aju Man! Dekhahun Shakti Tihar,28,1,3,20,1
+38,PRM_SID_029,O Man! Murakh Ab Chet Re,29,1,3,21,1
+39,PRM_SID_030,Kabai Hari Haun Paihaun Brajvas,30,1,3,21,1
+40,PRM_SID_031,Karahu Budhjan Man Mahin Vichar,31,1,3,22,1
+41,PRM_SID_032,Karo Jani Man! Manmani Kaam,32,1,3,22,1
+42,PRM_SID_033,Kahat Ham Khari Khari Kachhu Baat,33,1,3,22,1
+43,PRM_SID_034,Ko Kah Radhe Sam Giridhari,34,1,3,23,1
+44,PRM_SID_035,Gaye Sab Paramhans Bauray,35,1,3,23,1
+45,PRM_SID_036,Gayo Braj Mahin Brahm Bauray,36,1,3,24,1
+46,PRM_SID_037,Gaho Re Man! Shyam Charan Sharanai,37,1,3,24,1
+47,PRM_SID_038,Chapal Chit! Kat It Ut Bhatkat,38,1,3,25,1
+48,PRM_SID_039,Chali Haun Dulhini Bani Sasurar,39,1,3,25,1
+49,PRM_SID_040,Chalu Prem Nagar Ki Gail Re,40,1,3,25,1
+50,PRM_SID_041,Chalo Man! Gahavar Kunj Latan,41,1,3,26,1
+51,PRM_SID_042,Chhandi De Man! Adbangi Reeti,42,1,3,26,1
+52,PRM_SID_043,Chhandu Man! Thagini Maya Aas,43,1,3,27,1
+53,PRM_SID_044,Chhandu Man! Sanak Tanak Sunu Baat,44,1,3,27,1
+54,PRM_SID_045,Chhandu Man! Jag Mrigjal Ki Aas,45,1,3,28,1
+55,PRM_SID_046,Jag Gorakhdhanda Jaan Re,46,1,3,28,1
+56,PRM_SID_047,Jagat Ki Badi Anokhi Baat,47,1,3,28,1
+57,PRM_SID_048,Jaun Brajnarin Ki Balihar,48,1,3,29,1
+58,PRM_SID_049,Jeev Jad De Jadta Ab Chhod,49,1,3,29,1
+59,PRM_SID_050,Jauhari Banyo Sakal Sansar,50,1,3,30,1
+60,PRM_SID_051,Tajo Re Man! Un Santan Ko Sang,51,1,3,30,1
+61,PRM_SID_052,Tajo Re Man! Chhanbhangur Vairag,52,1,3,31,1
+62,PRM_SID_053,Tan Yauvan Dhan Din Char Re,53,1,3,31,1
+63,PRM_SID_054,Tumahin Taji Nahin Chahiye Golok,54,1,3,31,1
+64,PRM_SID_055,Tu Man! Manmani Tyag Re,55,1,3,32,1
+65,PRM_SID_056,Tori Diy Trin Sam Jag Ko Nat,56,1,3,32,1
+66,PRM_SID_057,Dehu Hari! Yah Jhagado Nipatay,57,1,3,33,1
+67,PRM_SID_058,Dhanya Soi Joi Swarath Pahichan,58,1,3,33,1
+68,PRM_SID_059,Dharo Man! Gaur Charan Ko Dhyan,59,1,3,33,1
+69,PRM_SID_060,Nath! Mam Tum Hi Son Sab Naat,60,1,3,34,1
+70,PRM_SID_061,Nath Sab Ahai Tiharei Hath,61,1,3,34,1
+71,PRM_SID_062,Pado Sakhi! Nem Prem Jhagado,62,1,3,35,1
+72,PRM_SID_063,Piy Mol Amolak Lijiye,63,1,3,35,1
+73,PRM_SID_064,Prandhan Jivan Kunj Bihari,64,1,3,36,1
+74,PRM_SID_065,Preeti Ki Reeti Na Sakhi Sab Jaan,65,1,3,36,1
+75,PRM_SID_066,Preeti Sakhi Kako Kahat Batay,66,1,3,36,1
+76,PRM_SID_067,"Kaam Prem Na, Prem Kaam Na",67,1,3,37,1
+77,PRM_SID_068,Brahm Tum Kehi Bal Par Itarat,68,1,3,37,1
+78,PRM_SID_069,Bhajo Man! Nishidin Nandkumar,69,1,3,38,1
+79,PRM_SID_070,Bhajo Re Man! Nishidin Nandkishor,70,1,3,38,1
+80,PRM_SID_071,Man! Ik Din Aisa Ayega,71,1,3,39,1
+81,PRM_SID_072,Man! Kahe Karat Guman Re,72,1,3,39,1
+82,PRM_SID_073,Man! Kyon Nahin Hari Gun Ga Raha,73,1,3,40,1
+83,PRM_SID_074,Man! Tu Kahe Hath Pakaryo,74,1,3,40,1
+84,PRM_SID_075,Maai Ri Main To! Aju Pari Nidhi Paai,75,1,3,40,1
+85,PRM_SID_076,Maan Man! Chhandu Maan Apman,76,1,3,41,1
+86,PRM_SID_077,Milat Nahin Nar Tanu Barambar,77,1,3,41,1
+87,PRM_SID_078,Mudh Man! Gudh Tatva Yah Jaan,78,1,3,42,1
+88,PRM_SID_079,Mero Man Gaur Charan Anuragyo,79,1,3,42,1
+89,PRM_SID_080,Mohi Manmohan Manbhay Re,80,1,3,43,1
+90,PRM_SID_081,Yah Jag Semar Ka Phool Re,81,1,3,43,1
+91,PRM_SID_082,Yah Jori Neeki Jaan Re,82,1,3,43,1
+92,PRM_SID_083,Yah Maya Thagini Jaan Re,83,1,3,44,1
+93,PRM_SID_084,Yehi Jag Ki Asha Chhod Re,84,1,3,44,1
+94,PRM_SID_085,Yehi Jag Mrigjal Jyon Jaan Re,85,1,3,45,1
+95,PRM_SID_086,Ratu Nishidin Radhe Naam Re,86,1,3,45,1
+96,PRM_SID_087,Rato Re Man! Chhin Chhin Radhe Naam,87,1,3,45,1
+97,PRM_SID_088,Rato Re Man! Chhin Chhin Shyama Shyam,88,1,3,46,1
+98,PRM_SID_089,Rasik Jan Gaye Phori Sir Haar,89,1,3,46,1
+99,PRM_SID_090,Rahu Shri Barsane Gaam Re,90,1,3,47,1
+100,PRM_SID_091,Raho Re Man Gaur Charan Lav Laai,91,1,3,47,1
+101,PRM_SID_092,Rain Din Jhagrat Nainan Pran,92,1,3,47,1
+102,PRM_SID_093,Lakhyo Jag Ik Acharaj Ki Baat,93,1,3,48,1
+103,PRM_SID_094,Lakhyom Main Ik Acharaj Brajdham,94,1,3,48,1
+104,PRM_SID_095,Lakhyom Main Ik Acharaj Sansar,95,1,3,49,1
+105,PRM_SID_096,Lagati Sakhi Ab Sasurari Piyari,96,1,3,49,1
+106,PRM_SID_097,Lage Nahin Sage Tor Bhagwan,97,1,3,49,1
+107,PRM_SID_098,Lal Sam Lalahim Nithur Kripal,98,1,3,50,1
+108,PRM_SID_099,Shyam! Ab Tumahim Maan Lo Haar,99,1,3,50,1
+109,PRM_SID_100,Shyam Tan Bhale Bhaye Ghanshyam,100,1,3,51,1
+110,PRM_SID_101,Shyama Shyam Sharan Gahu Re Man,101,1,3,51,1
+111,PRM_SID_102,Shri Radherani Prem Tatva Ki Saar,102,1,3,51,1
+112,PRM_SID_103,Sant Jan Barah Maas Basant,103,1,3,52,1
+113,PRM_SID_104,Sakhi Kou Ek Baat Samujhay,104,1,3,52,1
+114,PRM_SID_105,Sakhi Man Maram Na Jaane Koya,105,1,3,53,1
+115,PRM_SID_106,Sakhi Mohi Preeti Reeti Samujhay,106,1,3,53,1
+116,PRM_SID_107,Sakhi Mohi Samujhavahu Yah Baat,107,1,3,53,1
+117,PRM_SID_108,Sakhi Yah Kaiso Hai Brajdham,108,1,3,54,1
+118,PRM_SID_109,Sakhi Sunu Ik Kautuk Ki Baat,109,1,3,54,1
+119,PRM_SID_110,Sakhi Sunu Prem Nem Dou Bhaay,110,1,3,55,1
+120,PRM_SID_111,Sada Son Soi Dulahini Jaag,111,1,3,55,1
+121,PRM_SID_112,Sant Gati Man Budhi Nahin Samat,112,1,3,56,1
+122,PRM_SID_113,Sab Jhutho Jag Vyavahar Re,113,1,3,56,1
+123,PRM_SID_114,Sun Lakh Taka Ki Baat Re,114,1,3,56,1
+124,PRM_SID_115,Sune Ham Samdarshi Bhagwan,115,1,3,57,1
+125,PRM_SID_116,Suno Man Ik Anhoni Baat,116,1,3,57,1
+126,PRM_SID_117,Suno Man! Ek Anokhi Baat,117,1,3,58,1
+127,PRM_SID_118,Suno Man Ek Kaam Ki Baat,118,1,3,58,1
+128,PRM_SID_119,Suno Man! Yah Anany Ki Reet,119,1,3,59,1
+129,PRM_SID_120,Suno Man! Yah Aiso Sansar,120,1,3,59,1
+130,PRM_SID_121,Suno Man! Yah Vedan Ko Saar,121,1,3,59,1
+131,PRM_SID_122,Suno Man! Yah Svarup Sansar,122,1,3,60,1
+132,PRM_SID_123,Suno Man! Shruti Siddhant Vichar,123,1,3,60,1
+133,PRM_SID_124,Suno Man! Sabai Shrutin Ko Saar,124,1,3,61,1
+134,PRM_SID_125,Suno Man! Sukh Dukh Nahin Sansar,125,1,3,61,1
+135,PRM_SID_126,Suno Sab Ek Ansuni Baat,126,1,3,61,1
+136,PRM_SID_127,Suno Sab Jeev Hamari Baat,127,1,3,62,1
+137,PRM_SID_128,Suno Hari! Khari Khari Ab Baat,128,1,3,62,1
+138,PRM_SID_129,Soch Man! Shyam Milan Ki Baat,129,1,3,63,1
+139,PRM_SID_130,Ham Chakar Un Braj Narin Ke,130,1,3,63,1
+140,PRM_SID_131,Ham Darahun Dar Te Na Darein,131,1,3,64,1
+141,PRM_SID_132,Ham Bhukhe Braj Ki Gari Ke,132,1,3,64,1
+142,PRM_SID_133,Hamare Man Bhaain Bhanulali,133,1,3,64,1
+143,PRM_SID_134,"Hamare, Man Bhayo Brajdham",134,1,3,65,1
+144,PRM_SID_135,Hamein To Ali Lali Son Kaam,135,1,3,65,1
+145,PRM_SID_136,Hamein To Ek Shyam Son Kaam,136,1,3,66,1
+146,PRM_SID_137,Hamein To Milyo Ratan Anmol,137,1,3,66,1
+147,PRM_SID_138,Hamein Nahin Kahun So Kachhu Kaam,138,1,3,66,1
+148,PRM_SID_139,Hari Bin Bigari Nahin Bane,139,1,3,67,1
+149,PRM_SID_140,Hriday Tu Kulish Kathor Lakhat,140,1,3,67,1
+150,PRM_SID_141,Hriday Tu Mori Sikhavani Maan,141,1,3,68,1
+151,PRM_SID_142,Hoti Jag Ik Anhoni Baat,142,1,3,68,1
+152,PRM_DAI_001,Agati Ke Gati Tum Deendayal,1,1,4,69,1
+153,PRM_DAI_002,"Apani Or Tuk Hero Ri, Kishori Radhe",2,1,4,69,1
+154,PRM_DAI_003,Asharan Sharan Sharan Tav Ayo,3,1,4,70,1
+155,PRM_DAI_004,Aho Piy! Jab Tumhari Bani Jaihaun,4,1,4,71,1
+156,PRM_DAI_005,Aho Hari! Ab To Sahyo Na Jay,5,1,4,71,1
+157,PRM_DAI_006,Aho Hari! Ab Haum Gayon Aghay,6,1,4,71,1
+158,PRM_DAI_007,Aho Hari! Ohu Din Kab Aihain,7,1,4,72,1
+159,PRM_DAI_008,Aho Hari! Kab Te Dwar Khado,8,1,4,72,1
+160,PRM_DAI_009,Aho Hari! Kab Laun Rahihaun Doori,9,1,4,73,1
+161,PRM_DAI_010,Aho Hari! Kahaun Kaun Pai Jay,10,1,4,73,1
+162,PRM_DAI_011,Aho Hari! Tum Mam Sahukar,11,1,4,74,1
+163,PRM_DAI_012,Aho Hari! Dehu Mohi Virahag,12,1,4,74,1
+164,PRM_DAI_013,Aho Hari! Ber Bhaee Ririyat,13,1,4,74,1
+165,PRM_DAI_014,Aho Hari! Sochahu Pachhil Baat,14,1,4,75,1
+166,PRM_DAI_015,Aho Hari! Haro Visham Bhav Bheer,15,1,4,75,1
+167,PRM_DAI_016,Aho Hari! Haum Patak Avatar,16,1,4,76,1
+168,PRM_DAI_017,Aju Hari Daihaun Jo Tohin Bhay,17,1,4,76,1
+169,PRM_DAI_018,Aju Haum Karihaum Hari! Jhagado,18,1,4,77,1
+170,PRM_DAI_019,Kabahun Sakhi Hamahun Dekhihaun Shyam,19,1,4,77,1
+171,PRM_DAI_020,Kabai Hari Banihaun Braj Ko Mor,20,1,4,77,1
+172,PRM_DAI_021,Kariy Piy Mohi Bhanvara Braj Mahin,21,1,4,78,1
+173,PRM_DAI_022,Kariy Mohi Kunj Kadambani Daar,22,1,4,78,1
+174,PRM_DAI_023,Kahat Prabhu! Chhote Muhn Badi Baat,23,1,4,79,1
+175,PRM_DAI_024,Kahan Laun Kahiye Hari Upakar,24,1,4,79,1
+176,PRM_DAI_025,Kahan Hari! Gaee Kripa Ki Bani,25,1,4,79,1
+177,PRM_DAI_026,Kahan Hari! Soye Hamarihin Bar,26,1,4,80,1
+178,PRM_DAI_027,Kaho Hari! Ham Tum Te Kachhu Thor,27,1,4,80,1
+179,PRM_DAI_028,Kaho Hari! Kahan Rahyo Tav Nyay,28,1,4,81,1
+180,PRM_DAI_029,"Kahaun Ka, Tum So Nandkumar",29,1,4,81,1
+181,PRM_DAI_030,Kahaun Hari Kaha? Kaun Muhn Lay,30,1,4,82,1
+182,PRM_DAI_031,Kanh! Tuk Sun Lo Kari Ke Kaan,31,1,4,82,1
+183,PRM_DAI_032,Kanh! Tum Nahin Mo Kahn Pahichan,32,1,4,82,1
+184,PRM_DAI_033,"Kishori Mori, Ab Na Lagao Bar",33,1,4,83,1
+185,PRM_DAI_034,"Kishori Mori, Karahu Kripa Ki Kor",34,1,4,83,1
+186,PRM_DAI_035,"Kishori Mori, Bigari Dehu Banay",35,1,4,84,1
+187,PRM_DAI_036,"Kishori Mori, Suniy Neku Ik Baat",36,1,4,84,1
+188,PRM_DAI_037,"Kunwari! Haun, Maanat Haun Nij Dos",37,1,4,85,1
+189,PRM_DAI_038,Kaun Hari! Hamro Tumharo Naat,38,1,4,85,1
+190,PRM_DAI_039,Jani Laee Hari Tumhari Sab Pol,39,1,4,86,1
+191,PRM_DAI_040,Tumahin Mam Gati Giridhar Gopal,40,1,4,86,1
+192,PRM_DAI_041,Dayamay! Apni Or Niharo,41,1,4,87,1
+193,PRM_DAI_042,Dayamay! Apno Virad Vichar,42,1,4,87,1
+194,PRM_DAI_043,Dayamay! Ab To Daya Karo,43,1,4,87,1
+195,PRM_DAI_044,Dayamay! Daya Chahaun Nahin Nyay,44,1,4,88,1
+196,PRM_DAI_045,Dayamay! Mohi Saman Mohi Jaan,45,1,4,88,1
+197,PRM_DAI_046,Daras Kab Daihau Nandkishor,46,1,4,89,1
+198,PRM_DAI_047,"Darshan Dena Nand Dulare, Nandnandan Nainan Ke Tare",47,1,4,89,1
+199,PRM_DAI_048,Deen Ki Sun Lo Deenanath,48,1,4,90,1
+200,PRM_DAI_049,Deen Ke Tum Hi Deenanath,49,1,4,90,1
+201,PRM_DAI_050,"Deenanath Mohi Kahe Bisare, Hamari Hi Bar Maun Kas Dhare",50,1,4,91,1
+202,PRM_DAI_051,Dwar Patit Ik Ayo Ri Kishori Radhe,51,1,4,92,1
+203,PRM_DAI_052,Nath! Ab Boodat Lehu Bachay,52,1,4,92,1
+204,PRM_DAI_053,Nath! Ab Bhatkat Thaki Gaye Paam,53,1,4,93,1
+205,PRM_DAI_054,Nath! Ab Laaj Tihari Jaat,54,1,4,93,1
+206,PRM_DAI_055,Nath! Jani Ab Mo Kahn Bahkay,55,1,4,94,1
+207,PRM_DAI_056,Nath! Mohi Kijai Dasan Das,56,1,4,94,1
+208,PRM_DAI_057,Nath! Yah Kaun Tiharo Nyay,57,1,4,94,1
+209,PRM_DAI_058,Nath! Yah Maya Kaun Balay,58,1,4,95,1
+210,PRM_DAI_059,Nath! Haun Gayo Sabai Vidhi Haar,59,1,4,95,1
+211,PRM_DAI_060,Nath! Haun Tumahin Sochi Pachhitat,60,1,4,96,1
+212,PRM_DAI_061,Naam Bad Darshan Chhote Shyam,61,1,4,96,1
+213,PRM_DAI_062,Nyay Ab Tum Hi Karo Brajraj,62,1,4,96,1
+214,PRM_DAI_063,Patit Ik Det Chunauti Ay,63,1,4,97,1
+215,PRM_DAI_064,Piya! Mohi Kab Hvai Hau Dukhdayi,64,1,4,97,1
+216,PRM_DAI_065,Piya! Mohi Prem Daan Jani Deejai,65,1,4,98,1
+217,PRM_DAI_066,Peer Hari! Tum Binu Kaun Hare,66,1,4,98,1
+218,PRM_DAI_067,Prabhu Ji! Bhale Bure Ham Tere,67,1,4,98,1
+219,PRM_DAI_068,Batao Radhe! Jaun Kake Dwar,68,1,4,99,1
+220,PRM_DAI_069,Banat Tum Jani Jani Anjan,69,1,4,99,1
+221,PRM_DAI_070,Banahun Kab Prem Sarovar Meen,70,1,4,100,1
+222,PRM_DAI_071,Baat Ik Suno Kanh! Dai Kaan,71,1,4,100,1
+223,PRM_DAI_072,Bar Ik Herahu Hamarihin Or,72,1,4,101,1
+224,PRM_DAI_073,Bar Kat Karati Hamarihi Bar,73,1,4,101,1
+225,PRM_DAI_074,Ber Bhaee Terat Nandkumar,74,1,4,101,1
+226,PRM_DAI_075,Bhayo Ko Mo Sam Patit Bado,75,1,4,102,1
+227,PRM_DAI_076,Manmohan So Man Laag Re,76,1,4,102,1
+228,PRM_DAI_077,Mohi To Bharoso Hai Tiharo Ri Kishori Radhe,77,1,4,103,1
+229,PRM_DAI_078,Mohi Swamini! Ab Apnaiye,78,1,4,103,1
+230,PRM_DAI_079,"Radhe Mohi, Charan Kamal Raj Keejai",79,1,4,104,1
+231,PRM_DAI_080,Lali Karu Mahal Tahalini Moy,80,1,4,104,1
+232,PRM_DAI_081,Lal! Tum Vrithahin Bajavat Gal,81,1,4,105,1
+233,PRM_DAI_082,Lo Swamini Mohi Apnay Re,82,1,4,105,1
+234,PRM_DAI_083,Shyam Tum Kaise Deen Dayal,83,1,4,105,1
+235,PRM_DAI_084,Shyam Tum Kaise Ho Ghanshyam,84,1,4,106,1
+236,PRM_DAI_085,Shyam Mohi Dehu Prem Nishkam,85,1,4,106,1
+237,PRM_DAI_086,Shyam Hai Jhootho Tumharo Naam,86,1,4,107,1
+238,PRM_DAI_087,Shyam Haun Kab Braj Basihaun Jay,87,1,4,107,1
+239,PRM_DAI_088,Shyam Haun Kab Hvaihaun Brajdhoori,88,1,4,107,1
+240,PRM_DAI_089,Sunu Vanshivare Sanvare,89,1,4,108,1
+241,PRM_DAI_090,Suno Hari Adham Udharan Haar,90,1,4,108,1
+242,PRM_DAI_091,Suno Hari Deenan Ke Rakhvar,91,1,4,91,1
+243,PRM_DAI_092,Hamari Or Tuk Hero Ri Kishori Radhe,92,1,4,109,1
+244,PRM_DAI_093,"Hamari Nidhi, Shri Vrishbhanu Dular",93,1,4,110,1
+245,PRM_DAI_094,"Hamari Radhe, Ati Bhori Sarkar",94,1,4,110,1
+246,PRM_DAI_095,"Hamari Radhe, Deenan Ki Rakhvar",95,1,4,111,1
+247,PRM_DAI_096,Hamari Sudhi Leejo Bhanudular,96,1,4,111,1
+248,PRM_DAI_097,"Hamari, Sun Lo Nandkishor",97,1,4,112,1
+249,PRM_DAI_098,"Hamari, Sun Lo Nandkumar",98,1,4,112,1
+250,PRM_DAI_099,Hamari Swamini Radhe Rani,99,1,4,112,1
+251,PRM_DAI_100,Hamaro Aiso Nandkumar,100,1,4,113,1
+252,PRM_DAI_101,"Hamaro Dhan, Radhe Ju Ko Naam",101,1,4,113,1
+253,PRM_DAI_102,Hamein To Ek Tihari Aas,102,1,4,114,1
+254,PRM_DAI_103,Hamein To Shyam Naam So Kaam,103,1,4,114,1
+255,PRM_DAI_104,Hari Kahn Laun Man Samjhaun Re,104,1,4,115,1
+256,PRM_DAI_105,Haun Kahn Laun Hari Ririaun Re,105,1,4,115,1
+257,PRM_DHA_001,Chalo Man! Shri Vrindavan Dham,1,1,5,116,1
+258,PRM_DHA_002,Rasik Jan Dhan Govardhan Dham,2,1,5,116,1
+259,PRM_DHA_003,"Lakho Re Man, Vrinda Vipin Bahar",3,1,5,117,1
+260,PRM_DHA_004,"Hamaro Dhan, Shri Barsano Dham",4,1,5,117,1
+261,PRM_DHA_005,"Hamaro Maai, Shri Barsano Gaam",5,1,5,118,1
+262,PRM_PRE_001,"Dhanya Prem Gopijan Tribhuvan, Pooran Brahma Jasu Bharamavat",1,1,6,119,1
+263,PRM_PRE_002,Preeti Ki Ati Atapat Gati Hay,2,1,6,120,1
+264,PRM_PRE_003,"Preeti Ki, Ati Adabangi Reet",3,1,6,120,1
+265,PRM_PRE_004,Preeti Ki Reeti Na Jane Koy,4,1,6,121,1
+266,PRM_PRE_005,Preeti Sakhi Nagini See Bal Khay,5,1,6,121,1
+267,PRM_PRE_006,Prem Bin Gyani Nipat Gamar,6,1,6,122,1
+268,PRM_PRE_007,Bali Jaun Prem Ras Saar Ki,7,1,6,122,1
+269,PRM_KBL_001,As Jasumati Ke Bhaye Lal Re,1,1,7,123,1
+270,PRM_KBL_002,Nand Mahar Ghar Bajat Badhai,2,1,7,123,1
+271,PRM_KBL_003,Nand Ke Angan Anand Kand,3,1,7,124,1
+272,PRM_KBL_004,Nand Ke Bhaye Aju Anand,4,1,7,124,1
+273,PRM_KBL_005,Palane Jhulat Bal Gopal,5,1,7,125,1
+274,PRM_KBL_006,Dwar Ik Yogi 'Alakh' Pukar,6,1,7,125,1
+275,PRM_KBL_007,Jairam Yogi! Jairam Maay!,7,1,7,126,1
+276,PRM_KBL_008,Bado Kab Hvaihain Hamaro Lal,8,1,7,128,1
+277,PRM_KBL_009,Kabai Kahi Maiya! Mohi Bulay,9,1,7,128,1
+278,PRM_KBL_010,Virajat Brahm Nand Ke Ank,10,1,7,128,1
+279,PRM_KBL_011,Dhany So Maatu Yashomati Bham,11,1,7,129,1
+280,PRM_KBL_012,Sakhi Kaali Lakhi Nandlal Re,12,1,7,129,1
+281,PRM_KBL_013,Bali Jaaun Salone Shyam Ki,13,1,7,130,1
+282,PRM_KBL_014,Ajir Mahn Vihar Brahm Sakar,14,1,7,130,1
+283,PRM_KBL_015,Khamb Mani Viharat Sundar Shyam,15,1,7,131,1
+284,PRM_KBL_016,"Chalan Lage, Lal Ghuturuvani Chal",16,1,7,131,1
+285,PRM_KBL_017,Navani Mukh Mandit Sundar Shyam,17,1,7,132,1
+286,PRM_KBL_018,"Chalat Sakhi, Latpatat Nandlal",18,1,7,132,1
+287,PRM_KBL_019,"Chalan Lage, Thumuki Thumuki Nandlal",19,1,7,132,1
+288,PRM_KBL_020,Chalan Lage Girat Parat Gopal,20,1,7,133,1
+289,PRM_KBL_021,Mere Nainan Tare Jaag Re,21,1,7,133,1
+290,PRM_KBL_022,Uthe Hari Nainan Neend Bhare,22,1,7,134,1
+291,PRM_KBL_023,Navani Hit Jhagarat Dou Sukhdham,23,1,7,134,1
+292,PRM_KBL_024,Hamaro Kaun Banego Lal,24,1,7,135,1
+293,PRM_KBL_025,Nandghar Niratat Nandkumar,25,1,7,135,1
+294,PRM_KBL_026,Renu Tanu Mandit Sundar Shyam,26,1,7,136,1
+295,PRM_KBL_027,Lali Sang Khelat Haryo Lal,27,1,7,136,1
+296,PRM_KBL_028,"Ari More, Lalana Son Kaun Lari",28,1,7,137,1
+297,PRM_KBL_029,Ruthe Kanh Manavati Maay,29,1,7,137,1
+298,PRM_KBL_030,Hamaro Bhoro Bharo Kanh,30,1,7,138,1
+299,PRM_KBL_031,God Hit Jhagarat Sundar Shyam,31,1,7,138,1
+300,PRM_KBL_032,Pari Hai Hod Nanda Aru Maay,32,1,7,139,1
+301,PRM_KBL_033,Lali Sang Khelat Bal Gopal,33,1,7,139,1
+302,PRM_KBL_034,Pari Hai Hod Aju Dou Bhay,34,1,7,140,1
+303,PRM_KBL_035,Piyat Than Surabhin Nandkumar,35,1,7,140,1
+304,PRM_KBL_036,Badi Si Dulahini Mangat Lal,36,1,7,141,1
+305,PRM_KBL_037,"Kanh Mam, Jaago Jeevan Pran",37,1,7,141,1
+306,PRM_KBL_038,Bhor Bhaee Jaago Naval Kishor,38,1,7,142,1
+307,PRM_KBL_039,Bhor Bhaee Jaago Sundar Shyam,39,1,7,142,1
+308,PRM_KBL_040,"Maiya Mero, Rang Goro Kari De Ri",40,1,7,143,1
+309,PRM_KBL_041,Maiya Mai To Payo Bhal Guru Gyan,41,1,7,143,1
+310,PRM_KBL_042,"Maiya Mai To, Bari Si Dulhaniyan Laihon",42,1,7,144,1
+311,PRM_KBL_043,"Maiya Mohi, Dai De Makhan Roti",43,1,7,144,1
+312,PRM_KBL_044,Maiya Ri! Mai Nahi Mati Khayo,44,1,7,145,1
+313,PRM_KBL_045,"Ari O, Dadhi Ki Bechanihar",45,1,7,145,1
+314,PRM_KBL_046,"Are O, Chhaliya Nandkumar",46,1,7,146,1
+315,PRM_KBL_047,"Ari O, Ghunghat Vari Nari",47,1,7,146,1
+316,PRM_KBL_048,"Are O, Murali Vare Kanh",48,1,7,147,1
+317,PRM_KBL_049,Are O! Nilaj Nipat Batmar,49,1,7,147,1
+318,PRM_KBL_050,Aju Hari! Haun Maangat Ik Daan,50,1,7,148,1
+319,PRM_KBL_051,Aju Haun Daihaun Vidhi So Daan,51,1,7,148,1
+320,PRM_KBL_052,Aju Haun Larihaun To San Maay,52,1,7,148,1
+321,PRM_KBL_053,Urahano Suni Suni Khijhin Maay,53,1,7,149,1
+322,PRM_KBL_054,Karego Ko Kare Te Byahu,54,1,7,150,1
+323,PRM_KBL_055,Kanh Ki Sun Kartutahin Maat,55,1,7,150,1
+324,PRM_KBL_056,Kanh Ke Gun Nutan Sun Maay,56,1,7,151,1
+325,PRM_KBL_057,Kanh Ko Pakaryo Haldhar Kan,57,1,7,151,1
+326,PRM_KBL_058,Kanh Tum Maangat Kaiso Daan,58,1,7,152,1
+327,PRM_KBL_059,Kanh Yah Kaun Tihari Ban,59,1,7,152,1
+328,PRM_KBL_060,Kanh Son Kahati Kahani Maay,60,1,7,153,1
+329,PRM_KBL_061,Kanh! Ham Sune Tumahin Bhagwan,61,1,7,153,1
+330,PRM_KBL_062,"Ko Kar, Kare Te Yari",62,1,7,154,1
+331,PRM_KBL_063,Kyon Rahihain Braj Brajnar Re,63,1,7,154,1
+332,PRM_KBL_064,Gaee Ham Sab Natvar Te Hari,64,1,7,155,1
+333,PRM_KBL_065,Gwal Sang Go Charat Gopal,65,1,7,155,1
+334,PRM_KBL_066,Gwal Sang Jevat Bal Gopal,66,1,7,156,1
+335,PRM_KBL_067,Gwalini! Abahun Baat Le Maan,67,1,7,156,1
+336,PRM_KBL_068,Chhandi Braj Aur Chalahu Kahun Maat,68,1,7,156,1
+337,PRM_KBL_069,Tuk Sun O! Dhota Nand Ke,69,1,7,157,1
+338,PRM_KBL_070,Dagar Mahn Jhagari Langar Kar Rar,70,1,7,157,1
+339,PRM_KBL_071,Dhaanpi Mukh Kaamari Ruthe Lal,71,1,7,158,1
+340,PRM_KBL_072,Dadhi Ko Ekahum Boond Na Deihaum,72,1,7,158,1
+341,PRM_KBL_073,"Nij Brajdham Lehu Nandrani, Ham Kahum Ant Basengi Jay",73,1,7,159,1
+342,PRM_KBL_074,Nirat Kar Aju Brahm Sakar,74,1,7,160,1
+343,PRM_KBL_075,Neku De Makhan O Brajnaar,75,1,7,160,1
+344,PRM_KBL_076,Pakari Gayo Chorat Makhanchor,76,1,7,160,1
+345,PRM_KBL_077,Pakari Gayo Makhan Chorat Kanh,77,1,7,161,1
+346,PRM_KBL_078,Parin Sab Bair Hamare Lal,78,1,7,161,1
+347,PRM_KBL_079,Baat Sunu Sanchi Sanchi Maay,79,1,7,162,1
+348,PRM_KBL_080,Bhala Tum Kaise Ho Bhagwan,80,1,7,162,1
+349,PRM_KBL_081,Maatu Tuk Sun Le Yaki Baat,81,1,7,163,1
+350,PRM_KBL_082,Maatu Sunu Khari Khari Ab Baat,82,1,7,163,1
+351,PRM_KBL_083,Maatu! Sunu Sanchi Sanchi Baat,83,1,7,163,1
+352,PRM_KBL_084,"Maay Le, Nij Lalahin Samujhay",84,1,7,164,1
+353,PRM_KBL_085,Maay! Sakhi Jhuthe Hi Dosh Lagay,85,1,7,164,1
+354,PRM_KBL_086,Maay! Sakhi Panihim Aag Lagay,86,1,7,165,1
+355,PRM_KBL_087,"Maiya! Tere, Chhaiya Ne Julum Kari",87,1,7,165,1
+356,PRM_KBL_088,"Maiya! Tero, Kaiso Daiya Chhaiya",88,1,7,166,1
+357,PRM_KBL_089,Maiya! Main To Mohini Roop Banaihaun,89,1,7,166,1
+358,PRM_KBL_090,Mohan! Mohi Na Ankhi Dikhayo,90,1,7,167,1
+359,PRM_KBL_091,"Langar Mote, Dagar Chalat Kar Rar",91,1,7,167,1
+360,PRM_KBL_092,Lal Tum Nahak Gal Bajay,92,1,7,168,1
+361,PRM_KBL_093,"Sakhi Moy, Dai Ja Dadhi Ko Daan",93,1,7,168,1
+362,PRM_KBL_094,"Sakhi Sunu, Ik Rahasya Ki Baat",94,1,7,169,1
+363,PRM_KBL_095,Sunu Murali Vare Kanh Re,95,1,7,169,1
+364,PRM_KBL_096,"Hamare, Bair Parin Braj Bal",96,1,7,169,1
+365,PRM_KBL_097,"Hari! Jani, Mo Kahn Ankhi Dikhayo",97,1,7,170,1
+366,PRM_RBL_001,Kirti Ghar Prakatim Kirti Kumari,1,1,8,172,1
+367,PRM_RBL_002,Bhaee Kunvari Bhup Vrishbhan Ke,2,1,8,172,1
+368,PRM_RBL_003,Bhanubhup Ghar Bajat Badhai,3,1,8,173,1
+369,PRM_RBL_004,Chalo Ali Dekhan Bhanulali,4,1,8,173,1
+370,PRM_RBL_005,Palne Jhulati Bhanudular,5,1,8,174,1
+371,PRM_RBL_006,Meri Pranan Pyari Jaag Re,6,1,8,174,1
+372,PRM_RBL_007,Lali Ke Alsane Dou Nain,7,1,8,174,1
+373,PRM_RBL_008,Maay! De Chandra Khilaunahin Lay,8,1,8,175,1
+374,PRM_RBL_009,Kunvari Ki Larikaiyan Ki Bani,9,1,8,176,1
+375,PRM_RBL_010,Kunvari Ki Kilkani Ki Bali Jaun,10,1,8,176,1
+376,PRM_RBL_011,"Kunvari Rahin, Kirati Son Virujhay",11,1,8,176,1
+377,PRM_RBL_012,Ladalihin Leela Lalit Rasal,12,1,8,177,1
+378,PRM_RBL_013,Maay Ri Jori Kaun Balay,13,1,8,178,1
+379,PRM_RBL_014,Kunvari! Ja Khelu Latan Tare,14,1,8,178,1
+380,PRM_RBL_015,Maatu! Ab To San Karhun Na Baat,15,1,8,178,1
+381,PRM_RBL_016,Maay! As Gudiya Mohi Banay,16,1,8,179,1
+382,PRM_RBL_017,Banai Gudiya Gudra Maay,17,1,8,179,1
+383,PRM_RBL_018,Maatu! Yah Kunvari Na Manati Baat,18,1,8,180,1
+384,PRM_RBL_019,Maay Mohi Bhaiya Bahut Khijhay,19,1,8,180,1
+385,PRM_RBL_020,Maiya! Mohi Bhaiya Bahut Ruvay,20,1,8,181,1
+386,PRM_RBL_021,Khay Ab Makhan Mori Balay,21,1,8,181,1
+387,PRM_RBL_022,Maay Te Kunvari Kahati Tutray,22,1,8,182,1
+388,PRM_RBL_023,Maay! Mohi Sakhiyan Bahut Chidhay,23,1,8,183,1
+389,PRM_KRI_001,Anupam Roop Neelamani Ko Ri,1,1,9,184,1
+390,PRM_KRI_002,Anokho Jayo Jashuda Lal,2,1,9,184,1
+391,PRM_KRI_003,Achambho Veer! Aheer Nihar,3,1,9,185,1
+392,PRM_KRI_004,"Kahun Dekhe Aali, Lalit Tribhangi Lal",4,1,9,185,1
+393,PRM_KRI_005,Kahun Dekhe Jashuda Lal Re,5,1,9,186,1
+394,PRM_KRI_006,Kanh Ki Jadubhari Muskan,6,1,9,186,1
+395,PRM_KRI_007,Kunj Bich Viharat Kunj Bihari,7,1,9,186,1
+396,PRM_KRI_008,Khare Hari Kunj Latan Tare,8,1,9,187,1
+397,PRM_KRI_009,Chalat Jhuki Jhumi Jhumi Nandlal,9,1,9,187,1
+398,PRM_KRI_010,"Chapal Tori, Chitvani Ki Bali Jaun",10,1,9,188,1
+399,PRM_KRI_011,Churavati Chit Chitwani Nandlal,11,1,9,188,1
+400,PRM_KRI_012,Drigan Bich Halkain Ali Alkein,12,1,9,189,1
+401,PRM_KRI_013,Dekhu Sakhi! Jhumat Avat Shyam,13,1,9,189,1
+402,PRM_KRI_014,Dekhu Sakhi! Nagar Nandkumar,14,1,9,189,1
+403,PRM_KRI_015,Dekhu Sakhi! Peetambar Fahran,15,1,9,190,1
+404,PRM_KRI_016,Dekhu Sakhi! Besar Chhavi Chhavidar,16,1,9,190,1
+405,PRM_KRI_017,Dehu Sakhi! Tan Man Pranan Kanh,17,1,9,191,1
+406,PRM_KRI_018,Dharu Nandnandan Ko Dhyan Re,18,1,9,191,1
+407,PRM_KRI_019,Dharu Man Manmohan Dhyan Re,19,1,9,192,1
+408,PRM_KRI_020,Dhusari Dhuri Bhare Hari Aavat,20,1,9,192,1
+409,PRM_KRI_021,Natkhat Ki Lat Ghunghral Re,21,1,9,192,1
+410,PRM_KRI_022,"Pran Pran, Kanh Taan, Nain Baan Maari",22,1,9,193,1
+411,PRM_KRI_023,Bali Jaun Rasile Lal Ki,23,1,9,193,1
+412,PRM_KRI_024,Mere Nainon Ko Neelmani Bhaay Gayo Re,24,1,9,194,1
+413,PRM_KRI_025,Yamun Tat Thadho Sundar Shyam,25,1,9,194,1
+414,PRM_KRI_026,Rasikvar Nagar Nandkumar,26,1,9,194,1
+415,PRM_KRI_027,"Runuk Jhun, Dhun Nupur Nandlal",27,1,9,195,1
+416,PRM_KRI_028,Lakhi Main Sakhi! Sundar Shyamal Gat,28,1,9,196,1
+417,PRM_KRI_029,Latan Mein Thadho Sundar Shyam,29,1,9,196,1
+418,PRM_KRI_030,Lal Ki Ati Matwali Chal,30,1,9,197,1
+419,PRM_KRI_031,Lal Ke Ghunghar Vare Bal,31,1,9,197,1
+420,PRM_KRI_032,"Vari Haun, Vari Chhavi, Peetpat Vari Pai",32,1,9,198,1
+421,PRM_KRI_033,Shyam Ki Mand Mand Muskan,33,1,9,198,1
+422,PRM_KRI_034,Shyam Ke Jadu Bhare Dou Nain,34,1,9,198,1
+423,PRM_KRI_035,Sakhi! As Ras Mohan Muskan,35,1,9,199,1
+424,PRM_KRI_036,Sajile Chhail Chhabile Shyam,36,1,9,199,1
+425,PRM_KRI_037,Sab Jhuki Jhumat Sakhi! Lal Pai,37,1,9,200,1
+426,PRM_KRI_038,Sabai Sakhi! Chumat Mukh Nandlal,38,1,9,200,1
+427,PRM_KRI_039,Ham Kinkar Kunj Bihari Ke,39,1,9,200,1
+428,PRM_KRI_040,Ham Dekhe Shyamalgat Re,40,1,9,201,1
+429,PRM_KRI_041,Hamaro Albelo Nandlal,41,1,9,201,1
+430,PRM_KRI_042,Hamaro Aiso Madan Gopal,42,1,9,202,1
+431,PRM_KRI_043,Hamaro Aiso Sundar Shyam,43,1,9,202,1
+432,PRM_KRI_044,"Hamaro, Kanh Pran Ko Pran",44,1,9,203,1
+433,PRM_KRI_045,Hamaro Thakur Nandkumar,45,1,9,203,1
+434,PRM_KRI_046,Hamaro Chhail Chhabilo Shyam,46,1,9,203,1
+435,PRM_KRI_047,"Hamaro, Drig Anjan Nandlal",47,1,9,204,1
+436,PRM_KRI_048,Hamaro Piy Pranan Pyaro,48,1,9,204,1
+437,PRM_KRI_049,Hamaro Priyatam Nandkishor,49,1,9,205,1
+438,PRM_KRI_050,Hamaro Banko Sundar Shyam,50,1,9,205,1
+439,PRM_KRI_051,Hamaro Rasik Rangeelo Shyam,51,1,9,206,1
+440,PRM_KRI_052,Hamaro Radhavallabh Pran,52,1,9,206,1
+441,PRM_KRI_053,Hamaro Shri Vrindavan Chand,53,1,9,206,1
+442,PRM_KRI_054,Hamaro Sancho Meet Gopal,54,1,9,207,1
+443,PRM_RAD_001,Alin Sang Sohati Bhanulali,1,1,10,208,1
+444,PRM_RAD_002,Ali! Lakhu Aju Lali Singar,2,1,10,208,1
+445,PRM_RAD_003,As Bhanulali Muskan Re,3,1,10,209,1
+446,PRM_RAD_004,Ik Dekhi Chhavi Manbhavani,4,1,10,209,1
+447,PRM_RAD_005,Karu Gun Aagari Gun Gaan Re,5,1,10,210,1
+448,PRM_RAD_006,Kahun Ka Chhavi Sakhi! Gore Gwal,6,1,10,210,1
+449,PRM_RAD_007,Karaun Ka Radha Tatva Bakhan,7,1,10,211,1
+450,PRM_RAD_008,"Kishori Ju Ki, Madhur Madhur Muskan",8,1,10,211,1
+451,PRM_RAD_009,"Kishori Ju Ki, Bhorepan Ki Baan",9,1,10,211,1
+452,PRM_RAD_010,"Kishori Ju Ke, Ratanare Dou Nain",10,1,10,212,1
+453,PRM_RAD_011,"Kishori Tore, Charanan Ki Bali Jaaun",11,1,10,212,1
+454,PRM_RAD_012,"Kishori Mori, Saras Prem Ras Khaan",12,1,10,213,1
+455,PRM_RAD_013,Kunvari Ki Chitavani Ki Balihar,13,1,10,213,1
+456,PRM_RAD_014,Kunvari Nath Besar Chhavi Chhavidar,14,1,10,213,1
+457,PRM_RAD_015,Kunvari Lakhi Lajat Sakhi! Shringar,15,1,10,214,1
+458,PRM_RAD_016,"Chhabeeli Chhavi, Ali Chhaliyahun Chhali",16,1,10,214,1
+459,PRM_RAD_017,Yamun Tat Thadhin Bhanu Dular,17,1,10,215,1
+460,PRM_RAD_018,"Jayati Jai, Jayati Jayati Radhe",18,1,10,215,1
+461,PRM_RAD_019,Dharu Un Swamini Ko Dhyan Re,19,1,10,215,1
+462,PRM_RAD_020,Dharu Bhanu Nandinihin Dhyan Re,20,1,10,216,1
+463,PRM_RAD_021,"Dharo Man, Bhanulali Ko Dhyan",21,1,10,216,1
+464,PRM_RAD_022,"Pyari Tori, Arun Adhar Chhavi Nyari",22,1,10,217,1
+465,PRM_RAD_023,"Pyari Tori, Lat Latakani Par Vari",23,1,10,217,1
+466,PRM_RAD_024,"Pyari Tori, Veni Latak Ati Pyari",24,1,10,218,1
+467,PRM_RAD_025,Prem Ras Bori Bhanudular,25,1,10,218,1
+468,PRM_RAD_026,Prem Ras Roop Agadha Radha,26,1,10,219,1
+469,PRM_RAD_027,Bali Jaun Lali Vrishbhan Ki,27,1,10,219,1
+470,PRM_RAD_028,Bali Jaun Lali Sukumar Ki,28,1,10,220,1
+471,PRM_RAD_029,Mam Swamini Gun Ki Agari,29,1,10,220,1
+472,PRM_RAD_030,Mam Swamini Chhavi Abhiramini,30,1,10,220,1
+473,PRM_RAD_031,Mam Swamini Radha Namini,31,1,10,221,1
+474,PRM_RAD_032,Mohi Swamini! Apani Maan Re,32,1,10,221,1
+475,PRM_RAD_033,Rangeeli Radha Rasikan Pran,33,1,10,222,1
+476,PRM_RAD_034,"Radhe Tore, Arun Charan Par Vari",34,1,10,222,1
+477,PRM_RAD_035,Raas Ras Rasik Rangeeli Radha,35,1,10,222,1
+478,PRM_RAD_036,Lakhi Jin Bhanulali Muskan,36,1,10,223,1
+479,PRM_RAD_037,"Lakhu Lalihin, Lalahin Lal Re",37,1,10,223,1
+480,PRM_RAD_038,Latan Mein Thadhin Bhanudular,38,1,10,224,1
+481,PRM_RAD_039,Lali Ki Ati Matwali Chal,39,1,10,224,1
+482,PRM_RAD_040,Lali Drig Chhavi Lakhi Kavi Bharmaye,40,1,10,225,1
+483,PRM_RAD_041,Lali Mukh Upma Det Lajaye,41,1,10,225,1
+484,PRM_RAD_042,Lali Mukh Lakhi Lajat Shringar,42,1,10,226,1
+485,PRM_RAD_043,Lali Si Chhail Chabili Nahin,43,1,10,226,1
+486,PRM_RAD_044,Vrishbhanu Lalihin Ur Aniye,44,1,10,227,1
+487,PRM_RAD_045,Vrishbhanu Lali Gun Gaiye,45,1,10,227,1
+488,PRM_RAD_046,"Shri Radhe Ju Ko, Adhadhundh Darbar",46,1,10,228,1
+489,PRM_RAD_047,"Shri Radhe Ju Ko, Aiso Hai Darbar",47,1,10,228,1
+490,PRM_RAD_048,"Shri Shyama Ju Ko, Aiso Saral Subhay",48,1,10,228,1
+491,PRM_RAD_049,"Shri Shyama Ju Ko, Shyam Palotat Pam",49,1,10,229,1
+492,PRM_RAD_050,Sakhi! Ye Sab Ke Sab Bauraye,50,1,10,229,1
+493,PRM_RAD_051,Saadh Yah Purvahu Radhe! Mor,51,1,10,230,1
+494,PRM_RAD_052,Ham Chakar Kunj Viharini Ke,52,1,10,230,1
+495,PRM_RAD_053,Hamari Albeli Sarkar,53,1,10,230,1
+496,PRM_RAD_054,"Hamari Radhe, Niradhar Adhar",54,1,10,231,1
+497,PRM_RAD_055,"Hamari Radhe, Rasikani Jeevan Muri",55,1,10,231,1
+498,PRM_RAD_056,"Hamari Shyama, Rasikan Mukt Mani",56,1,10,232,1
+499,PRM_RAD_057,"Hamari, Swamini Bhanudular",57,1,10,232,1
+500,PRM_YUG_001,"Anupam, Jori Shyama Shyam",1,1,11,233,1
+501,PRM_YUG_002,"Anokhi, Piy Pyari Ki Baat",2,1,11,233,1
+502,PRM_YUG_003,"Jaun Bali, Jori Jugal Nihar",3,1,11,234,1
+503,PRM_YUG_004,"Yugal Ras, Vrindavan Barse",4,1,11,234,1
+504,PRM_YUG_005,"Dekhu Sakhi, Yugal Naval Sarkar",5,1,11,234,1
+505,PRM_YUG_006,Dharo Man! Yugal Madhuri Dhyan,6,1,11,235,1
+506,PRM_YUG_007,Bani Kas Jori Yugal Kishor,7,1,11,235,1
+507,PRM_YUG_008,"Bali Jaun, Yugal Sarkar Ki",8,1,11,236,1
+508,PRM_YUG_009,Bali Jaun Ladali Lal Ki,9,1,11,236,1
+509,PRM_YUG_010,"Base Re Mere, Nainan Dou Sarkar",10,1,11,236,1
+510,PRM_YUG_011,Yugal Gal Banhiyan Ki Balihar,11,1,11,237,1
+511,PRM_YUG_012,"Yugal Chhavi, Dekhi Gaee Balihar",12,1,11,237,1
+512,PRM_YUG_013,"Yugalvar, Urjhani Ki Balihar",13,1,11,238,1
+513,PRM_YUG_014,"Yugalvar, Thadho Kunj Latan",14,1,11,238,1
+514,PRM_YUG_015,"Yugalvar, Nain Neend Rahi Chhay",15,1,11,239,1
+515,PRM_YUG_016,"Yugalvar, Rasikan Ko Sirmor",16,1,11,239,1
+516,PRM_YUG_017,"Sakhi Sunu, Priya Piyahin Ik Baat",17,1,11,239,1
+517,PRM_YUG_018,Ham Chakar Preetam Pyari Ke,18,1,11,240,1
+518,PRM_YUG_019,"Hamare Man, Base Yugal Sarkar",19,1,11,240,1
+519,PRM_YUG_020,"Hamare Maai, Gaur Shyam Dui Ankhi",20,1,11,241,1
+520,PRM_YUG_021,"Hamaro, Thakur Yugal Kishor",21,1,11,241,1
+521,PRM_YUG_022,"Hamaro, Dou Pyari Pyaro",22,1,11,242,1
+522,PRM_YUG_023,Haun Hvai Gaee Preetam Pyari Ki,23,1,11,242,1
+523,PRM_LEE_001,"Anokhi, Veena Vari Nari",1,1,12,243,1
+524,PRM_LEE_002,"Ari Vo, Mala Bechanihar",2,1,12,243,1
+525,PRM_LEE_003,"Ari Vo, Leela Godanihar",3,1,12,244,1
+526,PRM_LEE_004,"Ari O, Manharini Manihar",4,1,12,245,1
+527,PRM_LEE_005,Ik Aai Malini Swamini,5,1,12,245,1
+528,PRM_LEE_006,"Kapatani, Ko Natkhat Khatkay",6,1,12,246,1
+529,PRM_LEE_007,"Gaee Lakhi, Deepavali Balihar",7,1,12,246,1
+530,PRM_LEE_008,"Chalin Lali, Aju Chhalan Nandlal",8,1,12,247,1
+531,PRM_LEE_009,"Chale Bani, Malini Banmali",9,1,12,248,1
+532,PRM_LEE_010,"Chhuvo Jani, Kanh Maan Lo Baat",10,1,12,248,1
+533,PRM_LEE_011,"Yugalvar, Jal Vich Karat Vihar",11,1,12,249,1
+534,PRM_LEE_012,"Dekhu Sakhi, Dvai Savan Sang Bhaay",12,1,12,249,1
+535,PRM_LEE_013,"Dekhu Sakhi, Swamini Ko Shringar",13,1,12,250,1
+536,PRM_LEE_014,"Nachat Ta, Thei Thei Nandkumar",14,1,12,250,1
+537,PRM_LEE_015,Naval Liliharini Ki Balihar,15,1,12,251,1
+538,PRM_LEE_016,"Banayo, Hari Naaini Ko Bhesh",16,1,12,251,1
+539,PRM_LEE_017,"Banayo, Hari Yogini Ko Bhesh",17,1,12,252,1
+540,PRM_LEE_018,"Bane Ali, Lali Vanmali",18,1,12,252,1
+541,PRM_LEE_019,Bane Maniharini Nandkumar,19,1,12,253,1
+542,PRM_LEE_020,"Yugalvar, Jenvan Ki Balihar",20,1,12,253,1
+543,PRM_LEE_021,"Yamun Jal, Viharat Nandkumar",21,1,12,254,1
+544,PRM_LEE_022,"Shyam Sakhi Ati Sughar Naveli, Bhanulalihin Churiyan Pahiravati",22,1,12,254,1
+545,PRM_LEE_023,"Sakhi Kachhu, Priyatam Baat Sunay",23,1,12,256,1
+546,PRM_LEE_024,"Hod Hai, Aju Yugal Sarkar",24,1,12,256,1
+547,PRM_MAH_001,Indulekha Sakhiyan Gal Haar,1,1,13,257,1
+548,PRM_MAH_002,"Champaklata, Sakhin Sirmor",2,1,13,257,1
+549,PRM_MAH_003,Tungvidya Sakhiyan Sartaj,3,1,13,258,1
+550,PRM_MAH_004,Rangdevi Sakhiyan Sarnam,4,1,13,258,1
+551,PRM_MAH_005,"Vishakha Sakhi, Sakhiyan Sardar",5,1,13,258,1
+552,PRM_MAH_006,"Sakhin Mahn, Nami Chitra Naam",6,1,13,259,1
+553,PRM_MAH_007,Sakhin Mahn Lalita Param Pradhan,7,1,13,259,1
+554,PRM_MAH_008,Sudevi Sabai Sakhin Sirmor,8,1,13,260,1
+555,PRM_NIK_001,"Ari Dekho Aali, Lali Ko Phulan Singar",1,1,14,261,1
+556,PRM_NIK_002,"Aju Dou, Jhulan Mahn Jhagare",2,1,14,261,1
+557,PRM_NIK_003,"Aju Ras, Barsat Kunjan Mahin",3,1,14,262,1
+558,PRM_NIK_004,"Aju Lakhi, Lalihin Gaee Balihar",4,1,14,262,1
+559,PRM_NIK_005,"Aju Lakhu, Manju Nikunj Bahar",5,1,14,263,1
+560,PRM_NIK_006,"Kishori Sang, Nachat Naval Kishor",6,1,14,263,1
+561,PRM_NIK_007,"Khelat Shyam Sang Shyama Ke, Ankh Michauni Kunj Majhari",7,1,14,264,1
+562,PRM_NIK_008,"Chalo Piy, Jhulen Kunj Majhar",8,1,14,265,1
+563,PRM_NIK_009,"Jhulavati, Alin Yugal Sarkar",9,1,14,265,1
+564,PRM_NIK_010,Dekhu Sakhi! Adbhut Kunj Vihar,10,1,14,266,1
+565,PRM_NIK_011,Dekhu Sakhi! Jhulat Shyama Shyam,11,1,14,266,1
+566,PRM_NIK_012,Dekhu Sakhi! Dou Ras Rang Bhare,12,1,14,267,1
+567,PRM_NIK_013,Dekhu Sakhi! Savan Maas Bahar,13,1,14,267,1
+568,PRM_NIK_014,"Padharo, Jhulan Dou Sarkar",14,1,14,268,1
+569,PRM_NIK_015,"Paro Sakhi, Jhulan Mein Jhagro",15,1,14,268,1
+570,PRM_NIK_016,"Prem Ras, Barsat Kunj Majhar",16,1,14,268,1
+571,PRM_NIK_017,Bali Jaun Nikunj Latan Ki,17,1,14,269,1
+572,PRM_NIK_018,Bali Jaun Nikunj Vihar Ki,18,1,14,269,1
+573,PRM_NIK_019,"Yugalvar, Jhulani Ki Balihar",19,1,14,270,1
+574,PRM_NIK_020,"Yugalvar, Jhulen Kunj Kutir",20,1,14,270,1
+575,PRM_NIK_021,"Yugalvar, Jhulen Kunj Majhar",21,1,14,270,1
+576,PRM_NIK_022,"Yugalvar, Niratat Kunj Kutir",22,1,14,271,1
+577,PRM_NIK_023,"Yugalvar, Niratat Kunj Majhar",23,1,14,271,1
+578,PRM_NIK_024,"Yugalvar, Bheejat Kunj Majhar",24,1,14,272,1
+579,PRM_NIK_025,Lakho Ri Aali! Lali Ju Ki Jhulan Bahar,25,1,14,272,1
+580,PRM_NIK_026,Lakhyon Ik Acharaj Kunj Majhar,26,1,14,273,1
+581,PRM_NIK_027,Shyam Tum! Rasikan Naam Lajayo,27,1,14,273,1
+582,PRM_NIK_028,"Sakhi! Dou, Jhulat Mridu Muskat",28,1,14,274,1
+583,PRM_NIK_029,Sakhi! Ye Bhramar Nikar Bharmay,29,1,14,274,1
+584,PRM_MIL_001,Ari Sakhi! Kirikiri Ankhi Pari,1,1,15,276,1
+585,PRM_MIL_002,"Aaj Sakhi, Giri Shish Pai Gaj",2,1,15,276,1
+586,PRM_MIL_003,Aju Sakhi! Hvai Gaye Naina Char,3,1,15,277,1
+587,PRM_MIL_004,Ikali Jani Jaiyo Kahun Gori,4,1,15,277,1
+588,PRM_MIL_005,"Kachhu Sakhi, Kai Gayo Mo Pai Aj",5,1,15,278,1
+589,PRM_MIL_006,Karan Gaee! Kali Yamun Asnan,6,1,15,278,1
+590,PRM_MIL_007,"Kahahu Sakhi, Pratham Milan Ki Baat",7,1,15,279,1
+591,PRM_MIL_008,"Kahun Ka, Va Din Ki Sakhi! Baat",8,1,15,279,1
+592,PRM_MIL_009,Kahahu Sakhi! Va Din Ki Kachhu Baat,9,1,15,280,1
+593,PRM_MIL_010,"Kahun Main, Kason Man Ki Baat",10,1,15,280,1
+594,PRM_MIL_011,Kankari Mori Mari Gagari,11,1,15,280,1
+595,PRM_MIL_012,Kanh Kachhu Kai Gayo Tona Ri,12,1,15,281,1
+596,PRM_MIL_013,"Kamari Vare Pai, Ka Mari Jaat",13,1,15,281,1
+597,PRM_MIL_014,"Kali Ki, Baat Kahaun Ali",14,1,15,282,1
+598,PRM_MIL_015,"Kou Jani, Jahu Jamun Asnan",15,1,15,282,1
+599,PRM_MIL_016,"Kou Begi Bujhao, Haun Jari",16,1,15,282,1
+600,PRM_MIL_017,Gaee Dasi Nagini Abahin Bhor,17,1,15,283,1
+601,PRM_MIL_018,"Gaee Main, Giridhar Par Balihar",18,1,15,283,1
+602,PRM_MIL_019,"Gaee Lakhi, Madhur Milan Balihar",19,1,15,284,1
+603,PRM_MIL_020,"Gaee Hiy, Tichhi Bichhi Maar",20,1,15,284,1
+604,PRM_MIL_021,"Gayo Hari, Mo Pai Jadu Daar",21,1,15,284,1
+605,PRM_MIL_022,Gagari Mori Mari Kankari,22,1,15,285,1
+606,PRM_MIL_023,"Chali Dadhi, Bechan Braj Ki Baam",23,1,15,285,1
+607,PRM_MIL_024,"Chhuvo Jani, Manmohan Tan Mor",24,1,15,286,1
+608,PRM_MIL_025,Tum Jeevan Jeevan Jeevandhan,25,1,15,286,1
+609,PRM_MIL_026,"Daee Ab, Haari Gayi Sab Daun",26,1,15,287,1
+610,PRM_MIL_027,"Dai! Haun, Aju Thagay Gaee",27,1,15,287,1
+611,PRM_MIL_028,"Dai! Haun, Gaee Dhar Hoon Dhar",28,1,15,288,1
+612,PRM_MIL_029,"Dai! Haun, Luti Gayi Beech Bazar",29,1,15,288,1
+613,PRM_MIL_030,"Pari Main, Kal Lal Ke Jal",30,1,15,289,1
+614,PRM_MIL_031,"Banat Nahin, Bhanat Anat Yah Baat",31,1,15,289,1
+615,PRM_MIL_032,"Base Re Mere, Nainan Piy! Tere Nain",32,1,15,289,1
+616,PRM_MIL_033,"Vyadh Ik, Marehu Hiranihin Baan",33,1,15,290,1
+617,PRM_MIL_034,"Bhaee Ri Main To, Ghayal Nainan Ban",34,1,15,290,1
+618,PRM_MIL_035,"Bhatu! Main, Patu Latu Bhaee Aj",35,1,15,291,1
+619,PRM_MIL_036,Manmohan Chhavi Man Bha Gayi,36,1,15,291,1
+620,PRM_MIL_037,Man Mohi Liyo Manmohana,37,1,15,291,1
+621,PRM_MIL_038,Mo Pai Kachhu Kai Gayo Nandkumar,38,1,15,292,1
+622,PRM_MIL_039,Mohi Mohi Liyo Niramohiya,39,1,15,292,1
+623,PRM_MIL_040,"Mohi Lai, Mohi Mohan Muskan",40,1,15,293,1
+624,PRM_MIL_041,"Mohi Liyo, Mo Man Madan Gopal",41,1,15,293,1
+625,PRM_MIL_042,"Yamun Tat, Gaee Bharan Ghat Aj",42,1,15,294,1
+626,PRM_MIL_043,Yah Kaisi Laagi Balay Re,43,1,15,294,1
+627,PRM_MIL_044,"Yah Yari Hai, Hay Ya Batmari",44,1,15,294,1
+628,PRM_MIL_045,Lakhi Aju Gaee Balihar Re,45,1,15,295,1
+629,PRM_MIL_046,"Lakhi In, Nainan Nainan Kanh",46,1,15,295,1
+630,PRM_MIL_047,"Lakhi In, Nainan Mridu Muskan",47,1,15,296,1
+631,PRM_MIL_048,Lakhin Main Sakhi! Sundar Shyam Sujan,48,1,15,296,1
+632,PRM_MIL_049,Looti Mohi Lai Gayo Nandkumar,49,1,15,296,1
+633,PRM_MIL_050,Sakhi! Piy Muskani Man Bha Gaee,50,1,15,297,1
+634,PRM_MIL_051,"Sakhi! Hari, 'Chhu Mantar' So Kari Gayo",51,1,15,297,1
+635,PRM_MIL_052,"Sakhi! Ik, Sapno Dekhyon Raat",52,1,15,298,1
+636,PRM_MIL_053,"Sakhi! Kyon, Nij Piy Pai Itaray",53,1,15,299,1
+637,PRM_MIL_054,"Sakhi! Tu, Kahe Mohi Chhupay",54,1,15,299,1
+638,PRM_MIL_055,"Sakhi! Main, Giridhar Hath Bikani",55,1,15,300,1
+639,PRM_MIL_056,"Sakhi! Main, Biki Aju Binu Dam",56,1,15,300,1
+640,PRM_MIL_057,"Sakhi! Main, Luti Gayi Kunj Majhar",57,1,15,300,1
+641,PRM_MIL_058,"Sakhi! Main, Hwai Gayi Kau Ki Aj",58,1,15,301,1
+642,PRM_MIL_059,"Sakhi! Mohi, Dasi Gayo Shyam Bhujang",59,1,15,301,1
+643,PRM_MIL_060,"Sakhi! Mohi, Nainan Sain Sikhay",60,1,15,302,1
+644,PRM_MIL_061,"Sakhi! Sunu, Ek Dina Ki Baat",61,1,15,302,1
+645,PRM_MIL_062,"Sakhi! Sunu, Pratham Milan Ki Baat",62,1,15,303,1
+646,PRM_MIL_063,"Sakhi! Sunu, Vo Mere Man Bhaay",63,1,15,303,1
+647,PRM_MIL_064,"Sanvaro, Jadugar Sardar",64,1,15,303,1
+648,PRM_MIL_065,"So, Tona Son Kachhu Kai Gayo",65,1,15,304,1
+649,PRM_MIL_066,Ham Dekhe Dhota Nand Ke,66,1,15,304,1
+650,PRM_MIL_067,Hari Kai Gayo Bantadhaar Re,67,1,15,305,1
+651,PRM_MIL_068,"Haryo Sakhi, Mo Man Mohan Lal",68,1,15,305,1
+652,PRM_MIL_069,Hay Dai! Uthat Kareje Huk,69,1,15,305,1
+653,PRM_MIL_070,Hay Sakhi! Drigan Milay Man Lai Gayo,70,1,15,306,1
+654,PRM_MAA_001,"Manini, Chhin Chhin Maan Kare",1,1,16,307,1
+655,PRM_MAA_002,"Manini, Dar Hari Dur Khare",2,1,16,307,1
+656,PRM_MAA_003,"Maninihin, Sanmukh Jaat Dare",3,1,16,308,1
+657,PRM_MAA_004,"Sakhi Tu, Unhin Or Dhure",4,1,16,308,1
+658,PRM_MAA_005,"Manini, Kahu Kachhu To Ka Baat",5,1,16,308,1
+659,PRM_MAA_006,"Bataun, To Kahn Sakhi! Ka Baat",6,1,16,309,1
+660,PRM_MAA_007,"Manini, Baat Hamari Maan",7,1,16,309,1
+661,PRM_MAA_008,"Kahati Ka, Lalita Baat Banay",8,1,16,310,1
+662,PRM_MAA_009,"Manini, Tu Manati Nahin Baat",9,1,16,310,1
+663,PRM_MAA_010,"Manini, Yah Aiso Sansar",10,1,16,311,1
+664,PRM_MAA_011,"Suno Mam, Swamini Bhanudular",11,1,16,311,1
+665,PRM_MAA_012,"Suno Mam, Priyatam Nandkumar",12,1,16,312,1
+666,PRM_MAA_013,"Mang Ham, Swamini Ik Vardan",13,1,16,312,1
+667,PRM_MAA_014,"Aho Mam, Priyatam Sundar Shyam",14,1,16,312,1
+668,PRM_MAA_015,"Shyama Shyam Dham Vrindavan, Saras Prem Ras Vipin Bahavat",15,1,16,313,1
+669,PRM_MAA_016,"Sakhi! Sunu, Ik Anhoni Baat",16,1,16,314,1
+670,PRM_MAA_017,"Chhail Bhal, Atpat Bhesh Banayo",17,1,16,315,1
+671,PRM_MAA_018,Kunvari! Tu Jhuthehin Dosh Lagay,18,1,16,315,1
+672,PRM_MAA_019,Shri Radhe Rani! Ab Ki Lehu Apnay,19,1,16,316,1
+673,PRM_MAA_020,Bali Jaun Manavan Maan Ki,20,1,16,317,1
+674,PRM_MAA_021,"Javo Ji, Na Jal Bich Aag Lagavo",21,1,16,317,1
+675,PRM_MAA_022,"Chhodi Mohi, Radhe Kitai Gayi",22,1,16,318,1
+676,PRM_MAA_023,"Hay! Main, Kaisi Karun Jiy Jay",23,1,16,318,1
+677,PRM_MAA_024,"Hay! Main, Dharun Kaun Vidhi Dheer",24,1,16,319,1
+678,PRM_MAA_025,"Kunvari Binu, Kaise Rakhun Pran",25,1,16,319,1
+679,PRM_MAA_026,"Lali Binu, Sab Vipreet Lakhat",26,1,16,319,1
+680,PRM_MAA_027,"Lali Binu, Pal Pal Kalap Lakhat",27,1,16,320,1
+681,PRM_MAA_028,"Kunvari Binu, Ab To Rahyo Na Jay",28,1,16,320,1
+682,PRM_MAA_029,"Kunvari Binu, Pal Chhin Kal Na Pare",29,1,16,321,1
+683,PRM_MAA_030,"Kunvari Binu, Suno Sab Sansar",30,1,16,321,1
+684,PRM_MAA_031,"Kunvari Binu, Janu Unamad Lakhat",31,1,16,321,1
+685,PRM_MAA_032,"Kunvari Binu, Priyatam Hot Adheer",32,1,16,322,1
+686,PRM_MAA_033,"Kunvari Binu, Kunvar Na Ur Dhar Dheer",33,1,16,322,1
+687,PRM_MAA_034,"Piya Binu, Pyari Hoti Adheer",34,1,16,323,1
+688,PRM_MAA_035,"Piya Binu, Pyari Jiy Akulat",35,1,16,323,1
+689,PRM_MAA_036,"Piya Binu, Pyarihin Virah Satay",36,1,16,324,1
+690,PRM_MAA_037,"Piya Binu, Uthati Huk Hiy Hay",37,1,16,324,1
+691,PRM_MAA_038,"Piy Binu, Piy Son Tiy Batrat",38,1,16,324,1
+692,PRM_MAA_039,Ari O Lalite! Sunu Ik Baat,39,1,16,325,1
+693,PRM_MAA_040,"Kunvari Binu, Priyatam Karat Vichar",40,1,16,325,1
+694,PRM_MAA_041,"Manini, Maan Maan Ab Maan",41,1,16,326,1
+695,PRM_MAA_042,"Lakhi Main, Navani Te Ati Mridutai",42,1,16,326,1
+696,PRM_MAA_043,Manini! Baat Maan Taju Maan,43,1,16,327,1
+697,PRM_MAA_044,Jahn Rahe Rain Jahin Vohi Ghar Ri,44,1,16,327,1
+698,PRM_MAA_045,"Manini, Bhaee Ber Ab Maan",45,1,16,328,1
+699,PRM_MAA_046,"Manini, Tumhare Ur Nahin Peer",46,1,16,328,1
+700,PRM_MAA_047,Manini! Kaun Tihari Baan,47,1,16,329,1
+701,PRM_MAA_048,Manini! Maan Ki Baan Buri,48,1,16,329,1
+702,PRM_MAA_049,"Sakhi Sab, Sunahu Baat It Aay",49,1,16,330,1
+703,PRM_MAA_050,"Lakhyo Piy, Kunj Bhavan Bhananat",50,1,16,330,1
+704,PRM_MAA_051,Batao Sakhi! Radhe Gaee Kauni Or,51,1,16,330,1
+705,PRM_MAA_052,"Sakhi Main, Paru Tihare Paay",52,1,16,331,1
+706,PRM_MAA_053,Manini! Kason Seekhi Maan,53,1,16,331,1
+707,PRM_MAA_054,"Shri Radhe Rani, Parun Tihare Paay",54,1,16,332,1
+708,PRM_MAA_055,Shri Radhe Rani! Laagi Buri Balay,55,1,16,332,1
+709,PRM_MAA_056,Shri Radhe Rani! Jaake Lage Soi Jaan,56,1,16,333,1
+710,PRM_MAA_057,Shri Radhe Rani! Ab Jani Kariyo Maan,57,1,16,333,1
+711,PRM_MAA_058,Shri Radhe Rani! Kehi Vidhi Tohin Samjhaun,58,1,16,333,1
+712,PRM_MAA_059,"Kunvari! Tum, Meri Jeevan Muri",59,1,16,334,1
+713,PRM_MUR_001,Ali! Murali Ke Bad Bhag Re,1,1,17,335,1
+714,PRM_MUR_002,"Ali Mori, Murali Kaun Lai",2,1,17,335,1
+715,PRM_MUR_003,Ali! Yah Murali Buri Balay,3,1,17,336,1
+716,PRM_MUR_004,"Ali! Yah, Murali Bair Pari",4,1,17,336,1
+717,PRM_MUR_005,Ari Sakhi! Kyon Mo Pai Risiyay,5,1,17,336,1
+718,PRM_MUR_006,"Bansuriya, Sakhi! Ya Lehu Chhinay",6,1,17,337,1
+719,PRM_MUR_007,"Madhur Dhuni, Murali Bajavat Kanh",7,1,17,337,1
+720,PRM_MUR_008,"Ravati Kahun, Murali Kunj Kutir",8,1,17,338,1
+721,PRM_MUR_009,"Shyam Tori, Murali Ne Julum Kari",9,1,17,338,1
+722,PRM_HOR_001,"Aja Aja Re, Aj Khelan Hori",1,1,18,339,1
+723,PRM_HOR_002,"Aju Hori Ri, Ari Ori Gori",2,1,18,339,1
+724,PRM_HOR_003,"Karat Hari, Hori Mahn Hurdang",3,1,18,340,1
+725,PRM_HOR_004,"Chanchal Chalu, Hat Taju Anchal Pat",4,1,18,341,1
+726,PRM_HOR_005,"Chalyo Sakhi, As Pichakarin Rang",5,1,18,341,1
+727,PRM_HOR_006,"Daro Daro Ri, Rang Banvari Pai",6,1,18,341,1
+728,PRM_HOR_007,"Dekho Dekho Ri, Thithori Hori Ki",7,1,18,342,1
+729,PRM_HOR_008,"Barjo Ri, Langar Kar Barjori",8,1,18,342,1
+730,PRM_HOR_009,"Bhajo Bhajo Ri, Kanh Pakado, Pakado",9,1,18,343,1
+731,PRM_HOR_010,"Bhajo Bhajo Ri, Kanh Lakhu Hori Te",10,1,18,343,1
+732,PRM_HOR_011,"Madhav Sang, Madhav Ayo Ri",11,1,18,344,1
+733,PRM_HOR_012,"Yah Chhora Hai, Sakhi Ya Chhori Hai",12,1,18,344,1
+734,PRM_HOR_013,"Yah Hori Hai, Ari Ya Hora Hai",13,1,18,345,1
+735,PRM_HOR_014,"Yah Hori Hai, Lali! Ya Barjori",14,1,18,345,1
+736,PRM_HOR_015,"Ya Kare Ne, Kare Kartab Kare",15,1,18,346,1
+737,PRM_HOR_016,"Rang Daro Na, Kanh! Daungi Gari",16,1,18,346,1
+738,PRM_HOR_017,"Rang Daro Na, Langar Nai Sari Re",17,1,18,347,1
+739,PRM_HOR_018,"Rang Daro Ri, Veer! Murali Varo",18,1,18,347,1
+740,PRM_HOR_019,"Radhe Sang, Shyam Khelain Hori",19,1,18,348,1
+741,PRM_HOR_020,"Lala! Yah, Bhala Kaun So Phag",20,1,18,348,1
+742,PRM_HOR_021,"Lal Bhaye, Lal Gulalan Lal",21,1,18,349,1
+743,PRM_HOR_022,"Lal Sang, Kheliy Hil Mil Phag",22,1,18,349,1
+744,PRM_HOR_023,"Vrindavan, Dhoom Machi Hori",23,1,18,350,1
+745,PRM_HOR_024,"Sakhi! Sab, Hvai Gaye Lalahin Lal",24,1,18,350,1
+746,PRM_HOR_025,"Hat Kholo Na, Ghunghat Pat, O Natkhat",25,1,18,350,1
+747,PRM_HOR_026,"Hat Lipat Na, Nipat Yamun Tat Pai",26,1,18,351,1
+748,PRM_HOR_027,"Hori Aai Ri, Ari Vo Nathwari",27,1,18,351,1
+749,PRM_HOR_028,"Hori Khelo Na, Shyam Sang Kou Gori",28,1,18,352,1
+750,PRM_HOR_029,"Hori Khelo Ri, Chhail Sang Rang Ghori",29,1,18,352,1
+751,PRM_HOR_030,"Hori Mein, Hare Hari Ho Ri",30,1,18,353,1
+752,PRM_VIR_001,Ankhiyan Jhar Jhar Lagi Barsan,1,1,19,354,1
+753,PRM_VIR_002,"Ankhiyan, Shyam Prem Ras Mati",2,1,19,354,1
+754,PRM_VIR_003,"Ankhiyan, Sakhi! Ya Roop Lubhani",3,1,19,355,1
+755,PRM_VIR_004,Ab Rahi Na Kahu Kaam Ki,4,1,19,355,1
+756,PRM_VIR_005,"Ari Kou, Ur Urajhi Surjhave",5,1,19,356,1
+757,PRM_VIR_006,Ari! Koi Virahini Baat Batave,6,1,19,356,1
+758,PRM_VIR_007,Ari Toy Kaha Bhayo! 'Kachhu Nahin',7,1,19,357,1
+759,PRM_VIR_008,"Ari Main, Mari Hari Binu Hay",8,1,19,357,1
+760,PRM_VIR_009,Ari Sakhi! Piy Sang Neend Gayi,9,1,19,358,1
+761,PRM_VIR_010,Ari Sakhi! Pran Kanth Chali Ay,10,1,19,358,1
+762,PRM_VIR_011,Ari Sakhi! Preeti Na Kariyo Koy,11,1,19,358,1
+763,PRM_VIR_012,Ari Sakhi! Mati Tori Bharamayi,12,1,19,359,1
+764,PRM_VIR_013,Ari Sakhi! Man Mero Kahun Jaat,13,1,19,359,1
+765,PRM_VIR_014,Ari Sakhi! Sigaro Jag Baurai,14,1,19,360,1
+766,PRM_VIR_015,"Are Man, Mohan So Bachi Rahiyo",15,1,19,360,1
+767,PRM_VIR_016,Aho Praneshvar! Pranadhar,16,1,19,361,1
+768,PRM_VIR_017,Aho Hari! Ab Na Virah Sahi Jaat,17,1,19,361,1
+769,PRM_VIR_018,"Aay Nahin, Madhav Madhav Aay",18,1,19,362,1
+770,PRM_VIR_019,"Aay Ri, Drig Barsavan Savan",19,1,19,362,1
+771,PRM_VIR_020,Udho! Aisehin Kahiyo Kanh,20,1,19,362,1
+772,PRM_VIR_021,Udho! Kaha Kahaun Tin Kahin,21,1,19,363,1
+773,PRM_VIR_022,Udho! Kahi Dijo Un Jaay,22,1,19,363,1
+774,PRM_VIR_023,Udho! Kahi Dijo Balbhrat,23,1,19,364,1
+775,PRM_VIR_024,Udho! Kahi Dijo Yah Taat,24,1,19,364,1
+776,PRM_VIR_025,Udho! Kahi Dijo Sandesh,25,1,19,364,1
+777,PRM_VIR_026,Udho! Kahiyo Un Ghanshyam,26,1,19,365,1
+778,PRM_VIR_027,Udho! Kahiyo Un Chitchor,27,1,19,365,1
+779,PRM_VIR_028,Udho! Kahiyo Un Nandlal,28,1,19,366,1
+780,PRM_VIR_029,Udho! Kahiyo Un Bhagwan,29,1,19,366,1
+781,PRM_VIR_030,Udho! Kahiyo Kripanidhan,30,1,19,366,1
+782,PRM_VIR_031,Udho! Kahiyo Nandkumar,31,1,19,367,1
+783,PRM_VIR_032,Udho! Kahiyo Shyam Sujan,32,1,19,367,1
+784,PRM_VIR_033,Udho! Kahiyo Shyamalagat,33,1,19,368,1
+785,PRM_VIR_034,Udho! Kahiyo Hari Samujhay,34,1,19,368,1
+786,PRM_VIR_035,Udho! Kahu Kab Te Agyan,35,1,19,368,1
+787,PRM_VIR_036,Udho! Kahiyo Ihai Balbhay,36,1,19,369,1
+788,PRM_VIR_037,Udho! Jaani Kahiyo Kachhu Kanha,37,1,19,369,1
+789,PRM_VIR_038,Udho! Jay Kahiyo Tum Vaay,38,1,19,370,1
+790,PRM_VIR_039,Udho! Taju Advait Vichar,39,1,19,370,1
+791,PRM_VIR_040,Udho! Tum Agyan Nidhan,40,1,19,371,1
+792,PRM_VIR_041,Udho! Tum Aye Soi Desh,41,1,19,371,1
+793,PRM_VIR_042,Udho! Tum Doun Ik Saar,42,1,19,372,1
+794,PRM_VIR_043,Udho! Tum Nahin Janat Gyan,43,1,19,372,1
+795,PRM_VIR_044,Udho! Tumahin Gyan Ko Gyan,44,1,19,372,1
+796,PRM_VIR_045,Udho! Tumahin Shabd Ko Gyan,45,1,19,373,1
+797,PRM_VIR_046,Udho! Dosh Na Kachhu Un Ay,46,1,19,373,1
+798,PRM_VIR_047,Udho! Dhani Tav Gyan Prachar,47,1,19,374,1
+799,PRM_VIR_048,Udho! Dhani Tav Gyan Vichar,48,1,19,374,1
+800,PRM_VIR_049,Udho! Dhanya Tumharo Gyan,49,1,19,374,1
+801,PRM_VIR_050,Udho! Dhanya Hamaro Bhag,50,1,19,375,1
+802,PRM_VIR_051,Udho! Balihari Yehi Gyan,51,1,19,375,1
+803,PRM_VIR_052,Udho! Bhali Kari Tum Aye,52,1,19,376,1
+804,PRM_VIR_053,Udho! Madho Ki Gati Nyari,53,1,19,376,1
+805,PRM_VIR_054,Udho! Maiya So Kahiyo Jay,54,1,19,377,1
+806,PRM_VIR_055,Udho! Yah Kahiyo Sandesh,55,1,19,377,1
+807,PRM_VIR_056,Udho! Yah Rahasya Ki Baat,56,1,19,378,1
+808,PRM_VIR_057,Udho! Yah Vedant Vichar,57,1,19,378,1
+809,PRM_VIR_058,Udho! Ihai Gyan Ko Saar,58,1,19,378,1
+810,PRM_VIR_059,Udho! Ve Sab Janan Haar,59,1,19,379,1
+811,PRM_VIR_060,Udho Saras Prem Ras Paye,60,1,19,379,1
+812,PRM_VIR_061,Udho! Sunu Charihun Shruti Saar,61,1,19,380,1
+813,PRM_VIR_062,Udho! Sunu Sudho So Gyan,62,1,19,380,1
+814,PRM_VIR_063,Udho! Ham Abla Brajnar,63,1,19,380,1
+815,PRM_VIR_064,Udho! Ham Janati Sab Baat,64,1,19,381,1
+816,PRM_VIR_065,Udho! Ham Puchhati Ik Baat,65,1,19,381,1
+817,PRM_VIR_066,Udho! Ham Bhori Brajnar,66,1,19,382,1
+818,PRM_VIR_067,Udho! Ham Matimand Gamar,67,1,19,382,1
+819,PRM_VIR_068,Udho! Hamare Aankhi Na Kaan,68,1,19,382,1
+820,PRM_VIR_069,Udho! Ham Sudhi Braj Baam,69,1,19,383,1
+821,PRM_VIR_070,Udho! Hari So Kahiyo Jay,70,1,19,383,1
+822,PRM_VIR_071,Udho! Hain Madho Kartar,71,1,19,384,1
+823,PRM_VIR_072,Udho! Hain Madho Thaghar,72,1,19,384,1
+824,PRM_VIR_073,Udho! Hvai Gaye Prem Adheer,73,1,19,384,1
+825,PRM_VIR_074,Ojhai Kari Ojha Gaye Haar,74,1,19,385,1
+826,PRM_VIR_075,"Kabahun Jani, Karen Kou Patiyay",75,1,19,385,1
+827,PRM_VIR_076,"Karahu Jani, Karen Ki Kachhu Baat",76,1,19,386,1
+828,PRM_VIR_077,"Kari Ka, Na Jane Vane",77,1,19,386,1
+829,PRM_VIR_078,"Kahat Hari, Sunu Sab Braj Banitan",78,1,19,387,1
+830,PRM_VIR_079,Kaha Sakhi! Kabahun Na Aihain Shyam,79,1,19,387,1
+831,PRM_VIR_080,Kaho Piy! Kin Tohin Rasik Banayo,80,1,19,388,1
+832,PRM_VIR_081,Kanh Ki Baat Rahi Ab Kaan,81,1,19,388,1
+833,PRM_VIR_082,"Kanh Binu, Kaise Rakhun Pran",82,1,19,388,1
+834,PRM_VIR_083,Kiye In Nainan Bantadhaar,83,1,19,389,1
+835,PRM_VIR_084,Kishori Pad Kinkar Shyam Sujan,84,1,19,389,1
+836,PRM_VIR_085,Kunvari! Tu Kitai Gayi Darpay,85,1,19,390,1
+837,PRM_VIR_086,"Kaun Yah, Virah Banayo Hay",86,1,19,390,1
+838,PRM_VIR_087,Kyon Piy! Itno Itaray Re,87,1,19,391,1
+839,PRM_VIR_088,Kyon Baat Banavati Nagari,88,1,19,391,1
+840,PRM_VIR_089,Krur! Tu Kat Akrur Kahay,89,1,19,392,1
+841,PRM_VIR_090,Krur Vah Vidhi Ya Yah Akrur,90,1,19,392,1
+842,PRM_VIR_091,"Gaye Kit, Godhan Taji Gopal",91,1,19,392,1
+843,PRM_VIR_092,"Gaye Kit, Gopan Taji Gopal",92,1,19,393,1
+844,PRM_VIR_093,"Gaye Kit, Priyatam Nandkumar",93,1,19,393,1
+845,PRM_VIR_094,"Gaye Ham, In Nainan Te Haar",94,1,19,394,1
+846,PRM_VIR_095,"Gayo Lai, Pran Pran Ko Pran",95,1,19,394,1
+847,PRM_VIR_096,Gayo Sakhi! Chaturanan Sathiyay,96,1,19,395,1
+848,PRM_VIR_097,"Chalan Chah, Tanu Taji Mathura Pran",97,1,19,395,1
+849,PRM_VIR_098,"Chalyo Kit, Lai Pranan Akrur",98,1,19,395,1
+850,PRM_VIR_099,Chhinahi Chhin Nainan Neer Bhare,99,1,19,396,1
+851,PRM_VIR_100,"Chhini Lai, In Nainan Man Chain",100,1,19,396,1
+852,PRM_VIR_101,Chhori Sakhi! Lai Gayo Mam Sindur,101,1,19,397,1
+853,PRM_VIR_102,Jiyat Na Marat Na Jiy Tan Bhat,102,1,19,397,1
+854,PRM_VIR_103,"Tajan Ko, Jaye Na Sahaj Subhay",103,1,19,398,1
+855,PRM_VIR_104,"Taji Kyon, Priyatam Braj Banitan",104,1,19,398,1
+856,PRM_VIR_105,"Dai! Mohi, Dai Peer Bepeer",105,1,19,399,1
+857,PRM_VIR_106,Drig Pat Mukut Latak Pe Ataki Gayo,106,1,19,399,1
+858,PRM_VIR_107,Dekhu Sakhi! Ayi Ritu Barsat,107,1,19,400,1
+859,PRM_VIR_108,"Dhanya Chor Siramor, Mor Priya, Pankh Mor Priya Shashikul Karo",108,1,19,400,1
+860,PRM_VIR_109,"Dheer Ab, Kaisehun Nahin Bandhat",109,1,19,402,1
+861,PRM_VIR_110,"Na Javo, Mathura! Pranadhar",110,1,19,402,1
+862,PRM_VIR_111,"Na Leja Re, Mam Pranan Pran",111,1,19,402,1
+863,PRM_VIR_112,Nahin Aye Priyatam Hay! Re,112,1,19,403,1
+864,PRM_VIR_113,"Nithur Mohi, Dai Gayo Virah Apar",113,1,19,403,1
+865,PRM_VIR_114,"Pathik Tum, Itano Kahiyo Jay",114,1,19,404,1
+866,PRM_VIR_115,"Papihara, Papi Mohi Satay",115,1,19,404,1
+867,PRM_VIR_116,"Piy Avan Kahi Gaye, Aye Na",116,1,19,404,1
+868,PRM_VIR_117,"Piy Binu, Kaisehun Jiy Nahin Chain",117,1,19,405,1
+869,PRM_VIR_118,"Piy Binu, Mo Kahn Kachhu Na Suhay",118,1,19,405,1
+870,PRM_VIR_119,"Piy Binu, Pyari Gayi Bauray",119,1,19,406,1
+871,PRM_VIR_120,Pirovati Radha Ansuvan Haar,120,1,19,406,1
+872,PRM_VIR_121,Puni Sharat Purnima Aa Gayi,121,1,19,407,1
+873,PRM_VIR_122,"Pran Hit, Pavas Greesham Dhayo",122,1,19,407,1
+874,PRM_VIR_123,Batao Sakhi! Kaise Dharun Main Dheer,123,1,19,407,1
+875,PRM_VIR_124,Bali Jaun Kapat Chat Saar Ki,124,1,19,408,1
+876,PRM_VIR_125,"Bar Ik, Aao Pranadhar",125,1,19,408,1
+877,PRM_VIR_126,"Veer! Haun, Dharaun Kaun Vidhi Dheer",126,1,19,409,1
+878,PRM_VIR_127,Bedardi! Kyon Itano Itarat,127,1,19,409,1
+879,PRM_VIR_128,"Bairi Basant, Sakhi! Puni Aayo",128,1,19,410,1
+880,PRM_VIR_129,"Bhaye Dvai Din Ke, Kai Hvai Hay",129,1,19,410,1
+881,PRM_VIR_130,Bhayo Sakhi! Ab So Sukh Sapno,130,1,19,410,1
+882,PRM_VIR_131,"Bhramar! Tu, Jani Gun Gun Gunjar",131,1,19,411,1
+883,PRM_VIR_132,"Bhramar! Tu, Vritha Karat Manuhar",132,1,19,411,1
+884,PRM_VIR_133,Man Bhavan Savan Ay Re,133,1,19,412,1
+885,PRM_VIR_134,"Madhav! Ab Na, Tumahin Patiyaun",134,1,19,412,1
+886,PRM_VIR_135,Madho! Gaye Den Bhal Gyan,135,1,19,413,1
+887,PRM_VIR_136,Madho! Jaun Tumahin Balihar,136,1,19,413,1
+888,PRM_VIR_137,Madho! Tum Pure Thaghar,137,1,19,413,1
+889,PRM_VIR_138,Madho! Tum Mohi Bhale Pathaye,138,1,19,414,1
+890,PRM_VIR_139,Madho! Dhanya Dhanya Brajnar,139,1,19,414,1
+891,PRM_VIR_140,Madho! Puravahu Mam Abhilas,140,1,19,415,1
+892,PRM_VIR_141,Madho! Bhal Pathyo Sandesh,141,1,19,415,1
+893,PRM_VIR_142,Madho! Mani Lai Ham Haar,142,1,19,415,1
+894,PRM_VIR_143,Madho! Mohi Pathyo Vohi Des,143,1,19,416,1
+895,PRM_VIR_144,Madho! Mohi Lootin Brajnar,144,1,19,416,1
+896,PRM_VIR_145,Madho! Ham Manat Abhar,145,1,19,417,1
+897,PRM_VIR_146,Mujh Virahini Ko Virah Satave,146,1,19,417,1
+898,PRM_VIR_147,"Main Kaisi Karun, Mohi Kachhu Na Bhaye",147,1,19,418,1
+899,PRM_VIR_148,Mo Sam Kaun Abhagini Maat,148,1,19,418,1
+900,PRM_VIR_149,"Yah Maun Kaal Lee, Ka Lali",149,1,19,418,1
+901,PRM_VIR_150,"Rahat In, Nainan Nit Barsat",150,1,19,419,1
+902,PRM_VIR_151,Rahi Sakhi! Baat Tor Ya Mor,151,1,19,419,1
+903,PRM_VIR_152,Rain Din Talafi Rahe Dou Nain,152,1,19,420,1
+904,PRM_VIR_153,"Rain Din, Nainan Chain Parai Na",153,1,19,420,1
+905,PRM_VIR_154,Rain Din Nainan Neer Dhare,154,1,19,421,1
+906,PRM_VIR_155,Rain Din Virahini Talafat Jaat,155,1,19,421,1
+907,PRM_VIR_156,"Lakhi Piy, Ja Din Mridu Muskay",156,1,19,421,1
+908,PRM_VIR_157,Lakhi Sakhi! Jab Te Sundar Shyam,157,1,19,422,1
+909,PRM_VIR_158,Lakho Jani! Kanh Ki Muskan,158,1,19,422,1
+910,PRM_VIR_159,"Lagi Ri Mohi, Shyam Drigan Ki Chot",159,1,19,423,1
+911,PRM_VIR_160,"Laag Ur, Hay Virah Ki Aag",160,1,19,423,1
+912,PRM_VIR_161,"Lal Ko, Jaal Bhali Main Jani",161,1,19,424,1
+913,PRM_VIR_162,"Viyogini, Ansuvan Haar Piroy",162,1,19,424,1
+914,PRM_VIR_163,"Virah Dukh, Kahi Na Jay Sahi Jaay",163,1,19,425,1
+915,PRM_VIR_164,Shyam! Ab Begi Bachavo Ji,164,1,19,425,1
+916,PRM_VIR_165,"Shyam Kat, Etik Bhaye Kathor",165,1,19,425,1
+917,PRM_VIR_166,"Shyam Binu, Bhaee Shyam Haun Veer",166,1,19,426,1
+918,PRM_VIR_167,Shyam! Haun Yogini Bhesh Banaihaun,167,1,19,426,1
+919,PRM_VIR_168,Shri Radhe! Tore Kaun Balay Lagi,168,1,19,427,1
+920,PRM_VIR_169,"Sakhan Ik, Paati Likhi Banay",169,1,19,427,1
+921,PRM_VIR_170,"Sakhin Tanu, Binu Priyatam Piyaran",170,1,19,427,1
+922,PRM_VIR_171,"Sakhi, Puni Varsha Ritu Aa Gayi",171,1,19,428,1
+923,PRM_VIR_172,"Sakhi! In, Ankhiyan Kachhu Na Lakhay",172,1,19,428,1
+924,PRM_VIR_173,"Sakhi In, Ankhiyan Ko Samujhay",173,1,19,429,1
+925,PRM_VIR_174,Sakhi! In Kanan Ka Na Kari,174,1,19,429,1
+926,PRM_VIR_175,Sakhi! In Nainan Kaha Karun,175,1,19,429,1
+927,PRM_VIR_176,"Sakhi Kou, Kou Upay Bataray",176,1,19,430,1
+928,PRM_VIR_177,"Sakhi Kou, Deu Vaid Bulavay",177,1,19,430,1
+929,PRM_VIR_178,"Sakhi! Toy, Yog, Viyog Ki Doy",178,1,19,431,1
+930,PRM_VIR_179,"Sakhi! Toy, Kaun Ki Deethi Lagi",179,1,19,431,1
+931,PRM_VIR_180,"Sakhi! Piya, Atishay Saral Subhay",180,1,19,432,1
+932,PRM_VIR_181,"Sakhi! Main, Bhaee Andh Anuhar",181,1,19,432,1
+933,PRM_VIR_182,"Sakhi! Main, Suni Kaali Ik Baat",182,1,19,432,1
+934,PRM_VIR_183,"Sakhi! Mohi, Chandrakiran Tadpay",183,1,19,433,1
+935,PRM_VIR_184,"Sakhi! Moy, Bhayo Vidhata Baam",184,1,19,433,1
+936,PRM_VIR_185,"Sakhi! Mohi, Hot Na As Vishwas",185,1,19,434,1
+937,PRM_VIR_186,"Sakhi! Yah, Bad Acharaj Mohi Aavat",186,1,19,434,1
+938,PRM_VIR_187,"Sakhi! Ye, Ankhiyan Gayin Patharay",187,1,19,435,1
+939,PRM_VIR_188,"Sakhi! Ye, Kanan Bahut Bure",188,1,19,435,1
+940,PRM_VIR_189,"Sakhi! Ye, Kare Sab Thaghar",189,1,19,435,1
+941,PRM_VIR_190,"Sakhi! Ye, Drig Na Drigan Sukh Paye",190,1,19,436,1
+942,PRM_VIR_191,"Sakhi! Shashi, Kiran Agini Tanu Layo",191,1,19,436,1
+943,PRM_VIR_192,"Sakhi! Sunu, As Mam Ur Parteeti",192,1,19,437,1
+944,PRM_VIR_193,"Sakhi! Sunu, Samay Hot Balwan",193,1,19,437,1
+945,PRM_VIR_194,"Sakhi! Ham, In Panchan Te Haare",194,1,19,437,1
+946,PRM_VIR_195,"Sataye, Shashi Sigari Nishi Hay",195,1,19,438,1
+947,PRM_VIR_196,Savatiya Nindiya Mohi Sataye,196,1,19,438,1
+948,PRM_VIR_197,Sahi Jaye Virah Nahin Hay Re,197,1,19,439,1
+949,PRM_VIR_198,"Suni In, Kanan Jab Te Taan",198,1,19,439,1
+950,PRM_VIR_199,Suni Sakhi! Ja Din Te Mridu Bain,199,1,19,440,1
+951,PRM_VIR_200,Suni Sakhi! Ja Din Te Piy Bain,200,1,19,440,1
+952,PRM_VIR_201,"Suni Sakhi, Hai Kou Ik Bhagwan",201,1,19,440,1
+953,PRM_VIR_202,"Surati Nahin, Bisrati Sundar Shyam",202,1,19,441,1
+954,PRM_VIR_203,"Hamaro, Jeevan Dhan Ghanshyam",203,1,19,441,1
+955,PRM_VIR_204,Hamaro Sahaj Sanehi Shyam,204,1,19,442,1
+956,PRM_VIR_205,"Hamein Bas, Ek Shyam So Kaam",205,1,19,442,1
+957,PRM_VIR_206,"Hay Dai, Yah Kaisi Bhaee Ri",206,1,19,443,1
+958,PRM_VIR_207,"Hay Piy, Deihain As Bisaray",207,1,19,443,1
+959,PRM_VIR_208,"Hay Mora, Piya Binu Jiya Ghabaray",208,1,19,443,1
+960,PRM_VIR_209,Hay! Mohi Pal Chhin Virah Satavat,209,1,19,444,1
+961,PRM_VIR_210,"Hay! Mohi, Piy Binu Kachhu Na Suhay",210,1,19,444,1
+962,PRM_VIR_211,"Hay Yah, Kaisi Lagi Balay",211,1,19,445,1
+963,PRM_VIR_212,"Hay Sakhi, Kaise Hvai Gaye Shyam",212,1,19,445,1
+964,PRM_VIR_213,"Hay! Hiy, Kaiso Tav Akroor",213,1,19,446,1
+965,PRM_VIR_214,Ho Rasiya! Kas Surati Bisari,214,1,19,446,1
+966,PRM_RAS_001,"Atako Drig, Lakhi Natkhat Pat Ko",1,1,20,447,1
+967,PRM_RAS_002,"Aju Nikunj Manju Bich Piu Ko, Pyari Nij Kar Karati Singar",2,1,20,447,1
+968,PRM_RAS_003,"Ayo Braj, Ras Bechan Varo",3,1,20,449,1
+969,PRM_RAS_004,"Aiso Prem Badhyo Brajvasin, Jamein Brahm Rahyo Bharamay",4,1,20,449,1
+970,PRM_RAS_005,"Chhavi Nidhi Ras Nidhi Prem Sudha Nidhi, Radhe Shri Vrishbhanudular",5,1,20,450,1
+971,PRM_RAS_006,"Jare Jare, Jar Ja, Harjai",6,1,20,452,1
+972,PRM_RAS_007,"Dekho Dekho Ri, Gwal Balan Yari",7,1,20,452,1
+973,PRM_RAS_008,"Dhani Dhani Tin Braj Gop Vadhutin, Jinko Chakar Brahm Saday",8,1,20,453,1
+974,PRM_RAS_009,"Dhan Dhan Rasikan Dhan Govardhan, Jane Brahm Liyo Biramay",9,1,20,454,1
+975,PRM_RAS_010,"Dhan Dhan Rasikan Dhan Vrindavan, Jaaki Mahima Varani Na Jaye",10,1,20,455,1
+976,PRM_RAS_011,Balihari Hai Tihari Banavari,11,1,20,457,1
+977,PRM_RAS_012,"Brajras Barasi Rahyo Braj Bithin, Gyani Binu Jaane Bharamay",12,1,20,457,1
+978,PRM_RAS_013,"Mori Tori Lar, Ori Gori! Nand Ko Ri",13,1,20,459,1
+979,PRM_RAS_014,"Ya Braj Ki, Reeti Nirali Hai",14,1,20,459,1
+980,PRM_RAS_015,"Rasikan Ki, Gati Rasikan Jane",15,1,20,460,1
+981,PRM_RAS_016,"Lakhi Ras Barsano Barsano, Kotin Brahmanand Lajay",16,1,20,460,1
+982,PRM_RAS_017,Vari Vari Chhavi Chhail Bihari Ki,17,1,20,461,1
+983,PRM_RAS_018,"Vari Vari Chhavi, Mor Mukut Vari",18,1,20,462,1
+984,PRM_RAS_019,"Vari Vari Chhavi, Vari Nathwari Ki",19,1,20,462,1
+985,PRM_RAS_020,Vari Vari Jaun Vari Banavari Pai,20,1,20,463,1
+986,PRM_RAS_021,"Vrindavan, Rasikan Rajdhani",21,1,20,464,1
+987,PRM_RAS_022,"Saras Surati Ras Saras So Rati Ras, Barasat Vrinda Vipin Majhar",22,1,20,464,1
+988,PRM_PRA_001,"Apanapan Rakhna, Mere Ghanshyam",1,1,21,467,1
+989,PRM_PRA_002,"Albelo Hamaro Yaar, Prem Ke Bandhan Mein",2,1,21,467,1
+990,PRM_PRA_003,"Ore Tore Man Kapat Khatai Ri, Ja Jare Jare Harjai",3,1,21,468,1
+991,PRM_PRA_004,Karan Lage Mohan Ab Chori,4,1,21,469,1
+992,PRM_PRA_005,Chhuvo Jani Pyare! Mohi Dar Laage,5,1,21,470,1
+993,PRM_PRA_006,"Tu Bhaye, Teri Preeti Na Bhaye Piy",6,1,21,470,1
+994,PRM_PRA_007,"Tu Bhori Bhari Vari Vari Jay Ri, Vari Banvari Pai",7,1,21,471,1
+995,PRM_PRA_008,"Nathwari Tihari Balihar, Pyari Chhavi Ka Kahno",8,1,21,472,1
+996,PRM_PRA_009,"Nanddulare, Radha Ju Ke Pyare, Pran Hamare, Jaun Tihari Balihar",9,1,21,473,1
+997,PRM_PRA_010,"Nandlal Pyare, Yashuda Dulare, Nainon Ke Tare, Karun Tihari Manuhar",10,1,21,474,1
+998,PRM_PRA_011,"Na Ri Jane Kachhu Reeti Rasvari Ri, Anari Vari Banvari",11,1,21,475,1
+999,PRM_PRA_012,"Nirmohiya Son Neha Lagay, Hay! Main Luti Gayi Ri",12,1,21,476,1
+1000,PRM_PRA_013,"Balbhrat Satavai Din Raat Ri, Maat! Ri Sunu Baat Ri",13,1,21,477,1
+1001,PRM_PRA_014,"Vaidava Anari, Nari Dhar Bharmave Re",14,1,21,478,1
+1002,PRM_PRA_015,"Bhaju Radhe Govind Ghanshyam Re, Bhaju Man Shri Radhe",15,1,21,479,1
+1003,PRM_PRA_016,"Bhaye Mohan Son Naina Char, Ari Sunu O Sajni",16,1,21,480,1
+1004,PRM_PRA_017,"Mohi Leeno Mol Binu Daam Ri, Kamari Vare Ne",17,1,21,480,1
+1005,PRM_PRA_018,"Liy Faansi Gale Mahn Daar, Ab Ka Soch Kare",18,1,21,481,1
+1006,PRM_PRA_019,"Shyam Sundar Son Karike Pyar, Rahi Nahin Katahun Ki",19,1,21,482,1
+1007,PRM_PRA_020,"Shyamsundar Hamaro Yaar, Lakhan Ko Jiya Lalake",20,1,21,483,1
+1008,PRM_PRA_021,"Shri Radhe Hamari Sarkar, Phikir Mohi Kahe Ki",21,1,21,484,1
+1009,PRM_PRA_022,"Saras Kishori, Vayas Ki Thori, Rati Ras Bori, Kijai Kripa Ki Kor",22,1,21,485,1
+1010,BRM1_P_001,"Aja Aja Aja Aja, Puni Braj Brajras Barsa Ja",1,2,,A2,1
+1011,BRM1_P_002,"Aja Pyari Pyari Aja, Aja Bhori Bhari Pyari Aja",2,2,,A2,1
+1012,BRM1_P_003,Aja Radharani Aja Vrindavan Thakurani,3,2,,A2,1
+1013,BRM1_P_004,"Ek Prem Bhikhari Maa, Aya Tav Dware Maa",4,2,,A2,1
+1014,BRM1_P_005,Aiso Mam Braj Chanda Anand Kanda,5,2,,A2,1
+1015,BRM1_P_006,"Gaie, Radhe Radhe Radhe Radhe Radhe",6,2,,A3,1
+1016,BRM1_P_007,"Gao Naam Nit Radha Radha, Dhyavo Roop Nit Radha Radha",7,2,,A3,1
+1017,BRM1_P_008,"Gopijan Vallabh Shyam, Radheraman Shyam",8,2,,A3,1
+1018,BRM1_P_009,Govind Jai Jai Gopal Jai Jai,9,2,,A3,1
+1019,BRM1_P_010,Jai Jai Jeevan Dhan Nandnandan,10,2,,A3,1
+1020,BRM1_P_011,"Jai Jai Barsane Vari, Jai Jai Radha Pyari",11,2,,A4,1
+1021,BRM1_P_012,Jai Jai Bhanunandini Jai Jai Nandnandan,12,2,,A4,1
+1022,BRM1_P_013,"Jai Jai Mere Guruvar, Jai Jai Mere Giridhar",13,2,,A4,1
+1023,BRM1_P_013(i),"Guru Brahma Guru Vishnu, Guru Hi Maheshvar",13(i),2,,A4,1
+1024,BRM1_P_014,Jai Jai Radha Prandhan Jai Jai Nandnandan,14,2,,A4,1
+1025,BRM1_P_015,Jai Jai Vrindavipin Bihari Banvari,15,2,,A5,1
+1026,BRM1_P_016,Jai Jai Shyama Jai Jai Shyam De Do Prem Nishkam,16,2,,A5,1
+1027,BRM1_P_017,Jai Jai Shyama Jai Jai Shyam,17,2,,A5,1
+1028,BRM1_P_018,"Jai Jai Shyama Jai Shyam, Jai Jai Braj Jai Brajbam",18,2,,A5,1
+1029,BRM1_P_019,Jai Jai Shyama Shyam Jai Jai,19,2,,A5,1
+1030,BRM1_P_020,"Jai Jai Shyama Shyam, Shyama Shyam Shyama Shyam",20,2,,A6,1
+1031,BRM1_P_021,Jai Jayati Jayati Radhe Radhe,21,2,,A6,1
+1032,BRM1_P_022,"Jai Nandnanda Brajchanda, Balmukunda Sukhkanda",22,2,,A6,1
+1033,BRM1_P_023,"Jai Barsane Vari Pyari, Jai Ras Barsane Vari",23,2,,A6,1
+1034,BRM1_P_024,"Jai Radhe Jai Govinda Jai, Jai Radhe Jai Govinda",24,2,,A6,1
+1035,BRM1_P_025,"Jai Shri Radhe, Jai Shri Radhe, Jai Shri Radhe, Jai Shri Radhe",25,2,,A6,1
+1036,BRM1_P_026,Jai Ho Jai Ho Jai Ho Shri Shyama,26,2,,A7,1
+1037,BRM1_P_027,"Jai Ho Barsane Vari Pyari, Jai Ho Banvari",27,2,,A7,1
+1038,BRM1_P_028,Jayati Jagadguru Jai Jai Guruvar,28,2,,A7,1
+1039,BRM1_P_029,"Thakurani Radherani, Thakurani Radherani",29,2,,A7,1
+1040,BRM1_P_030,Tere To Hain Jeevandhan Nandnandan,30,2,,A7,1
+1041,BRM1_P_031,"Dou Thakur Yugal Kishor, Dou Rasikan Ko Sirmor",31,2,,A8,1
+1042,BRM1_P_032,"Nandnanda, Sukhkanda, Vrindavan Chanda",32,2,,A8,1
+1043,BRM1_P_033,Nathwari Banvari Nathwari Banvari,33,2,,A8,1
+1044,BRM1_P_034,"Nahin Bhukti Chahat Radhe, Nahin Mukti Chahat Radhe",34,2,,A8,1
+1045,BRM1_P_035,Patitan Apnavani Vari Pyari,35,2,,A8,1
+1046,BRM1_P_036,"Pyari Pyari Pyari, Bhori Bhari Pyari",36,2,,A8,1
+1047,BRM1_P_037,Pyari Pyari Barsane Vari Pyari,37,2,,A9,1
+1048,BRM1_P_038,Pyari Pyari Bhori Bhari Barsane Vari Pyari,38,2,,A9,1
+1049,BRM1_P_039,"Pyari Pyari Bhori Bhari Pyari, Japai Vari Vari Banvari",39,2,,A9,1
+1050,BRM1_P_040,Pyari Pyari Bhori Bhari Rangeeli Mahalvari,40,2,,A9,1
+1051,BRM1_P_041,Pyare Pyare Govind Pyari Pyari Radhe,41,2,,A9,1
+1052,BRM1_P_042,"Pran Pran Prandhan, Pran Nath Mere",42,2,,A10,1
+1053,BRM1_P_043,"Barsane Vari Pyari Radhe, Barsane Vari Pyari Radhe",43,2,,A10,1
+1054,BRM1_P_044,Balihari Balihari Barsane Vari,44,2,,A10,1
+1055,BRM1_P_045,"Braj Ras Barsane Vari, Meri Barsane Vari",45,2,,A10,1
+1056,BRM1_P_046,Brajrasvari Bhanudulari Barsane Vari Pyari,46,2,,A10,1
+1057,BRM1_P_047,"Bhaj Shri Govindam, Bhaj Shri Govindam",47,2,,A11,1
+1058,BRM1_P_048,Bhaj Giridhar Brajdhar Murlidhar,48,2,,A11,1
+1059,BRM1_P_049,Bhaj Radharani Sukhdani Raskhani,49,2,,A11,1
+1060,BRM1_P_050,Bhajo Giridhar Govind Gopala,50,2,,A11,1
+1061,BRM1_P_051,"Mam Swamini Shyama, Gajgamini Shyama",51,2,,A11,1
+1062,BRM1_P_052,"Madhav Shri Radhe Aradhe, Radhe Madhav Aradhe",52,2,,A12,1
+1063,BRM1_P_053,"Madhavam Bhaj, Madhavam Bhaj, Madhavam Bhaj, Madhavam",53,2,,A12,1
+1064,BRM1_P_054,"Meri Gati Radhe, Meri Gati Govind",54,2,,A12,1
+1065,BRM1_P_055,"Meri Barsane Vari, Mero Banvari",55,2,,A12,1
+1066,BRM1_P_056,Meri Radherani Meri Thakurani,56,2,,A12,1
+1067,BRM1_P_057,"Meri Radherani, Braj Thakurani",57,2,,A13,1
+1068,BRM1_P_058,Meri Thakurani Maharani Radherani,58,2,,A13,1
+1069,BRM1_P_059,"Meri Thakurani Shri Radherani, Brajraskhani Shri Radherani",59,2,,A13,1
+1070,BRM1_P_060,"Meri Nidhi Radhe, Meri Nidhi Madhav",60,2,,A13,1
+1071,BRM1_P_061,Meri Pyari Pyari Barsane Vari Pyari,61,2,,A13,1
+1072,BRM1_P_062,"Meri Pyari Bhori Bhari, Balihari Hai Balihari",62,2,,A14,1
+1073,BRM1_P_063,"Meri Rasik Rangeeli Radha, Meri Gun Garveeli Radha",63,2,,A14,1
+1074,BRM1_P_064,"Meri Radhe Main Radhe Ki, Meri Radhe Main Radhe Ki",64,2,,A14,1
+1075,BRM1_P_065,"Meri Radherani Meri, Radherani Meri",65,2,,A14,1
+1076,BRM1_P_066,Meri Radherani   Raskhani,66,2,,A14,1
+1077,BRM1_P_067,Meri Shri Barsane Vari Ki Jai,67,2,,A15,1
+1078,BRM1_P_068,Mere Nandnandan Mere Nandnandan,68,2,,A15,1
+1079,BRM1_P_069,"Mero Radhika Raman, Mero Nandnandan",69,2,,A15,1
+1080,BRM1_P_070,Mero Jeevan Nandnandan Radhe,70,2,,A15,1
+1081,BRM1_P_071,"Mero Jeevan Yashuda Lalan, Mero Prandhan Radhika Raman",71,2,,A15,1
+1082,BRM1_P_072,"Mero Piy Banvari, Main To Vapai Vari Vari",72,2,,A16,1
+1083,BRM1_P_073,"Raja Ram Ram Ram, Sita Ram Ram Ram",73,2,,A16,1
+1084,BRM1_P_074,"Radha Meri Gati Mati, Radha Pad Meri Rati",74,2,,A16,1
+1085,BRM1_P_075,"Radha Meri Radha Meri Radha, Radha Meri Radha Meri Radha",75,2,,A16,1
+1086,BRM1_P_076,"Radha Radha Radha Radha, Krishna Krishna Krishna Krishna",76,2,,A17,1
+1087,BRM1_P_077,"Radham Vande Punah Punah, Krishnam Vande Punah Punah",77,2,,A17,1
+1088,BRM1_P_078,Radharani Thakurani Sukhdani Ki Jai,78,2,,A17,1
+1089,BRM1_P_079,"Radhavallabh Mero Vallabh, Madan Mohan Mero Mohan",79,2,,A17,1
+1090,BRM1_P_080,"Radhe Krishna Radhe Krishna Radhe, Radhe Krishna Radhe Krishna Radhe",80,2,,A17,1
+1091,BRM1_P_081,Radhe Kahen Shyam Bhajo Shyam Kahen Radhe,81,2,,A18,1
+1092,BRM1_P_082,"Radhe Govinda, Radhe Govinda",82,2,,A18,1
+1093,BRM1_P_083,Radhe Krishna Radhe Jai Radhe Krishna Radhe,83,2,,A18,1
+1094,BRM1_P_084,"Radhe Govinda Govinda Govinda, Radhe Radhe Govinda",84,2,,A18,1
+1095,BRM1_P_085,"Radhe Govinda Govinda Radhe Aa, Radhe Radhe Radhe Aa",85,2,,A19,1
+1096,BRM1_P_086,Radhe Govinda Govinda Radhe Govinda,86,2,,A19,1
+1097,BRM1_P_087,"Radhe Govinda Govinda Radhe, Radhe Govinda Govinda Radhe",87,2,,A19,1
+1098,BRM1_P_088,"Radhe Govinda Govinda Radhe, Radhe Govinda Govinda Radhe",88,2,,A19,1
+1099,BRM1_P_089,"Radhe Govinda Govinda Radhe, Tohi Bhulun Nahin Pal Adhe",89,2,,A20,1
+1100,BRM1_P_090,"Radhe Madhav Radhe Madhav, Radhe Radhe Radhe Madhav",90,2,,A20,1
+1101,BRM1_P_091,Radhe Radhe Govind Govind Radhe,91,2,,A20,1
+1102,BRM1_P_092,Radhe Radhe Govind Govind Radhe,92,2,,A20,1
+1103,BRM1_P_093,Radhe Radhe Govind Govind Radhe Radhe,93,2,,A20,1
+1104,BRM1_P_094,"Radhe Radhe Govind Govind Radhe, Radhe Radhe Govind Govind Radhe",94,2,,A21,1
+1105,BRM1_P_095,Radhe Radhe Govind Govind Radhe Radhe,95,2,,A21,1
+1106,BRM1_P_096,Radhe Radhe Govind Govind Radhe,96,2,,A21,1
+1107,BRM1_P_097,Radhe Radhe Prem Agadhe Radhe Radhe,97,2,,A22,1
+1108,BRM1_P_098,Radhe Radhe Prem Agadhe,98,2,,A22,1
+1109,BRM1_P_099,"Radhe Radhe Radhe, Prem Agadhe",99,2,,A22,1
+1110,BRM1_P_100,Radhe Radhe Radhe Radhe Prem Agadhe Radhe,100,2,,A22,1
+1111,BRM1_P_101,Radhe Radhe Radhe Radhe Prem Agadhe,101,2,,A22,1
+1112,BRM1_P_102,Radhe Aa Radhe Aa Radhe Aa Radhe Aa,102,2,,A23,1
+1113,BRM1_P_103,Radhe Radhe Radherani Radherani,103,2,,A23,1
+1114,BRM1_P_104,"Radhe Radhe Shri Radhe Radhe Radhe, Radhe Radhe Shri Radhe",104,2,,A23,1
+1115,BRM1_P_105,"Radhe Radhe Shri Radhe, Radhe Radhe Shri Radhe",105,2,,A23,1
+1116,BRM1_P_106,Radherani Radherani Radherani,106,2,,A24,1
+1117,BRM1_P_107,Radherani Radherani Radherani Radherani,107,2,,A24,1
+1118,BRM1_P_108,"Shyam Bole Shyama Shyama, Shyama Bolen Shyam",108,2,,A24,1
+1119,BRM1_P_109,Shyam Shyama Shyam Shyama Shyama Aa,109,2,,A24,1
+1120,BRM1_P_110,Shyama Piyen Shyam Ras Shyam Ras Shyama,110,2,,A25,1
+1121,BRM1_P_111,Shyama Shyam Shyama Shyam Shyama Shyam,111,2,,A25,1
+1122,BRM1_P_112,"Shyama Shyam Shyama Shyam, Shyama Shyam Shyama Shyam",112,2,,A25,1
+1123,BRM1_P_113,"Shyama Shyam, Shyama Shyam, Shyama Shyam, Shyama Shyam",113,2,,A25,1
+1124,BRM1_P_114,"Hamari Radherani Radherani Radherani, Hamari Radherani Radherani",114,2,,A26,1
+1125,BRM1_P_115,"Hamari Radherani, Hamari Radherani",115,2,,A26,1
+1126,BRM1_P_116,Hari Bol Hari Bol Hari Bol Hari Hari Bol Hari Bol,116,2,,A26,1
+1127,BRM1_P_117,"Hari Bol Hari Hari Bol, Hari Bol Hari Hari Bol",117,2,,A26,1
+1128,BRM1_P_118,"Hari Bol Hari Hari Hari Bol, Hari Hari Hari Bol",118,2,,A26,1
+1129,BRM1_P_119,Hari Hari Bol Bol Hari Bol,119,2,,A27,1
+1130,BRM1_P_120,Hare Ram Hare Ram Ram Ram Hare Hare,120,2,,A27,1
+1131,BRM1_001,"Guruh Kripalurmam Sharanam, Vandeham Sadgurucharanam",1,2,,2,1
+1132,BRM1_002,Jai Jai Jai Sadguru Sarkar,2,2,,3,1
+1133,BRM1_003,Pratham Naman Guruvar Puni Giridhar,3,2,,4,1
+1134,BRM1_004,Aja Aja Puni Braj Aja Nandnandan,4,2,,7,1
+1135,BRM1_005,Aja Nandnandan Aja Nandnandan,5,2,,7,1
+1136,BRM1_006,"Aja Pranahun Te Pyare, Aja Vrindavan Vare",6,2,,9,1
+1137,BRM1_007,"Krishna Eva Mam Swami, Krishna Eva Sakha Mam",7,2,,11,1
+1138,BRM1_008,"Gun Gao Re Mana, Radharamana",8,2,,11,1
+1139,BRM1_009,Chintay Chitta Chiram Hari Charanam,9,2,,12,1
+1140,BRM1_010,"Jai Jai Nandnanda, Brajchanda, Anandkanda Govinda",10,2,,12,1
+1141,BRM1_011,"Jai Jai Radharamana, Radharamana",11,2,,15,1
+1142,BRM1_011(i),Jai Jai Nandnandana Nandnandana,11(i),2,,15,1
+1143,BRM1_012,Jai Satghan Chitghan Anandghan,12,2,,16,1
+1144,BRM1_012(i),Jai Vrishabhanudulari Pyari,12(i),2,,16,1
+1145,BRM1_013,"Jo Piy Ruchi Mahan Ruchi Rakhe, Premras Soi Chakhe Re",13,2,,17,1
+1146,BRM1_014,"Tum Mere The Mere Ho Mere Rahoge, Bahakun Na Ab Bahkane Se",14,2,,18,1
+1147,BRM1_014(i),"Jai Radhe Jai Govinda Jai, Jai Radhe Jai Govinda",14(i),2,,20,1
+1148,BRM1_014(ii),"Jai Barsane Vari Pyari, Jai Ras Barsane Vari",14(ii),2,,20,1
+1149,BRM1_015,"Teri Yari Pai Bihari, Main To Vari Tan Man",15,2,,20,1
+1150,BRM1_016,Nahin Bisarat Sakhi Chhail Bihari,16,2,,21,1
+1151,BRM1_017,"Pyari Ju Ke Pyare Hain, Pyare Pyare Pyare Hain",17,2,,22,1
+1152,BRM1_018,"Pran Priyatam, Prandhan Mam, Pranvallabh Pahi Maam",18,2,,23,1
+1153,BRM1_019,"Balihar Brajendra Kumar, Teri Mahima Aparampar",19,2,,24,1
+1154,BRM1_019(i),Radhe Radhe Radhe Rani Radhe Rani,19(i),2,,24,1
+1155,BRM1_019(ii),Nathwari Banvari Nathwari Banvari,19(ii),2,,25,1
+1156,BRM1_020,"Banke Bihari Ju Pai, Vari Vari Vari Vari",20,2,,25,1
+1157,BRM1_021,"Brajraj Aaj Phir Aja, Braj Mahn Brajras Barsa Ja",21,2,,26,1
+1158,BRM1_022,Bhaj Pyaro Pyaro Pyaro Pranan Pyaro,22,2,,27,1
+1159,BRM1_022(i),"Bhaj Pyaro Rang Neelo, Ambar Peelo",22(i),2,,27,1
+1160,BRM1_023,"Matwari Pyari Chal, Mero Yashuda Ko Lal",23,2,,28,1
+1161,BRM1_024,"Man Tero Sancho Yaar, Brajrajkumar",24,2,,29,1
+1162,BRM1_025,"Meri Radharaman Son Yari, Tan Man Dhan Un Par Vari",25,2,,31,1
+1163,BRM1_026,"Mere Pranan Pyare Aja, Mere Nainan Tare Aja",26,2,,32,1
+1164,BRM1_026(i),Aja Aja Aja Aja,26(i),2,,33,1
+1165,BRM1_027,Mere Man Mein Samay Gayo Sanvariya,27,2,,34,1
+1166,BRM1_028,"Mero Radharaman Chit Chor, Tuk Herahu Hamarihun Or",28,2,,35,1
+1167,BRM1_029,"Mero Radha Raman, Mero Jeevan Dhan",29,2,,36,1
+1168,BRM1_030,Rasikan Ko Sirmor Mor Piy!,30,2,,41,1
+1169,BRM1_031,Radhavallabh Mero Pranan Pran,31,2,,42,1
+1170,BRM1_032,Hamaro Piy Nandnandan Banvari,32,2,,43,1
+1171,BRM1_033,Ab To Kripa Karo Shri Radhe!,33,2,,46,1
+1172,BRM1_033(i),Meri Radhe Prem Agadhe!,33(i),2,,47,1
+1173,BRM1_034,Albeli Sarkar Vrishabhanudular,34,2,,48,1
+1174,BRM1_035,"Aja Aja Daras Dikha Ja, Aja Barsane Vari",35,2,,49,1
+1175,BRM1_036,Aja Aja Radhe Aake Na Ja Meri Radhe,36,2,,50,1
+1176,BRM1_037,"Aja Pyari Bhanudulari, Aja Barsane Vari",37,2,,54,1
+1177,BRM1_038,"Aisi Meri Radhe Rani, Prem Sukhdani",38,2,,57,1
+1178,BRM1_039,"O Pyari Pyari Pyari, Pyari Barsane Vari",39,2,,57,1
+1179,BRM1_040,O Maa Shyama Teri Jo Charan Sharan Aye,40,2,,58,1
+1180,BRM1_041,Kadamb Ki Dari Jhulen Radha Pyari,41,2,,58,1
+1181,BRM1_042,Karm Gyan Yog Te Na Milo Tum Pyari,42,2,,59,1
+1182,BRM1_043,Govind Radhe Radhe Govind Radhe,43,2,,61,1
+1183,BRM1_044,Jai Jai As Vrishabhanu Kishori,44,2,,63,1
+1184,BRM1_045,Jai Jai Aisi Mam Thakurani,45,2,,65,1
+1185,BRM1_046,"Jai Jai Piy Pyari, Sukumari, Bhori Bhari Nathwari",46,2,,66,1
+1186,BRM1_047,Jai Jai Barsane Vari Pyari Pyari Pyari,47,2,,66,1
+1187,BRM1_048,"Jai Jai Ras Barsane Vari, Jai Jai Barsane Vari",48,2,,67,1
+1188,BRM1_049,"Jai Jai Radhe Radhe Radhe, Jai Jai Radhe Radhe Radhe",49,2,,68,1
+1189,BRM1_050,"Jayati Rangeeli Mahalan Vari, Jayati Jayati Jai Kirti Kumari",50,2,,69,1
+1190,BRM1_050(i),Patitan Apnavani Vari Pyari,50(i),2,,70,1
+1191,BRM1_050(ii),Radhe Radhe Govind Govind Radhe,50(ii),2,,70,1
+1192,BRM1_051,"Jayati Rangeeli Mahalan Vari, Jayati Jayati Vrishabhanudulari",51,2,,71,1
+1193,BRM1_052,Topai Vari Vari Barsane Vari Pyari,52,2,,72,1
+1194,BRM1_053,Topai Vari Vari Vari Banvari Pyari,53,2,,78,1
+1195,BRM1_054,Piy Pyari Vrishabhanudulari,54,2,,85,1
+1196,BRM1_055,"Pyari Pyari Ki Jai, Sukumari Ki Jai",55,2,,86,1
+1197,BRM1_056,Pyari Pyari Pyari Hain Barsane Vari Hain,56,2,,87,1
+1198,BRM1_056(i),Barsane Vari Hain Ati Bhori Bhari Hain,56(i),2,,88,1
+1199,BRM1_057,Pyari Pyari Bhori Bhari Barsane Vari,57,2,,89,1
+1200,BRM1_058,Pyari Pyari Bhori Bhari Sukumari Pyari Radhe,58,2,,90,1
+1201,BRM1_059,"Barsane Vari Pyari, Pyari Ati Pyari Pyari",59,2,,91,1
+1202,BRM1_060,"Balihari Vrishabhanudulari, Jakar Chakar Banvari",60,2,,91,1
+1203,BRM1_060(i),Brajrasvari Bhanudulari Barsane Vari Pyari,60(i),2,,93,1
+1204,BRM1_060(ii),Jai Jayti Jayti Radhe Radhe,60(ii),2,,93,1
+1205,BRM1_061,Bhaj Braj Ras Khani Radharani,61,2,,93,1
+1206,BRM1_062,Bhajo Radharani Radharani Radharani,62,2,,95,1
+1207,BRM1_063,"Man Karu Sumiran, Radhe Rani Ke Charan",63,2,,95,1
+1208,BRM1_064,"Mam Thakurani Avdhar Dani, Radhe Rani Swamini",64,2,,99,1
+1209,BRM1_065,Meri Albeli Sarkar,65,2,,99,1
+1210,BRM1_066,Meri Thakurani Brajrani,66,2,,100,1
+1211,BRM1_067,Meri Pyari Pyari Pyari Barsane Vari,67,2,,100,1
+1212,BRM1_068,Meri Pyari Pyari Pyari Braj Ras Vari,68,2,,101,1
+1213,BRM1_069,Meri Pyari Pyari Bhori Bhari Sukumari,69,2,,102,1
+1214,BRM1_070,Meri Pran Pyari Barsane Vari Pyari,70,2,,103,1
+1215,BRM1_071,"Meri Pranan Pyari Aja, Meri Bhanudulari Aja",71,2,,104,1
+1216,BRM1_071(i),Aja Pyari Pyari Aja,71(i),2,,105,1
+1217,BRM1_071(ii),Meri Rasik Rangeeli Radha ,71(ii),2,,105,1
+1218,BRM1_072,Meri Barsane Vari Pyari Pyari Pyari,72,2,,105,1
+1219,BRM1_073,Meri Radharani Meri Prem Ras Khani,73,2,,110,1
+1220,BRM1_073(i),Meri Thakurani Mahrani Radherani,73(i),2,,112,1
+1221,BRM1_074,"Meri Radhe Ju, Meri Radhe Joo",74,2,,113,1
+1222,BRM1_075,Meri Radherani Maharani,75,2,,114,1
+1223,BRM1_076,"Meri Shri Barsane Vari, Meri Bhori Bhari Pyari",76,2,,114,1
+1224,BRM1_077,"Meri Shri Vrishabhanudulari, Jakar Chakar Banvari",77,2,,115,1
+1225,BRM1_078,"Meri Swamini Shyama Pyari, Yah Jeevan Un Par Vari",78,2,,116,1
+1226,BRM1_079,Main To Radhe Radhe Gaun Kalindi Tat Pe,79,2,,117,1
+1227,BRM1_080,"Mori Bhori Si Kishori, Tanu Gori, Ras Bori",80,2,,119,1
+1228,BRM1_081,"Rangeeli Mahalan Vari, Soi Mam Vrishabhanudulari",81,2,,120,1
+1229,BRM1_082,Ras Barsane Vari Barsane Vari,82,2,,121,1
+1230,BRM1_083,Radha Prem Agadha Swamini,83,2,,124,1
+1231,BRM1_084,"Radha Meri Thakurani, Vrindavan Rajdhani",84,2,,125,1
+1232,BRM1_084(i),"Radhe Radhe Radhe, Prem Agadhe",84(i),2,,127,1
+1233,BRM1_084(ii),"Meri Nidhi Radhe, Meri Nidhi Madhav",84(ii),2,,128,1
+1234,BRM1_084(iii),"Meri Gati Radhe, Meri Gati Govind",84(iii),2,,128,1
+1235,BRM1_085,Radhe Adhadhundh Darbar Rate Ja Radhe Radhe,85,2,,128,1
+1236,BRM1_086,Radhe Thakurani Radhe Mahrani,86,2,,129,1
+1237,BRM1_087,Radhe Meri Radhe Meri Radhe Meri Swamini,87,2,,131,1
+1238,BRM1_088,"Radhe Radhe Jai Shri Radhe, Radhe Radhe Jai Shri Radhe",88,2,,132,1
+1239,BRM1_089,"Radhe Radhe Prem Agadhe, Radhe Radhe Prem Agadhe",89,2,,133,1
+1240,BRM1_089(i),"Radhe Radhe Shri Radhe Radhe Radhe, Radhe Radhe Shri Radhe",89(i),2,,134,1
+1241,BRM1_090,Radhe Radhe Radhe Radhe Prem Agadhe,90,2,,134,1
+1242,BRM1_091,Radhe Radhe Radhe Shri Radhe,91,2,,135,1
+1243,BRM1_092,Radherani Thakurani Prem Sukh Dani,92,2,,138,1
+1244,BRM1_092(i),Bhori Bhari Sukumari Bhanudulari,92(i),2,,139,1
+1245,BRM1_093,"Shyama Maa Jo Teri, Pad Raj Hi Mili Jaye",93,2,,139,1
+1246,BRM1_094,Shri Radhe Radhe Radhe Radhe Radhe,94,2,,140,1
+1247,BRM1_095,Shri Radhe Radhe Radhe Radhe Radhe Radhe,95,2,,142,1
+1248,BRM1_096,"Shri Radhe Shri Radhe, Prem Agadhe Shri Radhe",96,2,,144,1
+1249,BRM1_096(i),"Mahrani Radharani, Shri Vrindavan Thakurani",96(i),2,,145,1
+1250,BRM1_097,"Shri Radherani Meri Thakurani, Virajain Vrindavan Rajdhani",97,2,,145,1
+1251,BRM1_098,"Sada Suhagini Swamini Mori, Sada Prem Ras Nakh Shikh Bori",98,2,,146,1
+1252,BRM1_099,Hamari Pyari Pyari Bhori Bhari Sukumari,99,2,,147,1
+1253,BRM1_099(i),"Hamari Radherani Radherani Radherani, Hamari Radherani Radherani",99(i),2,,147,1
+1254,BRM1_100,"Hamari Radhe Rani, Ras Ki Khani",100,2,,148,1
+1255,BRM1_100(i),Hamari Barsane Vari Pyari,100(i),2,,150,1
+1256,BRM1_101,Hamaro Dhan Radha Radha Radha Radha Radha,101,2,,150,1
+1257,BRM1_102,As Mero Shyama Shyam Dham,102,2,,154,1
+1258,BRM1_103,"Ore More Man, Radhika Raman",103,2,,156,1
+1259,BRM1_104,Chalu Man Shri Vrindavan Dham,104,2,,157,1
+1260,BRM1_105,Jai Jai Jai Jai Madhav,105,2,,158,1
+1261,BRM1_105(i),"Hamari Radherani Radherani Radherani, Hamari Radherani Radherani",105(i),2,,159,1
+1262,BRM1_106,Jai Jai Pyari Pyari Pyari Jai Jai Pyare Nand Kishor,106,2,,160,1
+1263,BRM1_107,Jai Jai Barsane Vari Jai Jai Banvari,107,2,,160,1
+1264,BRM1_108,Jai Jai Bhanu Nandini Jai Jai Nandnandan,108,2,,161,1
+1265,BRM1_108(i),Meri Aisi Thakurani Braj Ras Khani,108(i),2,,161,1
+1266,BRM1_109,Jai Jai Shyama Jai Jai Shyam Jai Jai Brajbam,109,2,,162,1
+1267,BRM1_109(i),Jai Jai Shyama Shyam Jai jai ,109(i),2,,162,1
+1268,BRM1_109(ii),Shyama Piyen Shyam Ras Shyam Ras Shyama,109(ii),2,,162,1
+1269,BRM1_110,Jai Jai Shyama Jai Brajbam,110,2,,163,1
+1270,BRM1_111,Jai Radhe Krishna Radhe Krishna Radhe Krishna Radhe,111,2,,165,1
+1271,BRM1_112,Jai Radhe Jai Krishna Jai Vrindavan,112,2,,171,1
+1272,BRM1_112(i),Radhe Radhe Govind Govind Radhe,112(i),2,,171,1
+1273,BRM1_112(ii),Meri Pyari Pyari Barsane Vari Pyari,112(ii),2,,172,1
+1274,BRM1_113,"Jai Vrindavipin Bihari, Jai Shri Barsane Vari",113,2,,172,1
+1275,BRM1_114,Jai Ho Jai Ho Jai Ho Pyari Barsane Vari,114,2,,173,1
+1276,BRM1_115,Jai Ho Vrindavipin Bihari Ki,115,2,,174,1
+1277,BRM1_115(i),Jai Murli Manohar Banvari,115(i),2,,174,1
+1278,BRM1_116,Thakur Yugal Kishor Hamaro,116,2,,175,1
+1279,BRM1_116(i),"Radhavallabh Mero Vallabh, Madan Mohan Mero Mohan",116(i),2,,176,1
+1280,BRM1_117,Natwar Nand Kumar Ki Jai Jai,117,2,,177,1
+1281,BRM1_117(i),Balihari Balihari Barsane Vari,117(i),2,,177,1
+1282,BRM1_118,Nit Seva Maangu Shyama Shyam Teri,118,2,,178,1
+1283,BRM1_119,Piy Pyari Piy Pyari,119,2,,179,1
+1284,BRM1_120,Pyaro Pyaro Pyaro Pyari Pyari Pyari Radhe,120,2,,185,1
+1285,BRM1_121,"Balihar Yugal Sarkar, Hamarihun Or Nihar",121,2,,188,1
+1286,BRM1_122,Balihari Barsane Vari Pyari Ke Charan,122,2,,189,1
+1287,BRM1_122(i),Radherani Radherani Radherani Radherani,122(i),2,,190,1
+1288,BRM1_123,"Bhaj Govindam Bhaj Govindam, Govindam Bhaj Govindam",123,2,,190,1
+1289,BRM1_123(i),"Madhavam Bhaj, Madhavam Bhaj, Madhavam Bhaj, Madhavam",123(i),2,,191,1
+1290,BRM1_124,Bhaj Braj Gopijan Drig Anjan,124,2,,191,1
+1291,BRM1_125,Bhaj Shri Krishnam Bhaj Shri Krishnam Shri Krishnam Bhaj Shri Krishnam,125,2,,192,1
+1292,BRM1_126,Mam Pyari Vrishabhanudulari,126,2,,193,1
+1293,BRM1_127,"Meri Chhail Chhabili Radhe, Mere Chhail Chhabile Shyam",127,2,,194,1
+1294,BRM1_128,"Meri Pyari Pyari Pyari, Mere Pyare Pyare Pyare",128,2,,195,1
+1295,BRM1_129,Meri Pyari Sada Kishori,129,2,,197,1
+1296,BRM1_130,"Meri Shyama Mere Shyam, Meri Shyama Mere Shyam",130,2,,197,1
+1297,BRM1_131,Meri Shyama Mere Shyam,131,2,,198,1
+1298,BRM1_132,"Mere Thakur Banvari, Meri Thakurani Pyari",132,2,,199,1
+1299,BRM1_133,"Mere Pranadhar Hain, Piy Pyari Ke Padarvind",133,2,,200,1
+1300,BRM1_134,Mero Pyaro Nandnandan Banvari,134,2,,202,1
+1301,BRM1_135,"Raten Radhe Radhe Giridhari Re, Aisi Meri Radhe",135,2,,204,1
+1302,BRM1_136,Radhavar Par Sarvas Haari,136,2,,204,1
+1303,BRM1_136(i),Radhe Radhe Radhe Radhe Prem Agadhe,136(i),2,,206,1
+1304,BRM1_137,"Radhe Aadhe Drigan Rati, Adhe Drigani Sulaj",137,2,,207,1
+1305,BRM1_138,Radhe Govind Govind Govind Radhe,138,2,,208,1
+1306,BRM1_139,"Radhe Govind Govind Bol, Radhe Radhe Govind Bol",139,2,,213,1
+1307,BRM1_139(i),"Braj Ras Barsane Vari, Meri Barsane Vari",139(i),2,,214,1
+1308,BRM1_139(ii),Hari Hari Bol Hari Bol Hari Bol,139(ii),2,,214,1
+1309,BRM1_140,Radhe Govind Govind Radhe,140,2,,215,1
+1310,BRM1_141,"Radhe Govinda Govinda, Radhe Radhe Govinda",141,2,,216,1
+1311,BRM1_142,"Radhe Radhe Govind, Govind Radhe Radhe",142,2,,217,1
+1312,BRM1_143,Radhe Radhe Govind Govind Radhe Radhe,143,2,,219,1
+1313,BRM1_144,Vrindavipin Bihari Ki Jai Jai,144,2,,221,1
+1314,BRM1_145,"Shyama Pyari Ki Jai, Nathwari Ki Jai",145,2,,221,1
+1315,BRM1_146,Shyama Meri Thakurani Shyam Mere Thakur,146,2,,222,1
+1316,BRM1_147,Shyama Meri Thakurani Shyam Mere Thakur,147,2,,227,1
+1317,BRM1_147(i),"Meri Radherani, Braj Thakurani",147(i),2,,228,1
+1318,BRM1_148,Shyama Shyam Shyama Shyam Shyama Shyam Shyama,148,2,,228,1
+1319,BRM1_149,"Shyama Shyama Japai Shyam, Shyama Shyama Shyam Shyam",149,2,,229,1
+1320,BRM1_149(i),Ras Barsane Vari Bhori Bhari Pyari,149(i),2,,230,1
+1321,BRM1_150,Shyama Hi Hain Shyam Aur Shyam Hi Hain Shyama,150,2,,230,1
+1322,BRM1_151,"Shri Govind Govind Bol, Radhe Radhe Govind Bol",151,2,,232,1
+1323,BRM1_151(i),"Radhe Govinda Govinda, Radhe Radhe Govinda",151(i),2,,233,1
+1324,BRM1_151(ii),"Radhe Madhav Radhe Madhav, Radhe Radhe Radhe Madhav",151(ii),2,,233,1
+1325,BRM1_151(iii),Radhe Radhe Radhe Radhe Prem Agadhe Radhe,151(iii),2,,233,1
+1326,BRM1_152,Shri Brajraj Kumar Pyaro Pyaro,152,2,,233,1
+1327,BRM1_153,Shri Radhe Radhe Govind Radhe,153,2,,235,1
+1328,BRM1_154,Swamini Shyama Swami Shyam,154,2,,238,1
+1329,BRM1_155,"Hamare Man Bhaye Gaye, Shyama Shyam",155,2,,239,1
+1330,BRM1_156,Hamaro Dou Thakur Shyama Shyam,156,2,,242,1
+1331,BRM1_157,Hamaro Dhan Radha Krishna Radha Krishna Radha,157,2,,243,1
+1332,BRM1_157(i),Hari Hari Bol Hari Bol Hari Bol,157(i),2,,243,1
+1333,BRM1_158,Aju Khelo Ri! Jagadguru Sang Hori Aju Khelo Ri,158,2,,244,1
+1334,BRM1_159,Aju Hori Hai Hori Hai Aju Hori Hai,159,2,,244,1
+1335,BRM1_160,Rasiya Sang Ali Khelo Hori,160,2,,245,1
+1336,BRM1_161,Ab Na Aur Tarasavo Rasiya,161,2,,246,1
+1337,BRM1_162,Jevat Mam Sadguru Sarkar,162,2,,247,1
+1338,BRM1_163,Ik Nazar Unko Dekha Gazab Ho Gaya,163,2,,250,1
+1339,BRM1_164,Inki Nazaron Mein May Ka Jam Hai Toba Toba,164,2,,250,1
+1340,BRM1_165,"Aisi Pila De Saki, Ban Jaye Tu Hamara",165,2,,253,1
+1341,BRM1_166,Tera Naam Sun Ke Data Dar Par Fakir Aya,166,2,,252,1
+1342,BRM1_167,Mere Saaki Ne Aisa Karam Kar Diya,167,2,,253,1
+1343,BRM1_168,Lakhon Mahfil Jahan Mein Yun To,168,2,,254,1
+1344,BRM1_169,"Sarkar Maaf Ho Gustakhi, Kuchh Khoti Khari Sunata Hun",169,2,,256,1
+1345,BRM1_170,Saki Luta Raha Hai Maykhana E Zamana,170,2,,257,1
+1346,BRM1_171,Sun Ke Aya Hun Sarkar Tere Kuche Mein,171,2,,257,1
+1347,BRM1_172,Hum To Teri Ada Par Fida Ho Gaye,172,2,,258,1
+1348,BRM2_001,"Guru Charan Kamal Balihar, Guru Par Tan Man Dhan Vaar",1,3,,2,1
+1349,BRM2_002,Balihari Hai Tihari Guru Balihari,2,3,,3,1
+1350,BRM2_003,Mere Guruvar Bhakti Ras Avatar,3,3,,6,1
+1351,BRM2_004,Advitiya Ik Tatva Kahay,4,3,,11,1
+1352,BRM2_005,Ek Bar Gyani Udho Puchhe Balabhay,5,3,,14,1
+1353,BRM2_006,Ori Gori Gori Gori Tori Mori Jori,6,3,,18,1
+1354,BRM2_007,Krishna Bhakti Hi Ved Batay,7,3,,20,1
+1355,BRM2_008,Teen Tatva Shruti Nitya Batay,8,3,,23,1
+1356,BRM2_009,Brahm Roop Anand Kahay,9,3,,28,1
+1357,BRM2_010,Brahma Bhrigu Samvad Sunay,10,3,,31,1
+1358,BRM2_011,Bhakti Kalp Taru Sam Shruti Gay,11,3,,34,1
+1359,BRM2_012,Roop 'Raso Vai Sah' Balbhay,12,3,,37,1
+1360,BRM2_013,Ved Tatva Parbrahm Batay,13,3,,40,1
+1361,BRM2_014,Vedan Teen Tatva Batlay,14,3,,43,1
+1362,BRM2_015,"Sab Shastra Ved Batlay, Hai Lakshya Bhakti Balabhay",15,3,,48,1
+1363,BRM2_016,Sadhan Ek Bhakti Shruti Gay,16,3,,49,1
+1364,BRM2_017,Kab Dekhun Nainan Chhavi Ghanshyam,17,3,,55,1
+1365,BRM2_018,Taju Manmani Bhaju Nandnandan,18,3,,59,1
+1366,BRM2_019,"Tum Deenan Ko Rakhwar, Hum Deenan Ko Sardar",19,3,,62,1
+1367,BRM2_020,"Tum Hi Mam Nandkumar, Tum Swami Sakha Sut Yaar",20,3,,63,1
+1368,BRM2_021,"Tum Hi Mam Nandkumar, The Ho Rahiho Sarkar",21,3,,64,1
+1369,BRM2_022,Tu Bhi Mera Yah Mana Maine Bar Bar,22,3,,66,1
+1370,BRM2_023,Tu Hi Tu Hi Tu Hi To Hai Mera Nandnandan,23,3,,68,1
+1371,BRM2_024,"Tu Hi Swami Balbhay, Hai Sakha Tu Hi Balbhay",24,3,,72,1
+1372,BRM2_025,Tere Aganit Gun Gan Nandnandan,25,3,,73,1
+1373,BRM2_026,Dhani Dhani Prem Dhani Dhani Nandnandan,26,3,,76,1
+1374,BRM2_026(i),Jai Jai Anandghan Jai Jai Nandnandan,26(i),3,,78,1
+1375,BRM2_026(ii),Mere Nandnandan Mere Nandnandan,26(ii),3,,78,1
+1376,BRM2_027,Prandhan Nandnandan Ghanshyam,27,3,,79,1
+1377,BRM2_028,Balihari Balihari Vari Banvari,28,3,,82,1
+1378,BRM2_029,Bhaj Man Jeevan Dhan Nandnandan,29,3,,86,1
+1379,BRM2_029(i),"Bhaj Nandnandan, Bhaj Yashuda Lalan",29(i),3,,89,1
+1380,BRM2_030,Bhaj Man Radha Raman Ghanshyam,30,3,,89,1
+1381,BRM2_031,Bhaay Gayo Bhay Gayo Balbhay,31,3,,93,1
+1382,BRM2_032,Man Karu Sumiran Yashuda Ko Lalan,32,3,,95,1
+1383,BRM2_032(i),Jai Ho Jai Ho Jai Ho Shri Shyama,32(i),3,,98,1
+1384,BRM2_033,Man Tero Sancho Meet Gopal,33,3,,99,1
+1385,BRM2_034,"Mam Swami Pranadhar, Mam Sakha Shyam Sarkar",34,3,,102,1
+1386,BRM2_035,Mere Chit Ghan Anandghan Ghanshyam,35,3,,103,1
+1387,BRM2_036,Mere Nandnandan Mere Yashuda Suvan,36,3,,105,1
+1388,BRM2_037,Vari Vari Vari Banvari Chhavi Pyari,37,3,,107,1
+1389,BRM2_038,Sat Chit Anandghan Nandnandan,38,3,,112,1
+1390,BRM2_039,"Hain Banko Sundar Shyam, Hain Banko Waako Naam",39,3,,115,1
+1391,BRM2_040,"Albeli Mam Sarkar, Jo Mahabhav Sakar",40,3,,118,1
+1392,BRM2_041,Aisi Albeli Sarkar,41,3,,119,1
+1393,BRM2_042,Jai Jai Radharani Radharani Radharani,42,3,,122,1
+1394,BRM2_043,Jai Ho Jai Ho Jai Ho Radha,43,3,,124,1
+1395,BRM2_043(i),Radhe Krishn Radhe Krishn Radhe,43(i),3,,124,1
+1396,BRM2_043(ii),Aja Radhe Ake Na Ja Radhe,43(ii),3,,125,1
+1397,BRM2_043(iii),"Gao Naam Nit Radha Radha, Dhyavo Roop Nit Radha Radha",43(iii),3,,125,1
+1398,BRM2_044,Jayati Jayati Jai Bhanudular,44,3,,125,1
+1399,BRM2_045,"Joi Albeli Sarkar, Soi Prem Sudha Ras Saar",45,3,,128,1
+1400,BRM2_046,Thakurani Radharani Prem Sukh Daani,46,3,,129,1
+1401,BRM2_046(i),"Banvari Par Vari Vari, Nathwari Par Vari Vari",46(i),3,,130,1
+1402,BRM2_046(ii),"Jai Jai Bhanunandini, Jai Jai Nandnandan",46(ii),3,,130,1
+1403,BRM2_047,Tu To Meri Thi Hai Rahegi Bhi Radharani,47,3,,131,1
+1404,BRM2_048,Tu Hi Tu Hi Tu Hi To Hai Meri Ek Radharani,48,3,,133,1
+1405,BRM2_049,Teri Kripa Ka Bharosa Bhari Radharani,49,3,,136,1
+1406,BRM2_050,Pyari Pyari Pyari Pyari Pyari Chhavi Vari,50,3,,140,1
+1407,BRM2_051,Pyari Pyari Bhori Bhari Bhanudulari,51,3,,142,1
+1408,BRM2_051(i),Pyari Pyari Bhori Bhari Barsane Vari Pyari ,51(i),3,,143,1
+1409,BRM2_052,"Pyari Pyari Sukumar, Bhori Bhari Sarkar",52,3,,143,1
+1410,BRM2_053,Pyari Radharani Braj Ras Ki Khaani,53,3,,145,1
+1411,BRM2_054,Barsane Vari Pyari Ju Pai Vari Vari,54,3,,148,1
+1412,BRM2_055,Bali Bali Albeli Sarkar,55,3,,150,1
+1413,BRM2_056,"Bhaj Man Radha Radha, Ras Prem Sudha Radha",56,3,,153,1
+1414,BRM2_057,"Man Karu Sumiran Radha, Hain Jeevan Dhan Radha",57,3,,154,1
+1415,BRM2_058,Man Bhaye Radharani Chhavi Abhiram,58,3,,157,1
+1416,BRM2_059,"Mam Swamini Shyama Bhaam, Jaakar Chaakar Ghanshyam",59,3,,159,1
+1417,BRM2_060,Meri Pyari Pyari Pyari Barsane Vari,60,3,,160,1
+1418,BRM2_061,Meri Pyari Radhe Barsane Vari Radhe,61,3,,163,1
+1419,BRM2_062,Meri Radharani Prem Roop Raskhani,62,3,,163,1
+1420,BRM2_063,Meri Radharani Ras Ki Khani,63,3,,166,1
+1421,BRM2_064,Meri Radharani Radharani Radharani,64,3,,168,1
+1422,BRM2_065,Meri Radharani Hain Avdhar Dani,65,3,,170,1
+1423,BRM2_066,"Meri Radharani, Hain Braj Ras Ki Khani",66,3,,173,1
+1424,BRM2_067,Meri Radhe Meri Radhe Meri Pyari Radhe,67,3,,173,1
+1425,BRM2_067(i),Aja Radhe Aja Radhe Prem Agadhe,67(i),3,,179,1
+1426,BRM2_067(ii),Meri Shri Barsane Vari Ki Jai,67(ii),3,,179,1
+1427,BRM2_067(iii),Radhe Radhe Govind Govind Radhe Radhe,67(iii),3,,180,1
+1428,BRM2_068,Mero Dhan Radha Ju Ko Naam,68,3,,180,1
+1429,BRM2_069,"Mori Vrishabhanudular, Bhori Bhari Sukumar",69,3,,183,1
+1430,BRM2_070,Vari Bhori Bhari Barsane Vari Pyari,70,3,,184,1
+1431,BRM2_071,"Vo Barsane Vari, Manmohan Man Haari",71,3,,186,1
+1432,BRM2_072,"Vo Barsane Vari, Vo Sukh Ghan Tan Vari",72,3,,188,1
+1433,BRM2_073,Hamare Man Bhaay Gayi Radharani,73,3,,189,1
+1434,BRM2_074,Ishton Mein Isht To Hain Isht Shyama Shyam,74,3,,193,1
+1435,BRM2_075,Dou Pranvallabh Prannath Shyama Shyam,75,3,,194,1
+1436,BRM2_076,Bhola Bhala Kah Shyama Sam Shyam,76,3,,202,1
+1437,BRM2_077,"Mam Thakur Shyama Shyam, Dou Purna Kaam Abhiram",77,3,,205,1
+1438,BRM2_078,"Mere Dou Shyama Shyam, Hain Koti Kaam Abhiram",78,3,,206,1
+1439,BRM2_079,Jayo Yashumati Sut Balihar,79,3,,208,1
+1440,BRM2_080,Nand Ghar Brahm Banyo Nandanand,80,3,,211,1
+1441,BRM2_081,Nand Mahal Mahn Bajat Badhai,81,3,,213,1
+1442,BRM2_082,Aju Kanh Ko Neend Na Aye,82,3,,216,1
+1443,BRM2_083,Ik Din Apuhi Yashumati Maay,83,3,,218,1
+1444,BRM2_084,Palne Jhulat Yashumati Lal,84,3,,222,1
+1445,BRM2_085,Baithi Sakhi Sang Yashumati Maay,85,3,,224,1
+1446,BRM2_086,Mohi Mare Jani Main Na Mati Khayo Maiya,86,3,,228,1
+1447,BRM2_087,Lal Kah Maiya As Braj Bal,87,3,,230,1
+1448,BRM2_088,Suni Suni Urahan Kheejhi Maay,88,3,,233,1
+1449,BRM2_089,Hod Pari Ram Shyam Dou Bhaay,89,3,,236,1
+1450,BRM2_090,Ori Mori Sakhi Lutyo Mohi Bhal Balbhay,90,3,,238,1
+1451,BRM2_091,Ore Natkhat Mote Na Lipat Pare Hat,91,3,,241,1
+1452,BRM2_092,Ore Jadugar Shyam Tu Badoi Jadugar,92,3,,243,1
+1453,BRM2_093,Kamari Vare Pai Ka Mari Jaay,93,3,,245,1
+1454,BRM2_094,Kahe Liya Chitchor Mor Chor Sir Mor,94,3,,248,1
+1455,BRM2_095,Kiya Kaisa Jaadu Piy Jadugar Sardar,95,3,,251,1
+1456,BRM2_096,Chalu Chalu Chalu Taju Anchal Chanchal,96,3,,254,1
+1457,BRM2_097,Chhal Kiya Piya Chhali Liya Man Chhaliya,97,3,,256,1
+1458,BRM2_098,Chhu Mantar Kari Gayo Mero Yaar,98,3,,259,1
+1459,BRM2_099,Ja Ja Ja Ja Ja Ja Jaar,99,3,,261,1
+1460,BRM2_100,"Sunu Sunu Sunu Sunu Maiya, Maiya Maiya Maiya",100,3,,263,1
+1461,BRM2_101,Tum Hi Rahu Braj Mahan Ikali Maay,101,3,,265,1
+1462,BRM2_102,Tune Ab Lau Chhala Mohi Vo Chhaliya,102,3,,268,1
+1463,BRM2_103,Tohi Kaha Bhayo Sakhi Mohi Kahe Na Batay,103,3,,270,1
+1464,BRM2_104,Toso Nahin Bolun Jare Jare Harjai,104,3,,273,1
+1465,BRM2_105,De Ja De Ja Ri Sakhi Mohi Dadhi Ko Daan,105,3,,275,1
+1466,BRM2_106,Nari Jane Kachhu Preeti Reeti Banvari,106,3,,277,1
+1467,BRM2_107,Nij Kar Nij Gar Fansi Daar,107,3,,280,1
+1468,BRM2_108,Piy Phori Mori Gagari Barjori,108,3,,283,1
+1469,BRM2_109,Bhay Gayo Bhay Gayo Bhay Gayo Balbhay,109,3,,285,1
+1470,BRM2_110,Mili Dwai Dwai Hvai Gaye Char Yaar,110,3,,287,1
+1471,BRM2_111,Maine Jana Nahin Tu Hi Mera Piy Rasiya,111,3,,290,1
+1472,BRM2_112,Main To Biki Gayi Binu Hi Daam Sakhi,112,3,,292,1
+1473,BRM2_113,Main To Luti Gayi Luti Gayi Luti Gayi Yaar,113,3,,295,1
+1474,BRM2_114,Main To Luti Gayi Beech Bajar Sakhi,114,3,,297,1
+1475,BRM2_115,Maine Jana Tohin Bhora Bhara Chhora Chhaliya,115,3,,299,1
+1476,BRM2_116,Mora Chit Chora Kahe Tu Bata De Chitchor,116,3,,302,1
+1477,BRM2_117,Mora Chora Chit Kahe Chori Chori Chitchor,117,3,,305,1
+1478,BRM2_118,Mote Lipat Na Nipat Yamun Tat Hat,118,3,,307,1
+1479,BRM2_119,Yaar Son Hvai Gaye Naina Char,119,3,,309,1
+1480,BRM2_120,Vane Jane Kaisa Jadu Kiya Piya Jadugar,120,3,,312,1
+1481,BRM2_121,"Sakhi Natkhat Nandkumar, Hain Jadugar Sardar",121,3,,314,1
+1482,BRM2_122,Sakhi Kou Deu Vaid Bulway,122,3,,315,1
+1483,BRM2_123,Sunu Ori Gori Tori Mori Bhal Jori,123,3,,318,1
+1484,BRM2_124,Jab Te Main Lakhi Sakhi Chhavi Vay Balbhay,124,3,,320,1
+1485,BRM2_125,Maine Jab Te Lakhi Hai Sakhi Drig Balbhay,125,3,,322,1
+1486,BRM2_126,Piya Binu Mora Jiya Haay Ghabray,126,3,,325,1
+1487,BRM2_127,Keerati Son Kunvari Kahati Tuturay,127,3,,327,1
+1488,BRM2_128,Oli Moli Maay Thunu Kah Lali Tuturay,128,3,,330,1
+1489,BRM2_129,Lare Bhori Bhari Kunvari Maay Birujhay,129,3,,332,1
+1490,BRM2_130,Shri Vrindavan Kunj Majhar,130,3,,335,1
+1491,BRM2_131,Maniharini Bani Gaye Nandkumar,131,3,,338,1
+1492,BRM2_132,Dekho Dekho Aali Lali Aju Bani Gore Gval,132,3,,340,1
+1493,BRM2_133,So Chhabili Chhabi Chhali Ati Chhal Baliya,133,3,,343,1
+1494,BRM2_134,Aali Lakhu Lali Lal Jhulan Bahar,134,3,,345,1
+1495,BRM2_135,Sakhi Lakhu Savan Maas Bahar,135,3,,348,1
+1496,BRM3_001,Guru Govinda Govinda Guru Govinda,1,4,,1,1
+1497,BRM3_002,"Jai Ho Jai Ho Sadguru Sarkar, Balihar Balihar",2,4,,1,1
+1498,BRM3_003,"Jayati Guruvar Jayati Giridhar, Dou Pranan Pyare",3,4,,3,1
+1499,BRM3_004,"Mere Guruvar Pyare, Mere Giridhar Pyare",4,4,,4,1
+1500,BRM3_005,Mere Guruvar Mere Giridhar Pyare,5,4,,5,1
+1501,BRM3_006,Bhukti Na De Mukt Na De Baikunth Na De,6,4,,9,1
+1502,BRM3_007,Radhe Krishna Radhe Krishna Radhe Krishna Radhe Radhe,7,4,,22,1
+1503,BRM3_008,Radhe Tohin Bhulun Nahin Kabhu Pal Adhe,8,4,,23,1
+1504,BRM3_009,Radhe Radhe Govind Govind Radhe,9,4,,24,1
+1505,BRM3_010,Radhe Radhe Govind Govind Radhe,10,4,,26,1
+1506,BRM3_011,Radhe Radhe Govind Govind Radhe,11,4,,31,1
+1507,BRM3_012,Radhe Radhe Govind Govind Radhe,12,4,,36,1
+1508,BRM3_013,Radhe Radhe Govind Govind Radhe,13,4,,48,1
+1509,BRM3_014,Radhe Radhe Govind Govind Radhe,14,4,,49,1
+1510,BRM3_015,"Sumiran Kar Le Mana, Chhin Chhin Radharamana",15,4,,50,1
+1511,BRM3_016,"Sumiran Kar Le Mana, Radha Aru Radharamana",16,4,,55,1
+1512,BRM3_017,"Hari Bol Hari Bol Hari Bol, Hari Bol Hari Bol",17,4,,56,1
+1513,BRM3_017(i),"Hari Bol Hari Hari Hari Bol, Hari Hari Hari Bol",17(i),4,,56,1
+1514,BRM3_017(ii),"Radhe Govinda Govinda Radhe, Radhe Radhe Radhe",17(ii),4,,57,1
+1515,BRM3_018,Hari Bol Hari Bol Hari Bol,18,4,,57,1
+1516,BRM3_018(i),"Radhe Govinda Govinda Radhe, Radhe Govinda Govinda Radhe",18(i),4,,58,1
+1517,BRM3_019,Aja Nandnandan Aja Yashuda Lalan,19,4,,61,1
+1518,BRM3_020,"Jai Ho Jai Ho Albelo Sarkar, Balihar Balihar",20,4,,62,1
+1519,BRM3_021,"Nand Yashoda Varo, Mero Pranan Pyaro",21,4,,67,1
+1520,BRM3_022,Bhaj Govindam Bhaj Gopalam,22,4,,69,1
+1521,BRM3_023,Bhaj Re Mana Radharamana,23,4,,70,1
+1522,BRM3_024,Mero Pyaro Pyaro Pyaro Murli Varo,24,4,,71,1
+1523,BRM3_025,Mero Pyaro Pyaro Murli Vaaro,25,4,,72,1
+1524,BRM3_026,"Kripa Karu Barsane Vari, Teri Kripa Ka Bharosa Bhari",26,4,,77,1
+1525,BRM3_026(i),"Radhe Radhe Shri Radhe, Radhe Radhe Shri Radhe",26(i),4,,78,1
+1526,BRM3_026(ii),"Barsane Vari Pyari Radhe, Barsane Vari Pyari Radhe",26(ii),4,,78,1
+1527,BRM3_027,Chalo Barsane Mile Barsane Vari,27,4,,79,1
+1528,BRM3_028,Jai Jai Kunj Viharini Radhe,28,4,,80,1
+1529,BRM3_029,Jai Jai Nath Besar Vari Radhe,29,4,,81,1
+1530,BRM3_030,Jai Jai Radharani Radharani Radharani,30,4,,82,1
+1531,BRM3_031,Jai Jai Shri Vrindavan Thakurani,31,4,,84,1
+1532,BRM3_032,Jai Pyari Pyari Pyari Jai Kirti Kumari,32,4,,84,1
+1533,BRM3_033,Jai Barsane Vari Pyari,33,4,,85,1
+1534,BRM3_033(i),Jai Jai Jeevan Dhan Nandanandan,33(i),4,,86,1
+1535,BRM3_034,"Jai Radhe Jai Radhe Radhe, Prem Agadhe Jai Radhe",34,4,,86,1
+1536,BRM3_034(i),"Jai Jai Radharani, Jai Jai Thakurani",34(i),4,,87,1
+1537,BRM3_034(ii),Meri Radherani Meri Thakurani,34(ii),4,,87,1
+1538,BRM3_035,"Jai Shri Vrishabhanudular Ki, Jai Albeli Sarkar Ki",35,4,,87,1
+1539,BRM3_036,"Jai Ho Jai Ho Albeli Sarkar, Balihar Balihar",36,4,,88,1
+1540,BRM3_037,"Jai Ho Jai Ho Albeli Sarkar, Balihar Balihar",37,4,,91,1
+1541,BRM3_038,Jai Ho Jai Ho Jai Ho Pyari Barsane Vari,38,4,,93,1
+1542,BRM3_039,Jai Ho Jai Ho Jai Ho Barsane Vari Pyari,39,4,,94,1
+1543,BRM3_039(i),Jai Jai Vrindavipin Bihari Banvari,39(i),4,,95,1
+1544,BRM3_040,Jayati Jayati Jai Bhanudulari,40,4,,95,1
+1545,BRM3_041,Jayati Jayati Jai Mahrani Radherani,41,4,,96,1
+1546,BRM3_042,Thakurhun Ki Thakurani Radherani,42,4,,97,1
+1547,BRM3_043,Tera Hi Bharosa Bhari Bhanudulari,43,4,,98,1
+1548,BRM3_044,Topai Vari Vari Nath Besar Vari,44,4,,98,1
+1549,BRM3_045,"Topai Vari Vari Pyari, Barsane Vari",45,4,,99,1
+1550,BRM3_045(i),"Jai Ho Barsane Vari Pyari, Jai Ho Banvari",45(i),4,,100,1
+1551,BRM3_046,Pyari Pyari Pyari O Pyari,46,4,,101,1
+1552,BRM3_047,Pyari Pyari Pyari Ju Pai Vari Vari Vari Vari,47,4,,102,1
+1553,BRM3_048,Pyari Pyari Pyari Par Vari Vari Vari Vari,48,4,,103,1
+1554,BRM3_049,Pyari Pyari Bhori Bhari Nathwari Pyari,49,4,,105,1
+1555,BRM3_050,"Pyari Pyari Bhori Bhari, Nathwari Pyari",50,4,,106,1
+1556,BRM3_051,"Pyari Pyari Bhori Bhari, Pyari Barsane Vari",51,4,,106,1
+1557,BRM3_051(i),"Mero Pran Banvari, Banvari Pran Pyari",51(i),4,,107,1
+1558,BRM3_052,"Pyari Pyari Bhori Bhari Pyari, Barsane Vari",52,4,,108,1
+1559,BRM3_053,Pyari Pyari Bhori Bhari Pyari Barsane Vari,53,4,,114,1
+1560,BRM3_054,"Pyari Pyari Bhori Bhari Pyari, Meri Barsane Vari",54,4,,115,1
+1561,BRM3_055,Pyari Pyari Bhori Bhari Barsane Vari,55,4,,116,1
+1562,BRM3_056,Pyari Pyari Bhori Bhari Barsane Vari Pyari,56,4,,117,1
+1563,BRM3_057,Pyari Pyari Bhori Bhari Barsane Vari Pyari,57,4,,118,1
+1564,BRM3_057(i),"Meri Radherani Meri, Radherani Meri",57(i),4,,119,1
+1565,BRM3_058,Pyari Pyari Bhori Bhari Barsane Vari Pyari,58,4,,119,1
+1566,BRM3_059,Pyari Pyari Bhori Bhari Barsane Vari,59,4,,120,1
+1567,BRM3_059(i),Govind Jai Jai Gopal Jai jai,59(i),4,,125,1
+1568,BRM3_059(ii),Radhe Radhe Govind Govind Radhe Radhe,59(ii),4,,125,1
+1569,BRM3_059(iii),"Jai Jai Shyama Shyam, Shyama Shyam Shyama Shyam",59(iii),4,,126,1
+1570,BRM3_060,Pyari Pyari Bhori Bhari Bhanudulari,60,4,,126,1
+1571,BRM3_061,Pyari Pyari Bhori Bhari Bhanudulari Pyari,61,4,,127,1
+1572,BRM3_061(i),Mahrani Radharani Prem Roop Raskhani,61(i),4,,128,1
+1573,BRM3_062,Pyari Pyari Bhori Bhari Bhanudulari,62,4,,128,1
+1574,BRM3_062(i),"Meri Thakurani Shri Radherani, Brajraskhani Shri Radherani",62(i),4,,128,1
+1575,BRM3_063,Pyari Pyari Bhori Bhari Bhanudulari,63,4,,129,1
+1576,BRM3_064,Pyari Pyari Bhori Bhari Bhanudulari,64,4,,130,1
+1577,BRM3_065,"Pyari Pyari Bhori Bhari, Vari Rangeeli Mahal Vari",65,4,,131,1
+1578,BRM3_066,Pyari Pyari Bhori Bhari Sukumari,66,4,,132,1
+1579,BRM3_066(i),Radherani Radherani Radherani ,66(i),4,,133,1
+1580,BRM3_066(ii),Radhe Radhe Prem Agadhe,66(ii),4,,133,1
+1581,BRM3_066(iii),Pyari Pyari Barsane Vari Pyari,66(iii),4,,133,1
+1582,BRM3_067,Pyari Pyari Bhori Bhari Sukumari Pyari,67,4,,134,1
+1583,BRM3_068,"Prem Roop Raskhani, Aisi Radherani",68,4,,135,1
+1584,BRM3_068(i),"Meri Radhe, Mere Shyam",68(i),4,,135,1
+1585,BRM3_068(ii),"Meri Barsane Vari, Mero Banvari",68(ii),4,,136,1
+1586,BRM3_068(iii),"Mero Radhika Raman, Mero Nandnandan",68(iii),4,,136,1
+1587,BRM3_069,Barsane Vari Pyari Ki Jai Jai,69,4,,136,1
+1588,BRM3_070,"Barsane Vari Pyari, Braj Ras Vari Pyari",70,4,,138,1
+1589,BRM3_071,"Barsane Vari Pyari Sarkar, Balihar Balihar",71,4,,139,1
+1590,BRM3_072,Barsane Vari Braj Ras Vari Pyari,72,4,,142,1
+1591,BRM3_073,Barsane Vari,73,4,,143,1
+1592,BRM3_074,"Barsane Vari Radhe, Bhori Bhari Pyari Radhe",74,4,,144,1
+1593,BRM3_075,Balihari Tori Barsane Vari Pyari,75,4,,145,1
+1594,BRM3_075(i),"Gaiye, Radhe Radhe Radhe Radhe Radhe",75(i),4,,145,1
+1595,BRM3_076,Bhakti Bhavan Vari Pai Vari Vari Jaaun,76,4,,146,1
+1596,BRM3_077,Bhori Bhori Mori Kishori Radhe,77,4,,147,1
+1597,BRM3_078,"Mahrani Radherani, Mahrani Radherani",78,4,,149,1
+1598,BRM3_078(i),"Mam Swamini Shyama, Gajgamini Shyama",78(i),4,,149,1
+1599,BRM3_079,"Maharani Radherani, Vrindavan Thakurani",79,4,,150,1
+1600,BRM3_080,"Maharani Radherani, Vrindavan Thakurani",80,4,,150,1
+1601,BRM3_081,Meri Thakurani Mahrani Radharani,81,4,,151,1
+1602,BRM3_082,Meri Thakurani Mahrani Radharani,82,4,,152,1
+1603,BRM3_083,Meri Thakurani Mahrani Radharani,83,4,,153,1
+1604,BRM3_084,Meri Thakurani Mahrani Radharani,84,4,,155,1
+1605,BRM3_085,Meri Thakurani Mahrani Radharani,85,4,,156,1
+1606,BRM3_086,"Meri Thakurani Radharani, Meri Thakurani Radharani",86,4,,156,1
+1607,BRM3_087,"Meri Thakurani Radharani, Meri Thakurani Radharani",87,4,,157,1
+1608,BRM3_088,Meri Pyari Pyari Pyari Meri Barsane Vari,88,4,,158,1
+1609,BRM3_089,Meri Pyari Pyari Barsane Vari Pyari,89,4,,159,1
+1610,BRM3_090,Meri Pyari Pyari Barsane Vari Pyari,90,4,,160,1
+1611,BRM3_091,Meri Pyari Pyari Bhori Bhari,91,4,,162,1
+1612,BRM3_092,"Meri Pyari Pyari Bhori Bhari, Vrishabhanudulari Pyari",92,4,,163,1
+1613,BRM3_093,"Meri Pyari Barsane Vari, Braj Ras Barsane Vari",93,4,,166,1
+1614,BRM3_093(i),"Joi Braj Banitani Chit Chor, Mam Thakur Naval Kishor",93(i),4,,166,1
+1615,BRM3_094,"Meri Pyari Bhori Bhari, Pyari Pyari, Shri Barsane Vari",94,4,,167,1
+1616,BRM3_095,"Meri Pranan Pyari Aaja, Barsane Vari Aja",95,4,,171,1
+1617,BRM3_096,"Meri Pranan Pyari Ju, Barsane Vari Ju",96,4,,172,1
+1618,BRM3_096(i),"Ek Prem Bhikhari Maa, Aya Tav Dware Maa",96(i),4,,172,1
+1619,BRM3_096(ii),"Nahi Bhukti Chahat Radhe, Nahi Mukti Chahat Radhe",96(ii),4,,173,1
+1620,BRM3_096(iii),"Radhe Govinda Govinda Radhe, Tohin Bhulun Nahin Pal Adhe",96(iii),4,,173,1
+1621,BRM3_097,Meri Prem Agadhe Radhe Shri Radhe,97,4,,173,1
+1622,BRM3_098,"Meri Barsane Vari, Pyari Barsane Vari",98,4,,174,1
+1623,BRM3_099,Meri Bhori Bhari Pyari Barsane Vari,99,4,,176,1
+1624,BRM3_100,"Meri Bhori Bhari Pyari, Bhanudulari",100,4,,177,1
+1625,BRM3_100(i),"Mere Govind Radhe, Mere Govind Radhe",100(i),4,,178,1
+1626,BRM3_101,"Meri Bhori Bhari Radha, Meri Sukumari Radha",101,4,,178,1
+1627,BRM3_102,Meri Bhori Bhari Vrishabhanudulari,102,4,,179,1
+1628,BRM3_103,Meri Radharani Prem Roop Raskhani,103,4,,180,1
+1629,BRM3_104,Meri Radharani Braj Ras Ki Khani,104,4,,182,1
+1630,BRM3_105,Meri Radharani Meri Thakurani,105,4,,183,1
+1631,BRM3_105(i),Jai Jai Shyama Jai Jai Shyam De Do Prem Nishkam,105(i),4,,183,1
+1632,BRM3_106,"Meri Radharani Radharani, Meri Radharani Radharani",106,4,,183,1
+1633,BRM3_107,"Meri Radharani Radharani, Meri Radharani Radharani",107,4,,185,1
+1634,BRM3_108,Meri Radharani Radharani Radharani,108,4,,186,1
+1635,BRM3_109,Meri Radharani Radharani Radharani,109,4,,188,1
+1636,BRM3_110,Meri Radharani Radharani Radharani,110,4,,189,1
+1637,BRM3_111,Meri Radharani Radharani Radharani,111,4,,190,1
+1638,BRM3_111(i),"Jai Jai Nandnanda Brajchanda, Balmukunda Sukhkanda",111(i),4,,191,1
+1639,BRM3_111(ii),Jai Jai Radha Prandhan Jai Jai Nandnandan,111(ii),4,,191,1
+1640,BRM3_112,Meri Radhe Meri Radhe Meri Radhe Meri Radhe,112,4,,191,1
+1641,BRM3_112(i),Meri Radhe Main Radhe Ki ,112(i),4,,192,1
+1642,BRM3_112(ii),Jai Shri Radhe Jai Shri Radhe,112(ii),4,,192,1
+1643,BRM3_112(iii),"Shyama Shyam Shyama Shyam, Shyama Shyam Shyama Shyam",112(iii),4,,192,1
+1644,BRM3_113,Meri Radherani Thakurahun Ki Thakurani,113,4,,193,1
+1645,BRM3_114,Meri Radherani Prem Roop Raskhani,114,4,,194,1
+1646,BRM3_115,Meri Radherani Prem Roop Raskhani,115,4,,195,1
+1647,BRM3_116,Meri Radherani Prem Roop Raskhani,116,4,,196,1
+1648,BRM3_117,Meri Radherani Prem Roop Raskhani,117,4,,197,1
+1649,BRM3_118,Meri Radherani Brajraskhani,118,4,,198,1
+1650,BRM3_119,Meri Radherani Vrindavan Thakurani,119,4,,198,1
+1651,BRM3_120,Main To Pyari Pyari Pyari Par Vari Vari Jaaun,120,4,,200,1
+1652,BRM3_121,Rangeeli Mahal Vari Braj Ras Vari Pyari,121,4,,201,1
+1653,BRM3_122,Rangeeli Mahal Vari Meri Pyari,122,4,,201,1
+1654,BRM3_123,"Ras Barsane Vari Pyari Pyari, Meri Barsane Vari",123,4,,202,1
+1655,BRM3_124,"Ras Barsane Vari, Pyari Barsane Vari",124,4,,202,1
+1656,BRM3_125,Ras Barsane Vari Pyari,125,4,,206,1
+1657,BRM3_126,Ras Barsane Vari Barsane Vari,126,4,,208,1
+1658,BRM3_127,Ras Barsane Vari Barsane Vari,127,4,,214,1
+1659,BRM3_128,Ras Barsane Vari Barsane Vari Pyari,128,4,,215,1
+1660,BRM3_129,"Ras Barsane Vari, Barsane Vari",129,4,,216,1
+1661,BRM3_130,Ras Barsane Vari Barsane Vari,130,4,,218,1
+1662,BRM3_131,Radharani Ju Ko Chakar Chakrapani,131,4,,219,1
+1663,BRM3_132,Radhe Krishna Radhe Krishna Radhe Krishna Radhe Radhe,132,4,,219,1
+1664,BRM3_133,Radhe Govind Govind Radhe Radhe,133,4,,221,1
+1665,BRM3_133(i),"Pyari Pyari Bhori Bhari Pyari, Japai Vari Vari Banvari",133(i),4,,224,1
+1666,BRM3_134,Radhe Govinda Govinda Radhe Govinda,134,4,,224,1
+1667,BRM3_135,Radhe Radhe Govind Govind Radhe,135,4,,224,1
+1668,BRM3_136,Radhe Radhe Bol Shyam Bhaje Chale Ayenge,136,4,,226,1
+1669,BRM3_137,Radhe Radhe Radhe Prem Agadhe,137,4,,227,1
+1670,BRM3_138,"Radhe Radherani Radherani, Radherani Radherani",138,4,,229,1
+1671,BRM3_139,Radherani Thakurani Braj Ras Khani,139,4,,230,1
+1672,BRM3_140,Radherani Radherani Radherani Radherani,140,4,,231,1
+1673,BRM3_141,Vari Vari Bhori Bhari Barsane Vari Pyari,141,4,,231,1
+1674,BRM3_141(i),Mero Jeevan Nandnandan Radhe,141(i),4,,232,1
+1675,BRM3_142,"Vrindavan Thakurani, Thakurani",142,4,,232,1
+1676,BRM3_142(i),Radhe Radhe Prem Agadhe Radhe Radhe,142(i),4,,233,1
+1677,BRM3_143,"Vrishabhanudulari Pyari, Nath Besar Vari Pyari",143,4,,233,1
+1678,BRM3_143(i),"Radha Meri Radha Meri Radha, Radha Meri Radha Meri Radha",143(i),4,,234,1
+1679,BRM3_143(ii),"Pyari Pyari Pyari, Bhori Bhari Pyari",143(ii),4,,235,1
+1680,BRM3_143(iii),"Radhe Govinda Govinda Radhe, Radhe Govinda Govinda Radhe",143(iii),4,,235,1
+1681,BRM3_144,"Shri Radha Mam Sharanam, Shri Radha Mam Sharanam",144,4,,235,1
+1682,BRM3_145,Shri Radhe Barsane Vari,145,4,,236,1
+1683,BRM3_145(i),"Jai Jai Barsane Vari, Jai Jai Radha Pyari",145(i),4,,237,1
+1684,BRM3_146,Shri Vrishabhanudulari Sukumari Pyari,146,4,,238,1
+1685,BRM3_146(i),Aja Radharani Aja Vrindavan Thakurani,146(i),4,,238,1
+1686,BRM3_147,"Sumirahu Nit Radha, Sumirahu Nit Radha",147,4,,239,1
+1687,BRM3_148,Aja Aja Aja Mere Govind Radhe,148,4,,241,1
+1688,BRM3_148(i),"Jai Jai Bhanunandini, Jai Jai Nandnandan",148(i),4,,242,1
+1689,BRM3_149,Kou Bhaje Shyama Ju Ko Kou Bhaje Shyam,149,4,,242,1
+1690,BRM3_150,Govindhun Bhaj Radhe Radhe,150,4,,243,1
+1691,BRM3_151,Jai Jai Bhanudulari Pyari,151,4,,244,1
+1692,BRM3_152,"Jai Jai Shyam Jai Jai Shyama, Jai Jai Braj Baama",152,4,,245,1
+1693,BRM3_153,Jai Jai Shyama Jai Jai Shyam Jai Jai Braj Dham,153,4,,246,1
+1694,BRM3_154,Jai Jai Shyama Jai Jai Shyam Jai Jai Braj Bama,154,4,,247,1
+1695,BRM3_155,"Jai Jai Shyama Jai Shyam Ki, Jai Jai Shyama Jai Shyam Ki",155,4,,248,1
+1696,BRM3_156,"Jai Shyama Jai Shyam, Jai Vrindavan Dham",156,4,,248,1
+1697,BRM3_156(i),"Radhe Govinda Govinda Govinda, Radhe Govinda",156(i),4,,249,1
+1698,BRM3_156(ii),"Radhe Govinda Govinda Govinda, Radhe Govinda",156(ii),4,,249,1
+1699,BRM3_157,Jai Shri Radhe Jai Nandnandan,157,4,,250,1
+1700,BRM3_158,Jai Ho Jai Ho Barsane Vari,158,4,,250,1
+1701,BRM3_159,"Jai Ho Yugal Naval Sarkar, Balihar Balihar",159,4,,252,1
+1702,BRM3_160,Deenbandhu Deenanath Govind Radhe,160,4,,255,1
+1703,BRM3_161,Nandnandan Banvari Ki Jai Jai,161,4,,257,1
+1704,BRM3_162,Piy Pyari Piy Pyari Pyari Pyari Piy Pyari,162,4,,259,1
+1705,BRM3_162(i),"Pyari Pyari Bhori Bhari, Barsane Vari Pyari",162(i),4,,261,1
+1706,BRM3_163,Pyari Pyari Bhori Bhari Pyari Ju Ki Jai Jai,163,4,,262,1
+1707,BRM3_164,Pyari Pyari Bhori Bhari Sukumari,164,4,,262,1
+1708,BRM3_164(i),"Meri Pyari Bhori Bhari, Balihari Hai Balihari",164(i),4,,263,1
+1709,BRM3_165,Barsane Vari Vrindavan Bihari,165,4,,264,1
+1710,BRM3_166,Bhori Bhari Pyari Barsane Vari,166,4,,265,1
+1711,BRM3_166(i),"Meri Barsane Vari, Ras Barsane Vari",166(i),4,,266,1
+1712,BRM3_167,Mam Banke Bihari Banvari,167,4,,266,1
+1713,BRM3_168,"Meri Thakurani Pyari, Thakur Banvari",168,4,,267,1
+1714,BRM3_169,Meri Barsane Vari Pyari Pyari Pyari,169,4,,267,1
+1715,BRM3_170,Meri Bhori Bhari Pyari Ju,170,4,,268,1
+1716,BRM3_170(i),"Hamari Radherani, Hamari Radherani",170(i),4,,269,1
+1717,BRM3_170(ii),"Radhe Govinda, Radhe Govinda",170(ii),4,,269,1
+1718,BRM3_171,Mere Thakur Govind Thakurani Radhe,171,4,,270,1
+1719,BRM3_172,Mere Thakur Govind Thakurani Radhe,172,4,,270,1
+1720,BRM3_173,Mere Thakur Shyam Meri Thakurani Shyama,173,4,,271,1
+1721,BRM3_173(i),"Mero Nandnandan, Mero Yashuda Lalan",173(i),4,,272,1
+1722,BRM3_174,"Mere Yugal Kishor, Mere Yugal Kishor",174,4,,272,1
+1723,BRM3_175,Mere Shyama Shyam,175,4,,273,1
+1724,BRM3_176,"Mere Shyama Shyam Shyama Shyam, Mere Shyama Shyam Shyama Shyam",176,4,,275,1
+1725,BRM3_176(i),"Pyare Pyari Pyari Pyare, Mere Dou Pyari Pyare",176(i),4,,276,1
+1726,BRM3_176(ii),"Pyare Pyari Pyari Pyare, Mere Dou Pyari Pyare",176(ii),4,,276,1
+1727,BRM3_176(iii),"Mero Jeevan Yashuda Lalan, Mero Prandhan Radhika Raman",176(iii),4,,276,1
+1728,BRM3_176(iv),"Dou Thakur Yugal Kishor, Dou Rasikan Ko Sirmor",176(iv),4,,277,1
+1729,BRM3_176(v),"Jai Jai Shyama Jai Shyam, Jai Jai Braj Jai Brajbam",176(v),4,,277,1
+1730,BRM3_177,"Mero Piy Banvari, Main To Vapai Vari Vari",177,4,,277,1
+1731,BRM3_178,Mero Pran Nandnandan Banvari,178,4,,278,1
+1732,BRM3_178(i),Radhe Radhe Govind Govind Radhe,178(i),4,,278,1
+1733,BRM3_178(ii),Radhe Krishn Radhe Jai Radhe Krishn Radhe,178(ii),4,,278,1
+1734,BRM3_179,Mero Pran Banvari Vako Pran Pyari,179,4,,279,1
+1735,BRM3_180,Main To Vari Jaun Kunj Bihari Pai,180,4,,279,1
+1736,BRM3_181,"Main To Vari Banvari Par, Vari Vari Vari",181,4,,280,1
+1737,BRM3_182,Main To Vrindavan Bihari Ki,182,4,,281,1
+1738,BRM3_182(i),"Radhe Radhe Govind Govind Radhe, Radhe Radhe Govind Govind Radhe, ",182(i),4,,281,1
+1739,BRM3_183,Radha Mam Sharanam Krishno Mam Sharanam,183,4,,282,1
+1740,BRM3_184,"Radha Sharanam Krishnah Sharanam, Radha Sharanam Krishnah Sharanam",184,4,,282,1
+1741,BRM3_184(i),"Radha Radha Radha Radha, Krishnah Krishnah Krishnah Krishnah",184(i),4,,282,1
+1742,BRM3_184(ii),"Radham Vande Punah Punah, Krishnam Vande Punah Punah",184(ii),4,,282,1
+1743,BRM3_185,Radhe Govind Govind Radhe Radhe Radhe Radhe,185,4,,283,1
+1744,BRM3_186,Radhe Tav Sharanam Radhe Tav Sharanam,186,4,,284,1
+1745,BRM3_187,"Radhe Radhe Govinda, Radhe Radhe, Radhe Radhe Govinda",187,4,,284,1
+1746,BRM3_187(i),Shyam Shyama Shyam Shyama Shyaam ,187(i),4,,286,1
+1747,BRM3_188,Vrindavan Bihari Ki Jai Jai,188,4,,286,1
+1748,BRM3_189,"Shyama Bhaje Shyam Shyam, Shyam Bhaje Shyama",189,4,,289,1
+1749,BRM3_189(i),Pyare Pyare Govind Pyari Pyari Radhe,189(i),4,,289,1
+1750,BRM3_190,Shyama Shyam Braj Baam Govind Radhe,190,4,,290,1
+1751,BRM3_191,Shyama Shyam Shyama Shyam,191,4,,291,1
+1752,BRM3_192,Shyama Shyam Shyama Shyam Shyama Shyam Shyama Shyam,192,4,,292,1
+1753,BRM3_193,Shyama Shyam Shyama Shyam Shyama Shyam Shyama Shyam,193,4,,292,1
+1754,BRM3_194,"Shyama Shyam, Shyama Shyam, Shyama Shyam, Shyama Shyam",194,4,,294,1
+1755,BRM3_195,"Shri Radha Sharanam, Shri Krishnah Sharanam",195,4,,295,1
+1756,BRM3_195(ii),"Bhaj Shri Govindam, Bhaj Shri Govindam",195(ii),4,,295,1
+1757,BRM3_196,"Shri Radhayai Namo Namah, Shri Radhayai Namo Namah",196,4,,296,1
+1758,BRM3_197,"Shri Radhe Barsane Vari, Nandnandan Sukhghan Banvari",197,4,,296,1
+1759,BRM3_198,"Shri Radhe Barsane Vari, Nandnandan Sukhghan Banvari",198,4,,297,1
+1760,BRM3_198(i),Jai Jai Shyama Jai jai Shyam,198(i),4,,297,1
+1761,BRM3_199,Aja Aja Nij Barsane Radharani,199,4,,299,1
+1762,BRM3_200,Jai Jai Radhe Prem Agadhe,200,4,,299,1
+1763,BRM3_201,"Jai Jai Vrishabhanudulari, Jai Jai Barsane Vari",201,4,,300,1
+1764,BRM3_202,Jai Radhe Jai Radhe Radhe,202,4,,300,1
+1765,BRM3_203,"Jahan Jaye Meri Pyari, Pachhe Pachhe Tahan Jaye Banvari",203,4,,301,1
+1766,BRM3_204,"Joi Bhanunandini, Soi Nandnandan",204,4,,301,1
+1767,BRM3_205,Natvar Nandkumar Ki Jai Jai,205,4,,302,1
+1768,BRM3_206,"Pyari Pyari Bhori Bhari, Barsane Vari Pyari",206,4,,302,1
+1769,BRM3_207,"Pyari Pyari Bhori Bhari, Barsane Vari Pyari",207,4,,303,1
+1770,BRM3_208,Pyari Pyari Bhori Bhari Bhanudulari Pyari,208,4,,303,1
+1771,BRM3_209,Pyari Pyari Bhori Bhari Bhanudulari,209,4,,304,1
+1772,BRM3_210,Pyari Pyari Bhori Bhari Sukumari Pyari,210,4,,304,1
+1773,BRM3_211,Braj Ras Barsane Vari Barsane Vari,211,4,,305,1
+1774,BRM3_212,"Braj Ras Barsane Vari, Meri Barsane Vari",212,4,,306,1
+1775,BRM3_213,"Braj Ras Khani Radharani, Braj Ras Khani Radharani",213,4,,306,1
+1776,BRM3_214,Bhaj Tribhuvan Vandan Nandnandan,214,4,,307,1
+1777,BRM3_215,Bhaje Govind Govind Radhe Bhaje Govind Radhe Radhe,215,4,,307,1
+1778,BRM3_216,Maharanihun Mahrani Radherani,216,4,,308,1
+1779,BRM3_217,Mahrani Radharani Vrindavan Thakurani,217,4,,308,1
+1780,BRM3_218,Meri Thakurani Mahrani Radherani,218,4,,309,1
+1781,BRM3_219,Meri Pyari Bhori Bhari Etik Pyari,219,4,,309,1
+1782,BRM3_220,Meri Prem Agadhe Radhe,220,4,,310,1
+1783,BRM3_221,"Meri Barsane Vari Radhe, Meri Braj Ras Vari Radhe",221,4,,311,1
+1784,BRM3_222,Meri Bhori Bhari Pyari Barsane Vari,222,4,,312,1
+1785,BRM3_223,Meri Bhori Bhari Pyari,223,4,,312,1
+1786,BRM3_224,Meri Radharani Braj Ki Thakurani,224,4,,313,1
+1787,BRM3_225,Meri Radharani Radharani Radharani,225,4,,313,1
+1788,BRM3_226,Meri Radhe Meri Radhe Prem Agadhe,226,4,,314,1
+1789,BRM3_227,Meri Radherani Radherani Radherani,227,4,,314,1
+1790,BRM3_228,"Mere To Hain Banvari, Meri Barsane Vari",228,4,,315,1
+1791,BRM3_229,Rangeeli Mahal Vari Pyari Sukumari,229,4,,315,1
+1792,BRM3_230,"Rasik Rangeeli Radhe, Prem Agadhe",230,4,,316,1
+1793,BRM3_231,Radharani Dharu Mam Sir Nij Pani,231,4,,316,1
+1794,BRM3_232,Radhavallabh Kunj Bihari,232,4,,317,1
+1795,BRM3_233,Radhe Krishna Radhe Krishna Radhe Krishna Radhe,233,4,,318,1
+1796,BRM3_234,Radhe Radhe Govind Govind Radhe,234,4,,318,1
+1797,BRM3_235,Radherani Radherani Radherani Radherani,235,4,,319,1
+1798,BRM3_236,Radherani Si Hai Radherani,236,4,,319,1
+1799,BRM3_237,"Shri Radhe Radhe Radhe Radhe Radhe, Shri Radhe Radhe Radhe",237,4,,320,1
+1800,BRM3_238,Sat Chit Anand Govind Radhe,238,4,,321,1
+1801,BRM3_239,Hamaro Piy Kari Kamari Varo,239,4,,321,1
+1802,BRS_001,Om Namah Shivay Om Namah Shivay,1,14,,2,1
+1803,BRS_002,Om Namah Shivay Om Namah Shivay,2,14,,3,1
+1804,BRS_003,Om Namah Shivay Om Namah Shivay,3,14,,4,1
+1805,BRS_004,Om Namah Shivay Om Namah Shivay,4,14,,5,1
+1806,BRS_005,"Deenbandhu Deenanath, Mere Nath Bhole Nath",5,14,,6,1
+1807,BRS_006,"Shiv Shankar Har Har Bam Bhole,",6,14,,6,1
+1808,BRS_007,"Shiv Shankar Har Avdhar Dani,",7,14,,6,1
+1809,BRS_008,Shiv Har Har Mahadev,8,14,,6,1
+1810,BRS_009,Gaavo Shiv Dhyavo Shiv Karo Shiv Seva,9,14,,7,1
+1811,BRS_010,"Shiv Har Shankar Gaurisham,",10,14,,7,1
+1812,BRS_011,Jai Jai Mahadev Shambho Kashi Vishwanath Gange,11,14,,7,1
+1813,BRS_012,"Deenbandhu Deenanath, Pashupati Nath",12,14,,7,1
+1814,BRS_012(i),Hari Bhajein Har Har Govind Radhe,12(i),14,,8,1
+1815,BRS_012(ii),Krishn Ke Abhinna Roop Govind Radhe,12(ii),14,,9,1
+1816,BRS_013,"Bhaju Gaurang Bhaju Gaurang,",13,14,,10,1
+1817,BRS_014,Bolo Bolo Re Mana Gaur Hari,14,14,,12,1
+1818,BRS_015,"Bolo Gaur Hari Gaur Hari, Bolo Gaur Hari Gaur Hari",15,14,,13,1
+1819,BRS_016,Mor Gaur Hari Gaur Mor Gaur Hari,16,14,,13,1
+1820,BRS_017,Gaur Hari Bol Gaur Hari Bol,17,14,,13,1
+1821,BRS_018,Gaur Hari Gaur Hari Gaur Hari Gaur Hari,18,14,,14,1
+1822,BRS_019,"Mahaprabhu Chaitanya Anandkanda,",19,14,,14,1
+1823,BRS_020,"Mahaprabhu Gaurang Mahabhav Dhari,",20,14,,14,1
+1824,BRS_021,Aju Khelo Ri! Jagadguru Sang Hori,21,14,,15,1
+1825,BRS_022,Aju Hori Hai Hori Hai Aju Hori Hai,22,14,,16,1
+1826,BRS_023,Rasiya Sang Ali Khelahu Hori,23,14,,16,1
+1827,BRS_023(i),Hari Sarvavyapak Govind Radhe,23(i),14,,17,1
+1828,BRS_024,Aaj Baisakhi Hai Hari Gun Gaao,24,14,,18,1
+1829,BRS_024(i),Bhaye Prakat Kripala Deendayala Kaushalya Hitkari,24(i),14,,18,1
+1830,BRS_025,"Aa Jaavo Mam Raja Ram, De Do Mohi Prem Nishkam",25,14,,19,1
+1831,BRS_026,"Ram Ka Janm Suni Naache Sab Charachar,",26,14,,20,1
+1832,BRS_027,Nrip Dashrath Ghar Bajat Badhai,27,14,,20,1
+1833,BRS_028,"Gane Ayi Main Badhai, Prem De Kaushalya Maai",28,14,,21,1
+1834,BRS_029,"Shri Ram Jai Ram Jai Jai Ram,",29,14,,21,1
+1835,BRS_030,Jai Jai Dashrath Nandan Ram Lalan,30,14,,23,1
+1836,BRS_031,Nrip Dashrath Ghar Ajir Bihari,31,14,,23,1
+1837,BRS_032,Dashrath Ajir Bihari Ram,32,14,,24,1
+1838,BRS_033,Jai Jai Dashrath Nandan Ram,33,14,,24,1
+1839,BRS_034,"Jayati Jayati Ram, Jayati Jayati Ram,",34,14,,25,1
+1840,BRS_035,Nij Man Mohan Dashrath Nandan,35,14,,26,1
+1841,BRS_036,"Ram Lakhan Sita Bharat Shatrughan,",36,14,,26,1
+1842,BRS_037,"Shri Ram Purnabrahma Sukhdham,",37,14,,26,1
+1843,BRS_038,"Jai Jai Ram, Jai Jai Ram",38,14,,27,1
+1844,BRS_039,Bhaju Man Mere Aathon Yaam,39,14,,28,1
+1845,BRS_040,"Raghavendra Raghupati Shri Ram,",40,14,,31,1
+1846,BRS_041,"Ram Raghav, Ram Raghav, Ram Raghav Pahimam",41,14,,32,1
+1847,BRS_042,"Shri Ram Shri Ram Shri Ram, Shri Ram Shri Ram Shri Ram",42,14,,33,1
+1848,BRS_043,Ram Jai Jai Ram Jai Jai Ram,43,14,,34,1
+1849,BRS_044,"Sita Ram Sita Ram Sita Ram,",44,14,,35,1
+1850,BRS_045,"Mere Thakur Sita Ram, Shri Ram Jai Ram Jai Jai Ram",45,14,,37,1
+1851,BRS_046,"Sita Ram, Sita Ram, Sita Ram, Sita Ram",46,14,,38,1
+1852,BRS_047,Jai Jai Raja Dashrath Nandan Ram,47,14,,39,1
+1853,BRS_048,Treta Mein Joi Bani Aye Ram,48,14,,40,1
+1854,BRS_049,"Shri Ram Jai Ram Jai Jai Ram,",49,14,,41,1
+1855,BRS_050,"Jai Raghvendra Sarkar Ki, Jai Sita Sukumar Ki",50,14,,41,1
+1856,BRS_051,"Jai Raghvendra Sarkar Ki,",51,14,,42,1
+1857,BRS_052,Hare Ram Hare Ram Ram Ram Hare Hare,52,14,,42,1
+1858,BRS_052(i),Shri Ram Jai Ram Jai Jai Ram,52(i),14,,43,1
+1859,BRS_053,Jai Siyaram Jai Shyama Shyam,53,14,,43,1
+1860,BRS_054,Jai Ho Jai Ho Jai Ho Jai Ho Jai Ho Raghurai,54,14,,45,1
+1861,BRS_055,"Meri Sita Maa, Meri Sita Maa",55,14,,45,1
+1862,BRS_056,Jai Jag Janani Janaki,56,14,,46,1
+1863,BRS_057,Jagat Pita Hain Ram Janaki Hain Mata,57,14,,46,1
+1864,BRS_058,Meri Maiya Janaki Ju Aur Kachhu Na De,58,14,,46,1
+1865,BRS_059,Meri Janak Nandini Sita,59,14,,46,1
+1866,BRS_060,"Jai Sita Ram, Jai Jai Sita Ram",60,14,,47,1
+1867,BRS_061,"Jai Hanuman, Jai Jai Hanuman",61,14,,47,1
+1868,BRS_061(i),"Siyaram Siyaram, Siyaram Siyaram",61(i),14,,48,1
+1869,BRS_062,Jai Jai Narsingh Avatar Ki,62,14,,48,1
+1870,BRS_063,Narsingh Roop Sanvaran Karo,63,14,,49,1
+1871,BRS_064,Joi Narsingh Roop Tanu Dharyo,64,14,,49,1
+1872,BRS_064(i),Nrisingh Avtar Govind Radhe,64(i),14,,49,1
+1873,BRS_065,"Buddham Sharanam Gachchhami, Sangham Sharanam Gachchhami",65,14,,50,1
+1874,BRS_066,He Buddh Karo Mam Chitt Shuddh,66,14,,50,1
+1875,BRS_066(i),Radhe Radhe Govind Govind Radhe,66(i),14,,50,1
+1876,BRS_067,Bhaj Jagannath Bhaj Jagannath Bhaj Jagannather Naam Re,67,14,,51,1
+1877,BRS_068,Jagannath Natho Ke Nath,68,14,,51,1
+1878,BRS_069,"Jai Jagannath, Jai Jagannath",69,14,,52,1
+1879,BRS_070,Natho Ke Nath Deenanath So Jagannath,70,14,,52,1
+1880,BRS_071,Jayati Krishna Jai Jai Balram,71,14,,54,1
+1881,BRS_072,"Vitthal Vitthal Vitthala, Pandurang Vitthala",72,14,,55,1
+1882,BRS_072(i),Aju Guru Purnima Hai Govind Radhe,72(i),14,,56,1
+1883,BRS_072(ii),Ali Hariyali Teej Govind Radhe,72(ii),14,,56,1
+1884,BRS_073,Aja Aja Aja Kunj Bihari,73,14,,57,1
+1885,BRS_074,"Aja Aja Govinda, Aja Aja Govinda",74,14,,57,1
+1886,BRS_075,"Aja Mere Jeevan, Aja Jeevandhan",75,14,,58,1
+1887,BRS_076,Aju Aa Javo Nandkumar,76,14,,58,1
+1888,BRS_077,Nand Ke Anand Aihain Aaj,77,14,,58,1
+1889,BRS_078,"Aj Bhayo Yashuda Ke Lalla, Han Lalla",78,14,,59,1
+1890,BRS_079,Ajanma Janmeu Braj Mahan Aay,79,14,,59,1
+1891,BRS_080,"Dhani Dhani Pitu Nandray, Dhani Dhani Yashumati Maay",80,14,,60,1
+1892,BRS_081,Dhani Dhani Dhani Vasudev Taat Kahn,81,14,,60,1
+1893,BRS_082,Chalo Ri Badhai Gane Nand Mahal Mein,82,14,,60,1
+1894,BRS_083,Balihar Yashumati Shishu Balihar,83,14,,61,1
+1895,BRS_084,"Jai Ho Vrindavan Chanda, Jai Ho Anandkanda",84,14,,62,1
+1896,BRS_085,Giridhar Govind Gopal Jai Jai,85,14,,62,1
+1897,BRS_086,"Jai Jai Nandnandan, Jai Jai Yashuda Lalan",86,14,,62,1
+1898,BRS_087,Jai Jai Nand Baba Jai Jai Yashumati Maai,87,14,,62,1
+1899,BRS_087(i),Aj Ka Bhi Janm Braj Govind Radhe,87(i),14,,63,1
+1900,BRS_088,Jai Ganesh Jai Ganesh Jai Ganesh Deva,88,14,,64,1
+1901,BRS_089,Pratham Kijiye Ganpati Puja,89,14,,65,1
+1902,BRS_090,Ganpataye Namah Ganpataye Namah,90,14,,65,1
+1903,BRS_091,Jai Ganesh Ganpati Lambodar,91,14,,65,1
+1904,BRS_092,Gaiye Ganpati Jagvandan,92,14,,66,1
+1905,BRS_093,He Ganesh Gajpati Lambodar,93,14,,66,1
+1906,BRS_094,Tera Ant Na Payo Kou Anant,94,14,,67,1
+1907,BRS_095,Radhe Radhe Shri Anant Shri Anant Radhe,95,14,,67,1
+1908,BRS_096,Jai Anant Jai Anant Jai Anant Deva,96,14,,68,1
+1909,BRS_097,Jako Naam Roop Gun Leela Dham Radhe,97,14,,68,1
+1910,BRS_098,Aj To Prakat Bhayo Braj Bado Thakur,98,14,,68,1
+1911,BRS_099,Aaj To Jayanti Hai Balram Bhaiya,99,14,,69,1
+1912,BRS_100,Chalo Ali Sab Mili Deyn Badhai,100,14,,69,1
+1913,BRS_101,Dau Bhaiya Sang Kanhaiya Jayan Bali Lakhi Maiya,101,14,,69,1
+1914,BRS_102,Jai Balram Jai Jai Ghanshyam,102,14,,70,1
+1915,BRS_103,"Bade Bhaiya Balram, Chhote Bhaiya Ghanshyam",103,14,,70,1
+1916,BRS_104,"Mere Bade Thakur, Gore Gore Haldhar",104,14,,71,1
+1917,BRS_105,"Jay Ho Bade Thakur, Hal Musaldhar",105,14,,71,1
+1918,BRS_106,Pahle Sab Bolo Jai Ho Daau Bhaiya,106,14,,72,1
+1919,BRS_106(i),Haldhar Dakshin Giridhar Bama,106(i),14,,72,1
+1920,BRS_106(ii),Krishn Balram Ek Govind Radhe,106(ii),14,,73,1
+1921,BRS_106(iii),Radhe Radhe Govind Govind Radhe,106(iii),14,,73,1
+1922,BRS_107,Aja Barsane Vari Pyari Pyari Pyari,107,14,,74,1
+1923,BRS_108,Avo Puni Nathwari Sukumari Pyari,108,14,,74,1
+1924,BRS_109,Ladali Aa Ladali Aa Ladali Aa Ladali,109,14,,75,1
+1925,BRS_110,Keerti Ghar Prakatin Kirti Kumar,110,14,,76,1
+1926,BRS_111,"Main Badhai Gane Aai, Dware Keerati Maai",111,14,,76,1
+1927,BRS_112,Jag Janani Radhika Maiya,112,14,,77,1
+1928,BRS_113,"Jai Ho Jai Ho Jai Ho Pyari, Pyari Barsane Vari",113,14,,77,1
+1929,BRS_114,"Aju Chhath Radhe Ju Ki, Dhyavo Roop Radhe",114,14,,77,1
+1930,BRS_115,Radhe Ki Chhathi Hai Aaj Dhyavo Roop Radhe,115,14,,78,1
+1931,BRS_116,Radhe Radhe Govind Govind Radhe,116,14,,78,1
+1932,BRS_116(i),Maiya Tu Kunvari Mathe Govind Radhe,116(i),14,,78,1
+1933,BRS_116(ii),Lali Ki Chhathi Hai Aaj Barsane Dhama,116(ii),14,,79,1
+1934,BRS_117,Mohi Shyam Ki Banay De Durge Maa,117,14,,80,1
+1935,BRS_118,Tu Hi Jag Jaye Tu Hi Sanchi Jagdamba,118,14,,81,1
+1936,BRS_118(i),Jai Jai Jai Jai Durga Maiya Govind Radhe,118(i),14,,81,1
+1937,BRS_118(ii),Panch Devopasana Hai Govind Radhe,118(ii),14,,82,1
+1938,BRS_118,Tu Hi Jag Jaye Tu Hi Sanchi Jagdamba,118,14,,81,1
+1939,BRS_119,Dhany Janak Dhani Janani Aaj,119,14,,83,1
+1940,BRS_120,Jai Jai Jai Jai Bhagwati Mata,120,14,,84,1
+1941,BRS_121,Nacho Gao Sab Sadhak Samuday,121,14,,84,1
+1942,BRS_121(i),Sharatpurnima Govind Radhe,121(i),14,,85,1
+1943,BRS_121(ii),Karwa Chauth Aaj Govind Radhe ,121(ii),14,,85,1
+1944,BRS_121(iii),Aaj To Hai Deepavali Govind Radhe,121(iii),14,,86,1
+1945,BRS_122,"Jai Jai Rasik Jeevan, Jai Jai Giri Govardhan",122,14,,86,1
+1946,BRS_123,Dhani Dhani Rasikan Dhan Govardhan,123,14,,87,1
+1947,BRS_124,Chakar Ham Shri Govardhan Ke,124,14,,87,1
+1948,BRS_125,Govardhan Soi Joi Nandnandan,125,14,,87,1
+1949,BRS_126,Giri Ko Uthaye Beete Saat Din Saat Raat,126,14,,89,1
+1950,BRS_127,Giridhar Brajadhar Murali Adhar Dhar,127,14,,89,1
+1951,BRS_128,Jai Rasikan Dhan Shri Govardhan,128,14,,89,1
+1952,BRS_129,"Jayati Jayati Giriraj, Giriraj",129,14,,89,1
+1953,BRS_129(i),Sarvapoojya Brajraj Govind Radhe,129(i),14,,90,1
+1954,BRS_129(ii),Giri Ko Uthaya Paya Giridhar Nama,129(ii),14,,90,1
+1955,BRS_130,Swami Sakha Sut Pati Shyam Bata De,130,14,,91,1
+1956,BRS_131,Dahi Churaiya   Krishn Kanhaiya,131,14,,91,1
+1957,BRS_132,Bhaju Gopala Gopala,132,14,,93,1
+1958,BRS_133,"Jai Jai Gopala, Gopala, Bhola Bhala Gopala",133,14,,94,1
+1959,BRS_134,Hamaro Gopala Hamaro Nandlala,134,14,,95,1
+1960,BRS_134(i),Gval Bal Gopal Govind Radhe,134(i),14,,96,1
+1961,BRS_134(ii),Aju Jage Devvrind Govind Radhe,134(ii),14,,96,1
+1962,BRS_134(iii),Mangarh Aisa Jamein Govind Radhe ,134(iii),14,,98,1
+1963,BRS_134(iv),Mangarh Aisa Jamein Govind Radhe ,134(iv),14,,99,1
+1964,BRS_134(v),Mangarh Divya Dham Divya Shyam Shyama ,134(v),14,,101,1
+1965,BRS_134(vi),Koti Hari Dham Sam Govind Radhe,134(vi),14,,101,1
+1966,BRS_134(vii),Bhakti Mandir Jake Govind Radhe,134(vii),14,,103,1
+1967,BRS_134(viii),Ishton Mein Radharani Govind Radhe,134(viii),14,,107,1
+1968,BRS_134(ix),Chal Man Vrindavan Govind Radhe,134(ix),14,,110,1
+1969,BRS_134(x),"Premadheen Brahm Shyam, Ved Ne Bataya",134(x),14,,110,1
+1970,BRS_134(xi),Sarva Parva Laksya Ek Govind Radhe,134(xi),14,,113,1
+1971,BRS_134(xii),Braj Bama Prem Sam Prem Brajbama,134(xii),14,,114,1
+1972,BRS_134(xiii),"Dhula Makho Re, Dhula Makho Re",134(xiii),14,,115,1
+1973,BRS_135,Jai Tulasi Jai Shaligaram,135,14,,116,1
+1974,BRS_135,Jai Tulasi Jai Shaligaram,135,14,,116,1
+1975,BRS_136,"Ram Bani Gaye Sitaram, Ram Bani Gaye Sitaram",136,14,,117,1
+1976,BRS_136(i),Sitaram Dono Ek Govind Radhe,136(i),14,,117,1
+1977,BRS_136(ii),Shyama Shyam Ek Hi Hain Govind Radhe,136(ii),14,,117,1
+1978,BRS_137,Tvamev Mata Pita Tvamev,137,14,,118,1
+1979,BRS_137(i),Tu Hi Meri Mata Tu Hi Pita Hai,137(i),14,,118,1
+1980,BRS_137(ii),Hari Hain Mata Pita Govind Radhe,137 (ii),14,,118,1
+1981,BRS_138,Ab Na Aur Tarsavo Rasiya,138,14,,119,1
+1982,BRS_139,Jevat Mam Sadguru Sarkar,139,14,,120,1
+1983,YM_001,"Guru Dev Sharan Mein Ayi, Ab Toh Lo Mohi Apnai",1,5,,1,1
+1984,YM_002,"Jayati Guruvar Jayati Guruvar, Jayati Guruvar Pyare",2,5,,2,1
+1985,YM_003,"Jai Jai Jai Sadguru Balihar,",3,5,,6,1
+1986,YM_004,"Hari Guru Hain Saman, Ved Vani Hai Praman",4,5,,7,1
+1987,YM_005,Prem Anirvachaniya Kahay,5,5,,8,1
+1988,YM_006,"Jai Nandnandan Sukhdham Hare,",6,5,,11,1
+1989,YM_007,"Mere Ek Tum, Mere Ek Tum, Mere Ek Tum Madhav",7,5,,12,1
+1990,YM_008,"Shyam Mere Shyam Mere, Shyam Mere Pyare",8,5,,16,1
+1991,YM_009,"Joi Nandnandan Jag Vandan,",9,5,,18,1
+1992,YM_010,Nache Nandnandan Thei Thei Thei Thei,10,5,,27,1
+1993,YM_011,Man Mohe Manmohan Ghanshyam,11,5,,30,1
+1994,YM_012,Vari Vari Pyari Chhavi Vari Banwari,12,5,,34,1
+1995,YM_013,Mohi Chhuo Na Bihari Main Toh Hoon Parnari,13,5,,38,1
+1996,YM_014,"Rati Ras Sagar Sab Gun Agar,",14,5,,42,1
+1997,YM_015,"Mero Priyatam Kunj Bihari, Tan Man Dhan Un Par Vari",15,5,,43,1
+1998,YM_016,"Tero Jeevandhan Radharaman Man,",16,5,,44,1
+1999,YM_017,Aja Aja Aja Barsane Vari Aaja,17,5,,45,1
+2000,YM_018,"Kripa Karu Kripa Karu, Kripa Karu Radhe",18,5,,45,1
+2001,YM_019,"Radhe Radhe, Radhe Radhe, Radhe Radhe, Radhe Radhe",19,5,,50,1
+2002,YM_020,Aja Aja Aja Barsane Vari Radhe,20,5,,61,1
+2003,YM_021,"Joi Vrishbhanunandini Radhe,",21,5,,63,1
+2004,YM_022,Jai Jai Jai Jai Jai Jai Barsane Vari Radhe,22,5,,76,1
+2005,YM_023,"Jai Jai Jai Bhanudular Ki,",23,5,,81,1
+2006,YM_024,Nathwari Rangeeli Mahal Vari,24,5,,81,1
+2007,YM_025,Pyari Lage Pyari Chhavi Pyari,25,5,,87,1
+2008,YM_026,"Meri Radhe Meri Radhe Prem Agadhe,",26,5,,90,1
+2009,YM_027,"Radhe Rani Vrindavan Thakurani,",27,5,,95,1
+2010,YM_028,"Radhe Rani Vrindavan Thakurani,",28,5,,96,1
+2011,YM_029,"Pyari Pyari Bhori Bhari Barsane Vari,",29,5,,96,1
+2012,YM_030,"Meri Radharani Prem Roop Ras Khani,",30,5,,97,1
+2013,YM_031,Main To Pyari Ju Ki Pyari Chhavi Par Vari,31,5,,98,1
+2014,YM_032,Japein Nandnandan Radhe Radhe Radhe Radhe,32,5,,103,1
+2015,YM_033,"Radhe Radhe Govind Govind Radhe,",33,5,,109,1
+2016,YM_034,Radhe Radhe Radhe Radhe Radhe Radhe Radhe,34,5,,113,1
+2017,YM_035,Balihar Gaur Sarkar Jehi Chakar Nandkumar,35,5,,114,1
+2018,YM_036,Radhe Radhe Radhe Radhe Radhe Radhe Radhe,36,5,,116,1
+2019,YM_037,Meri Barsane Vari Pyari Pyari Pyari Pyari,37,5,,122,1
+2020,YM_038,Tu Hi Meri Mein Bhi Teri Meri Pyari Radhe,38,5,,125,1
+2021,YM_039,Hamari Radhe Ju Hamari Radhe Ju,39,5,,125,1
+2022,YM_040,Meri Radharani Meri Radharani,40,5,,128,1
+2023,YM_041,Nathwari Par Vari Banwari,41,5,,129,1
+2024,YM_042,"Jai Radhe Jai Radhe Radhe,",42,5,,130,1
+2025,YM_043,"Bhori Bhari Bhanudulari,",43,5,,131,1
+2026,YM_044,Radhe Rani Radhe Rani Radhe Rani Radhe Rani,44,5,,132,1
+2027,YM_045,Radhe Radhe Shri Radhe Radhe Radhe,45,5,,133,1
+2028,YM_046,Radharani Meri Radharani Meri Radharani,46,5,,139,1
+2029,YM_047,"Jai Radhe Jai Radhe Radhe, Jai Radhe Jai Shri Radhe",47,5,,140,1
+2030,YM_048,"Pahi Maam Shyama Shyam Pahi Maam Shyama Shyam,",48,5,,141,1
+2031,YM_049,"Jai Jai Gajgamini Abhiramini,",49,5,,141,1
+2032,YM_050,"Jai Jai Ras Khani Sukh Dani,",50,5,,142,1
+2033,YM_051,"Jai Jai Sahaj Sajili Saras Rasili,",51,5,,142,1
+2034,YM_052,"Jai Jai Vari Vari Pyari Pyari,",52,5,,143,1
+2035,YM_053,"Jai Jai Natwari Chhavi Pyari,",53,5,,143,1
+2036,YM_054,"Jai Jai Rasik Rangile Gun Garbile,",54,5,,143,1
+2037,YM_055,Yugalvar Chhavi Lakhi Gayi Balihar,55,5,,144,1
+2038,YM_056,Niko Lage Moko To Divya Braj Dham,56,5,,145,1
+2039,YM_057,"Mam Priyatam Sundar Shyam, Chhavi Koti Kaam Abhiram",57,5,,162,1
+2040,YM_058,Mere Dou Thakur Shyama Shyam,58,5,,163,1
+2041,YM_059,Radha Meri Pran Pran Radhavallabh Pran,59,5,,177,1
+2042,YM_060,"Radhe Govind Govind Radhe Radhe Radhe,",60,5,,180,1
+2043,YM_061,"Radhe Radhe Govind Govind Radhe,",61,5,,194,1
+2044,YM_062,Shyama Shyam Swamini Sevak Shyam,62,5,,197,1
+2045,YM_063,Radhe Radhe Govind Govind Radhe,63,5,,205,1
+2046,YM_064,Radhe Radhe Govind Govind Radhe,64,5,,207,1
+2047,YM_065,Radhe Radhe Govinda Radhe Radhe Govinda,65,5,,208,1
+2048,YM_066,Radhe Radhe Govinda Bhajo Radhe Radhe Govinda,66,5,,210,1
+2049,YM_067,Nandnandan Nandnandan Nandnandan Pahimam,67,5,,212,1
+2050,YM_068,"Radhe Radhe Govind Govind Radhe,",68,5,,212,1
+2051,YM_069,Radhe Krishna Radhe Krishna Radhe Krishna Radhe,69,5,,214,1
+2052,YM_070,"Jai Jai Kunj Viharini Radhe,",70,5,,215,1
+2053,YM_071,Shyam Shyama Shyam Shyama Shyam Shyama Shyam Shyama,71,5,,216,1
+2054,YM_072,Sadhana Karu Sadhana Karu Sadhana Karu Pyare,72,5,,216,1
+2055,YM_073,"Sunhu Sadhak, Sunhu Sadhak, Sunhu Sadhak Pyare",73,5,,219,1
+2056,YM_074,Maa Kripa Karu Maa Kripa Karu Maa Kripa Karu Radhe,74,5,,222,1
+2057,YM_075,Kou Kou Kah Shyam Ko Bhaju Kou Kah Bhaju Radhe,75,5,,223,1
+2058,YS_001,"Apna Banaya Tohin Kanha, Kanha Mere Kanha",1,7,,3,1
+2059,YS_002,"Kanha Tu Hi Mera Ab Jana, Jana Jana Jana",2,7,,6,1
+2060,YS_003,"Kanha Maine Ab Tohin Jana, Jana Jana Jana",3,7,,8,1
+2061,YS_004,"Kanha Maine Yah Jana, Jana Jana Jana",4,7,,11,1
+2062,YS_005,Kahe Chora Chit Mora Bhora Bhara Chhaliya,5,7,,13,1
+2063,YS_006,"Jana Chhalbal Tav Kanha, Kanha Kanha Kanha",6,7,,15,1
+2064,YS_007,"Jana Tu Hi Mam Kanha Jana, Jana Jana Jana",7,7,,18,1
+2065,YS_008,"Jeevandhan Nandkumar, Tan Man Dhan Pranan Vaar",8,7,,20,1
+2066,YS_009,"Tum Mam Priyatam Kanha, Kanha Kanha Kanha",9,7,,22,1
+2067,YS_010,"Tujhsa Dayalu Nahi Pyare, Pyare Pyare Pyare",10,7,,24,1
+2068,YS_011,Tu Hi Bas Ik Avatari Balbhay,11,7,,25,1
+2069,YS_012,"Pran Pran Mam Kanha, Kanha Mero Kanha",12,7,,28,1
+2070,YS_013,"Sunu Sunu O Nandkumar, Tav Maya Shakti Apar",13,7,,30,1
+2071,YS_014,"Nanddulare Pyare, Pyare Pyare Pyare",14,7,,32,1
+2072,YS_015,"Tu Hi Mera Ik Shyam, Main Bhi Ik Tera Shyam",15,7,,34,1
+2073,YS_016,"Jana Nahi Koi Tohin Kanha, Kanha Kanha Kanha",16,7,,36,1
+2074,YS_017,"Aja Mere Pranan Pyare, Pyare Pyare Pyare",17,7,,38,1
+2075,YS_018,"Kab Milihau Nandkumar, Tum Maatu Pita Bharatar",18,7,,40,1
+2076,YS_019,"Bhale Hain Bure Hain Hain Tere, Tere Tere Tere",19,7,,41,1
+2077,YS_020,"Ro Ro Ke Pukarun Tohin Kanha, Kanha Kanha Kanha",20,7,,44,1
+2078,YS_021,"Sunu Data Nandkumar, Haun Patitan Ko Sardar",21,7,,46,1
+2079,YS_022,"Tum Hi Mam Sahukar, Ham Riniyan Nandkumar",22,7,,47,1
+2080,YS_023,Mere Nandnandan Mere Nandnandan,23,7,,49,1
+2081,YS_024,"Kanha Ne Julum Dhaye Maiya, Maiya Maiya Maiya",24,7,,55,1
+2082,YS_025,"Kare Kartab Tav Kare, Kare Kare Kare",25,7,,58,1
+2083,YS_026,"Tu To Kah Mora Chhora Bhora, Bhora Bhora Bhora",26,7,,60,1
+2084,YS_027,"Tu Nahin Mori Maiya, Maiya Maiya Maiya",27,7,,62,1
+2085,YS_028,"Tu Hi Rahu Braj Ab Maiya, Maiya Maiya Maiya",28,7,,64,1
+2086,YS_029,"Mare Jani Mohi Mori Maiya, Maiya Maiya Maiya",29,7,,66,1
+2087,YS_030,Oli Maay Thunu Kah Kanh Tuturay,30,7,,68,1
+2088,YS_031,"Ori Gori Jori Tori Mori, Mori Mori Mori",31,7,,72,1
+2089,YS_032,"Chalu Hat Na Lipat Lampat, Dau Hela Jo Natkhat",32,7,,73,1
+2090,YS_033,Chor Sirmor Kahe Chora Chit Mora,33,7,,75,1
+2091,YS_034,"Chhuvo Jani Gora Tanu Mora, Mora Mora Mora",34,7,,77,1
+2092,YS_035,Chhedo Nahin Mohi Chhodo Mag Mam Natakhat,35,7,,79,1
+2093,YS_036,"Ja Ja Ja Vo Thaghar, Tohin Jani Gayi Brajnar",36,7,,81,1
+2094,YS_037,"Tujhsa Bhagoda Nahin Kanha, Kanha Kanha Kanha",37,7,,82,1
+2095,YS_038,"Tu Hai Ko Ri Ori Braj Gori, Gori Gori Gori",38,7,,84,1
+2096,YS_039,"Tori Mori Nahin Bane Kanha, Ja Ja Ja Ja Kanha",39,7,,86,1
+2097,YS_040,"Toso Na Nilaj Kou Kanha, Kanha Kanha Kanha",40,7,,88,1
+2098,YS_041,Toso Nahin Bolun Ab Bhulehun Lampat,41,7,,90,1
+2099,YS_042,"Pyar Vaar Tu Ka Jane Kanha, Kanha Kanha Kanha",42,7,,93,1
+2100,YS_043,"Main Hoon Tera Piy Tu Pyari, Pyari Pyari Pyari",43,7,,95,1
+2101,YS_044,"Luta Tune Mera Sab Kanha, Kanha Kanha Kanha",44,7,,97,1
+2102,YS_045,"Mero Hai Sancho Yaar, Nat Nagar Nandkumar",45,7,,100,1
+2103,YS_046,"Balihar Brajendra Kumar, Tav Astuti Kar Shruti Char",46,7,,101,1
+2104,YS_047,"Jo Radha Pranadhara, Jo Jivan Dhan Brajnar",47,7,,104,1
+2105,YS_048,"Vari Banvari Par Vari, Vari Vari Vari",48,7,,106,1
+2106,YS_049,"Udho Kahu Nandkumar, Hum Sab Bhori Brajnar",49,7,,108,1
+2107,YS_050,"Kahu Madho So Udho, Udho Udho Udho",50,7,,110,1
+2108,YS_051,"Jane Tohin Tu Radhe, Radhe Meri Radhe",51,7,,114,1
+2109,YS_052,"Tu Hi Meri Swamini Radhe, Radhe Radhe Radhe",52,7,,116,1
+2110,YS_053,"Bhaju Man Radha Radha Radha, Radha Radha Radha",53,7,,118,1
+2111,YS_054,"Bhulehu Bhulo Jani Radhe, Radhe Radhe Radhe",54,7,,120,1
+2112,YS_055,Sab Rog Upachar Vaidya Batay,55,7,,122,1
+2113,YS_056,Balihar Balihar Tin Brajnar,56,7,,124,1
+2114,YS_057,"Tu Hi Gati, Tu Hi Mati, Tu Hi Rati Radhe",57,7,,126,1
+2115,YS_058,"Apani Or Lakhu Radhe, Radhe Radhe Radhe",58,7,,128,1
+2116,YS_059,"As Kab Hvaihaun Radhe, Radhe Radhe Radhe",59,7,,130,1
+2117,YS_060,"Aja Pyari Pyari Pyari Aja, Aja Aja Aja",60,7,,132,1
+2118,YS_061,"Karahu Kripa Tuk Radhe, Radhe Meri Radhe",61,7,,134,1
+2119,YS_062,"Kaisi Maa Tu Shyama, Shyama Meri Shyama",62,7,,135,1
+2120,YS_063,"Jiya Nahin Jay Ab Radhe, Radhe Radhe Radhe",63,7,,137,1
+2121,YS_064,"Tu Kaisi Maatu Hamar, Nij Shishu Kah Deen Bisar",64,7,,139,1
+2122,YS_065,"Bama Bana De Mohi Shyama, Shyama Meri Shyama",65,7,,141,1
+2123,YS_066,"Meri To Hain Jeevan Radhe, Radhe Radhe Radhe",66,7,,142,1
+2124,YS_067,"Main Teri, Tu Meri, Meri Radhe Meri",67,7,,144,1
+2125,YS_068,"Mohi Apni Karu Radhe, Radhe Meri Radhe",68,7,,146,1
+2126,YS_069,"Mohi Soch Tav Shyama, Shyama Meri Shyama",69,7,,148,1
+2127,YS_070,"Hamarihun Sudhi Lo Radhe, Radhe Radhe Radhe",70,7,,150,1
+2128,YS_071,"Mam Swamini Shyama Ju, Mam Jeevani Shyama Ju",71,7,,152,1
+2129,YS_072,"Kripa Karo, Kripa Karo, Kripa Karo Radhe",72,7,,154,1
+2130,YS_073,Mera Tan Man Dhan Pran Tera Radhe,73,7,,156,1
+2131,YS_074,Tu Hi Meri Hai Rangeeli Mahal Vari,74,7,,158,1
+2132,YS_075,Jiya Nahin Jay Ab Tum Binu Radhe,75,7,,161,1
+2133,YS_076,"Prem Agadhe Radhe, Radhe Radhe Radhe",76,7,,163,1
+2134,YS_077,Radhe Radhe Radhe Radhe Radhe Radhe,77,7,,165,1
+2135,YS_078,"Radhe Radhe Govind Radhe, Radhe Radhe Radhe",78,7,,168,1
+2136,YS_079,"Tu Hi Meri, Tu Hi Meri, Tu Hi Meri Radhe",79,7,,179,1
+2137,YS_080,"As Man Mohii Radhe, Radhe Radhe Radhe",80,7,,181,1
+2138,YS_081,"Avadhar Dani Radhe, Braj Ras Khani Radhe",81,7,,183,1
+2139,YS_082,"Aisi Hain Mam Shyama, Shyama Meri Shyama",82,7,,184,1
+2140,YS_083,"Nathwari Par Vari, Vari Vari Vari",83,7,,186,1
+2141,YS_084,"Braj Ras Ambudhi Radhe, Radhe Meri Radhe",84,7,,188,1
+2142,YS_085,"Prem Sudha Nidhi Radhe, Radhe Meri Radhe",85,7,,190,1
+2143,YS_086,"Bhori Bhari Pyari, Mohe Man Banvari",86,7,,192,1
+2144,YS_087,"Rasahun Saras Ras Pyari, Pyari Pyari Pyari",87,7,,194,1
+2145,YS_088,"Roop Agadhe Radhe, Radhe Meri Radhe",88,7,,196,1
+2146,YS_089,"Sada Suhaagini Shyama, Shyama Meri Shyama",89,7,,198,1
+2147,YS_090,"Bhori Bhori Radha, Gori Gori Radha",90,7,,200,1
+2148,YS_091,"Balihar Gaur Sarkar, Jehi Chakar Nandkumar",91,7,,202,1
+2149,YS_092,"Rasikan Jeevan Radha, Gopi Jan Dhan Radha",92,7,,204,1
+2150,YS_093,"Mam Albeli Sarkar, Mam Shri Vrishbhanu Dular",93,7,,206,1
+2151,YS_094,"Bali Albeli Sarkar, Bali Bhori Bhanudular",94,7,,208,1
+2152,YS_095,"Meri Barsane Vari Pyari, Pyari Pyari Pyari",95,7,,211,1
+2153,YS_096,Meri Pyari Ju Rangeeli Mahal Vari,96,7,,212,1
+2154,YS_097,"Vari Vari Vari Chhavi Radhe, Radhe Radhe Radhe",97,7,,214,1
+2155,YS_098,Chalo Aali Dekhein Lali Jhulan Bahar,98,7,,216,1
+2156,YS_099,Hay Mora Piya Binu Jiya Ghabray,99,7,,218,1
+2157,YS_100,Ek Baat Puchhun Pyari Sanchi Bataray,100,7,,220,1
+2158,YR_001,Dou Thakur Shyama Shyam,1,6,,1,1
+2159,YR_002,"Mam Thakur Nandkumar, Mam Thakurani Sukumar",2,6,,4,1
+2160,YR_003,"Mam Thakur Shyama Shyam, Dou Purna Brahm Sukhdham",3,6,,5,1
+2161,YR_004,"Dou Ik Priyatam Pyari, Pyari Pyari Pyari",4,6,,8,1
+2162,YR_005,"Ko Kah Sam Piy Pyari, Pyari Pyari Pyari",5,6,,9,1
+2163,YR_006,"Taju Manmaani Man Mere, Mere Mere Mere",6,6,,11,1
+2164,YR_007,"Tu Mera, Main Tera, Tera Tera Tera",7,6,,13,1
+2165,YR_008,"Tu Mam Tav Main Kanha, Kanha Kanha Kanha",8,6,,14,1
+2166,YR_009,"Lakhu Braj Acharaj Gyani, Gyani Gyani Gyani",9,6,,16,1
+2167,YR_010,"Kaise Kou Jaane Tohin Kanha, Kanha Kanha Kanha",10,6,,19,1
+2168,YR_011,"Ab Yah Jana Kanha, Kanha Kanha Kanha",11,6,,22,1
+2169,YR_012,"Ubhay Roop Jag Jana, Jana Jana Jana",12,6,,24,1
+2170,YR_013,"Man Se To Sab Haare, Haare Haare Haare",13,6,,26,1
+2171,YR_014,"Yah Acharaj Sunu Kanha, Kanha Kanha Kanha",14,6,,28,1
+2172,YR_015,Dhan Dhan Gopijan Premdhan Dhan Dhan,15,6,,29,1
+2173,YR_016,"Laagi Nahin Chhute Ab Kanha, Kanha Kanha Kanha",16,6,,32,1
+2174,YR_017,"Jana Nahin 'Main' Ko Maine Kanha, Kanha Kanha Kanha",17,6,,34,1
+2175,YR_018,"Tu Hi Mera Tu Hi Mera Kanha, Kanha Kanha Kanha",18,6,,35,1
+2176,YR_019,"Janan Chah Sab Kanha, Kanha Kanha Kanha",19,6,,37,1
+2177,YR_020,"Kaise Kahun Tu Kripalu Kanha, Kanha Kanha Kanha",20,6,,39,1
+2178,YR_021,"Kanha Sam Hai Chhavi Kanha, Kanha Kanha Kanha",21,6,,41,1
+2179,YR_022,Tum Te Na Kam Ham Sunu Banvari,22,6,,42,1
+2180,YR_023,"Sunu Man Lakshan Premi, Premi Premi Premi",23,6,,44,1
+2181,YR_024,"Tumahin Shyam Ik Mere, Mere Mere Mere",24,6,,46,1
+2182,YR_025,"Apna Banaya Tohin Kanha, Kanha Kanha Kanha",25,6,,48,1
+2183,YR_026,"Ka Na Kaan Tav Kanha, Kanha Kanha Kanha",26,6,,50,1
+2184,YR_027,Aaj Main Sunaavun Khari Khoti,27,6,,52,1
+2185,YR_028,"Tu Priyatam Main Pyari, Pyari Pyari Pyari",28,6,,54,1
+2186,YR_029,"Aa Bhi Jaavo Kanha, Kanha Kanha Kanha",29,6,,56,1
+2187,YR_030,"Deenbandhu Gun Bhaye Kanha, Kanha Kanha Kanha",30,6,,58,1
+2188,YR_031,"Dhani Dhani Yashumati Maiya, Maiya Maiya Maiya",31,6,,60,1
+2189,YR_032,"Maatu Jagavat Kanha, Kanha Kanha Kanha",32,6,,62,1
+2190,YR_033,"Ab Na Kahaun Toy Maiya, Maiya Maiya Maiya",33,6,,64,1
+2191,YR_034,"Abahin Bado Karu Maiya, Maiya Meri Maiya",34,6,,66,1
+2192,YR_035,"Sochati Man Man Maiya, Maiya Maiya Maiya",35,6,,67,1
+2193,YR_036,"Mati Bandhe Mohi Maiya, Maiya Maiya Maiya",36,6,,69,1
+2194,YR_037,"Bandhe Mati Ukhal Maiya, Maiya Maiya Maiya",37,6,,71,1
+2195,YR_038,"Tore Sang Khelun Nahin Kanha, Kanha Kanha Kanha",38,6,,74,1
+2196,YR_039,"Tu Nahin Mori Maiya, Maiya Maiya Maiya",39,6,,76,1
+2197,YR_040,"Nij Ghar Chori Kar Kanha, Kanha Kanha Kanha",40,6,,77,1
+2198,YR_041,"Sunu Re Kanhaiya Kah Maiya, Maiya Maiya Maiya",41,6,,79,1
+2199,YR_042,"Kanha Sam Mam Kanha, Kanha Mero Kanha",42,6,,81,1
+2200,YR_043,"Natwari Chhavi Pyari, Pyari Pyari Pyari",43,6,,83,1
+2201,YR_044,"Vari Banvari Par Vari, Vari Vari Vari",44,6,,85,1
+2202,YR_045,"Ati Hvai Gaee Ab Maiya, Maiya Maiya Maiya",45,6,,87,1
+2203,YR_046,"It Ko To Aana Tuk Kanha, Kanha Kanha Kanha",46,6,,90,1
+2204,YR_047,"Kahe Chit Chora Mora Kanha, Kanha Kanha Kanha",47,6,,92,1
+2205,YR_048,"Kaiso Hai Kanhaiya Tero Maiya, Maiya Maiya Maiya",48,6,,93,1
+2206,YR_049,"Kou Sakhi Kanha Dhig Ja Na, Ja Na Ja Na Ja Na",49,6,,95,1
+2207,YR_050,"Chalahu Ant Kahun Maiya, Maiya Maiya Maiya",50,6,,97,1
+2208,YR_051,Chanchal Chal Hat Taju Anchal Pat,51,6,,99,1
+2209,YR_052,Ja Ja Bhari Paai Toson Yari Karike Langar,52,6,,101,1
+2210,YR_053,"Jaane Na Anaari Rati Naari, Naari Naari Naari",53,6,,103,1
+2211,YR_054,"Jane Ka Kai Gayo Kanha, Kanha Kanha Kanha",54,6,,104,1
+2212,YR_055,"Ja Re Ja Re Kanua Kare, Kare Kare Kare",55,6,,106,1
+2213,YR_056,"Tu Ati Bhori Maiya, Maiya Meri Maiya",56,6,,108,1
+2214,YR_057,Teri Yari Mein Main Maari Gayi Banvari,57,6,,110,1
+2215,YR_058,"Dhani Banvari Tori Yari, Yari Yari Yari",58,6,,111,1
+2216,YR_059,Na Ri Jane Yari Vari Vari Banvari,59,6,,113,1
+2217,YR_060,Main To Luti Gayi Luti Gayi Hay Daiya,60,6,,115,1
+2218,YR_061,"Morihun Sunu Tuk Maiya, Maiya Maiya Maiya",61,6,,117,1
+2219,YR_062,"Ye As Guzari Maiya, Maiya Meri Maiya",62,6,,119,1
+2220,YR_063,"Lakhi Na Jaat Chhavi Kanha, Kanha Kanha Kanha",63,6,,121,1
+2221,YR_064,Sakhi Kai Gayo Bantaadhara Yaar,64,6,,123,1
+2222,YR_065,"Hain As Gwalini Maiya, Maiya Maiya Maiya",65,6,,125,1
+2223,YR_066,"Ati Gudh Tatva Radha, Nahi Jaan Shruti Hun Radha",66,6,,128,1
+2224,YR_067,"Karu Sumiran Man Radhe, Radhe Radhe Radhe",67,6,,129,1
+2225,YR_068,"Gavo Gun Gan Radha, Dhyavo Chhavinidhi Radha",68,6,,131,1
+2226,YR_069,"Gavo Sab Hilimili Radhe, Radhe Radhe Radhe",69,6,,132,1
+2227,YR_070,"Tu Hi Meri Radha, Main Bhi Teri Radha",70,6,,133,1
+2228,YR_071,"Chhin Chhin Bhaj Man Radhe, Radhe Radhe Radhe",71,6,,135,1
+2229,YR_072,"Radha Sam Hain Radha, Jehi Harihun Aradha",72,6,,137,1
+2230,YR_073,"Hain Premsudha Radha, Hain Roopsudha Radha",73,6,,138,1
+2231,YR_074,"Ati Bhori Bhari Meri Pyari, Pyari Pyari Pyari",74,6,,139,1
+2232,YR_075,"Anupamey Shri Radhe, Radhe Radhe Radhe",75,6,,142,1
+2233,YR_076,"As Sukumari Pyari, Pyari Pyari Pyari",76,6,,144,1
+2234,YR_077,"Meri Barsane Vari Pyari, Pyari Meri Pyari",77,6,,145,1
+2235,YR_078,"Roop Roop Ras Radhe, Radhe Radhe Radhe",78,6,,147,1
+2236,YR_079,"Bhori Bhari Pyari, Pyari Pyari Pyari, Pyari Pyari Pyari",79,6,,148,1
+2237,YR_080,"Ati Pyari Chhavi Pyari, Pyari Pyari Pyari",80,6,,150,1
+2238,YR_081,"Nathwari Par Vari, Vari Vari Vari",81,6,,152,1
+2239,YR_082,"Vari Banvari Lakhi Pyari, Pyari Pyari Pyari",82,6,,155,1
+2240,YR_083,"Apani Or Lakhu Radhe, Radhe Meri Radhe",83,6,,156,1
+2241,YR_084,"Aa Maa Nij Shishu Dhig Shyama, Shyama Meri Shyama",84,6,,158,1
+2242,YR_085,"Chah Bas Brajras Radhe, Radhe Meri Radhe",85,6,,160,1
+2243,YR_086,"Tu Hi Ek Data Radhe, Radhe Radhe Radhe",86,6,,162,1
+2244,YR_087,"Tu Hi Meri Tu Hi Meri Radhe, Radhe Radhe Radhe",87,6,,164,1
+2245,YR_088,"Tu Hi To Hai Meri Gati Radhe, Radhe Radhe Radhe",88,6,,166,1
+2246,YR_089,"Tu Hi Data Radhe, Radhe Radhe Radhe",89,6,,167,1
+2247,YR_090,"Teri Hi To Hoon Main Radhe, Radhe Radhe Radhe",90,6,,169,1
+2248,YR_091,"Dosh Sabai Mam Shyama, Shyama Shyama Shyama",91,6,,170,1
+2249,YR_092,"Mahal Tahal De Radhe, Radhe Radhe Radhe",92,6,,172,1
+2250,YR_093,"Meri Thakurani Rani Radhe, Radhe Radhe Radhe",93,6,,174,1
+2251,YR_094,"Mo Sam Patit Na Radhe, Radhe Radhe Radhe",94,6,,176,1
+2252,YR_095,"Var De Var De Radhe, Radhe Radhe Radhe",95,6,,177,1
+2253,YR_096,"Shyam Piyat Ras Radhe, Radhe Radhe Radhe",96,6,,180,1
+2254,YR_097,"Sunu Sunu Sunu Maa Shyama, Shyama Shyama Shyama",97,6,,181,1
+2255,YR_098,"Hari Lai Gayo Soi, Mam Pran Sakhi",98,6,,183,1
+2256,YR_099,Sunu Anhoni Honi Bhaee Aju Sakhi,99,6,,185,1
+2257,YR_100,"Hod Pari Piy Pyari, Pyari Pyari Pyari",100,6,,186,1
+2258,SKD_001,Neelmani Tanu Lakhi Gayi Balihar,1,11,,4,1
+2259,SKD_002,Anupam Neelo Tanu Sarkar,2,11,,6,1
+2260,SKD_003,Shyam Mukh Chhavi Lakhi Gayi Balihar,3,11,,8,1
+2261,SKD_004,Shyam Sir Mukut Latak Balihar,4,11,,10,1
+2262,SKD_005,Shyam Ju Ke Gol Kapol Nihar,5,11,,12,1
+2263,SKD_006,Shyam Ko Bhal Vishal Nihar,6,11,,14,1
+2264,SKD_007,Neelmani Nainan Par Balihar,7,11,,18,1
+2265,SKD_008,Shyam Ke Kandhe Sughar Nihar,8,11,,20,1
+2266,SKD_009,Neelmani Neeli Bhujan Nihar,9,11,,22,1
+2267,SKD_010,Neelmani Vakshahsthal Balihar,10,11,,24,1
+2268,SKD_011,Neelmani Charan Kamal Balihar,11,11,,26,1
+2269,SKD_012,Shyam Mein Aath Sugandhi Batay,12,11,,28,1
+2270,SRT_001,Hamari Gaur Varani Sarkar,1,12,,4,1
+2271,SRT_002,"Chhabili Chhabi, Lakhi Chhabi Mani Haar",2,12,,6,1
+2272,SRT_003,"Kishori Ju Ki, Adbhut, Chhavi Balihar",3,12,,8,1
+2273,SRT_004,Panchamani Mandit Bhanudular,4,12,,10,1
+2274,SRT_005,Chaturi Panch Gaur Sarkar,5,12,,12,1
+2275,SRT_006,"Kishori Ju Ki, Chhavi Lakhi Gaee Balihar",6,12,,14,1
+2276,SRT_007,"Shyama Ju Hain, Saat Sindhu Ki Saar",7,12,,16,1
+2277,SRT_008,Kishori Tanu Duti Par Duti Balihar,8,12,,18,1
+2278,SRT_009,Kishori Sir Shishaphul Balihar,9,12,,20,1
+2279,SRT_010,Shyama Ju Ke Shri Mukh Par Balihar,10,12,,22,1
+2280,SRT_011,Kishori Ju Ko Ikatak Lakh Rijhvar,11,12,,24,1
+2281,SRT_012,"Gaur Tanu, Chidanand Balihar",12,12,,26,1
+2282,SRT_013,"Shyama Ju Ki, Chhavi Par Chhavi Balihar",13,12,,28,1
+2283,RGG_001,Radha Govind Geet,1,9,,1,1
+2284,SSG_001,Shyama Shyam Geet,1,10,,1,1
+2285,BS_001,Bhakti Shatak,1,8,,1,1
+2286,SKT_001,Shri Kripalu Trayodashi,1,13,,1,1
+2287,MISC_001,Aaj Biraj Mein Hori Re Rasiya,1,16,,1,1
+2288,MISC_002,Aja Radhe Aaj Radhe,2,16,,1,1
+2289,MISC_003,Aju Aa Jao Nandkumar,3,16,,1,1
+2290,MISC_004,Shri Radha Chalisa,4,16,,1,1
+2291,MISC_005,Ab Makhan Ki Chori Chhod,5,16,,1,1
+2292,MISC_006,"Radhe Radhe Govind Govind Radhe, Mero Jeevandhan Govind Radhe",6,16,,1,1
+2293,MISC_007,Aiso Man Hoy Uthai Lehu Kaniya,7,16,,1,1
+2294,MISC_008,Allah Ne Diya Hai,8,16,,1,1
+2295,MISC_009,Amma Ji Chhathi,9,16,,1,1
+2296,MISC_010,Maine Suni Badhai Aaj Bhagvati Vare Ki,10,16,,1,1
+2297,MISC_011,"Badhai, Ram Kripalu Prakat Bhae",11,16,,1,1
+2298,MISC_012,Bhakti Dham Vari Par Vari Vari Vari Vari,12,16,,1,1
+2299,MISC_013,Radhe Radhe Radhe Radhe Radhe Radhe Radhe,13,16,,1,1
+2300,MISC_014,Braj Bhar Men Dhoom,14,16,,1,1
+2301,MISC_015,Braj Ke Savaiya,15,16,,1,1
+2302,MISC_016,Braj Rajdhani Maharani Radherani,16,16,,1,1
+2303,MISC_017,Chale Gaye Mathura Mere Ghanshyam,17,16,,1,1
+2304,MISC_018,Darabar Hazaron Dekhe Hain,18,16,,1,1
+2305,MISC_019,Dhagad Dhagad Dhagad Jvalal,19,16,,1,1
+2306,MISC_020,Dhula Makho Re,20,16,,1,1
+2307,MISC_021,Raghuraj Kahein Yaduraj Kahein,21,16,,1,1
+2308,MISC_022,Divya Holi Ras Dhara Dj,22,16,,1,1
+2309,MISC_023,Do Maiya Do Bapan Aisa Kaun Kanhaiya,23,16,,1,1
+2310,MISC_024,Gaurango Sundaram Sachi Nandan Sundaram,24,16,,1,1
+2311,MISC_025,Give Me Divine Love,25,16,,1,1
+2312,MISC_026,Govind Govind Radhe Radhe,26,16,,1,1
+2313,MISC_027,Hare Ram Chaupai,27,16,,1,1
+2314,MISC_028,Hori Khelen Sadguru Sarkar,28,16,,1,1
+2315,MISC_029,"Hori Kheli Na Jaae, Nainan Men Pichakaari Daee",29,16,,1,1
+2316,MISC_030,Piy Radhe Shri Radhe Radhe Radhe Piya Piya,30,16,,1,1
+2317,MISC_031,Janam Din Amar Rahe Tera,31,16,,1,1
+2318,MISC_032,Joi Shri Radha,32,16,,1,1
+2319,MISC_033,Kanha Topai Kaun Duhave Gaiya,33,16,,1,1
+2320,MISC_034,Kadamb Tare Aa Jaiyo,34,16,,1,1
+2321,MISC_035,Kripalu Balika Shikshanalay ( Guitar ),35,16,,1,1
+2322,MISC_036,Kripalu Balika Shikshanalay ( Mandolin ),36,16,,1,1
+2323,MISC_037,Likhan Vaaliya Tu Hoke Dayal Likh De,37,16,,1,1
+2324,MISC_038,Maharani Hun Ki Maharani Radharani,38,16,,1,1
+2325,MISC_039,Mam Pran Shyama Shyam,39,16,,1,1
+2326,MISC_040,Man Bhul Mat Jaiyo Radhe Rani Ke Charan,40,16,,1,1
+2327,MISC_041,Mere Ghagre Mein Ghunghru Lagaai De,41,16,,1,1
+2328,MISC_042,Mere Raghunandan Mere Raghunandan,42,16,,1,1
+2329,MISC_043,Meri Rasiya Ke Sang Yari,43,16,,1,1
+2330,MISC_044,"Meri Shri Vrishbhanudulari, Piy Pyari Barsane Vari",44,16,,1,1
+2331,MISC_045,Meri Sukumari Bhori Bhaari,45,16,,1,1
+2332,MISC_046,Mero Nandnandan Banavari,46,16,,1,1
+2333,MISC_047,Mero Radharaman Giridhari,47,16,,1,1
+2334,MISC_048,Mool Dhyan Guru Roop Hai,48,16,,1,1
+2335,MISC_049,Mujhe Raas Aa Gaya Hai,49,16,,1,1
+2336,MISC_050,Naam Lete Hi Musal Sal,50,16,,1,1
+2337,MISC_051,Neku Aage Aa Kyon Bhage Kanua Kare,51,16,,1,1
+2338,MISC_052,Guru Kirtan Mix,52,16,,1,1
+2339,MISC_053,Pyari Pyari Bhori Bhari Meri Barsane Vari,53,16,,1,1
+2340,MISC_054,Pyari Pyari Bhori Bhari Pyari Pyari Meri Barsane Vari,54,16,,1,1
+2341,MISC_055,Radhe Pyari Pyari Bhanudulari,55,16,,1,1
+2342,MISC_056,Shri Radha Madhav Shri Radha,56,16,,1,1
+2343,MISC_057,Radhe Albeli Sarkar Rate Ja Radhe Radhe,57,16,,1,1
+2344,MISC_058,"Radhe Radhe Govind Govind Radhe, Hari Bimukhan Sanga Baikuntha Na De",58,16,,1,1
+2345,MISC_059,Raja Ranchhod Maaro,59,16,,1,1
+2346,MISC_060,Ramcharitmanas Chaupaiyan,60,16,,1,1
+2347,MISC_061,Rasik Jan Suman Barsao,61,16,,1,1
+2348,MISC_062,"Reciting Shloks, Lalit Lavang Lata Parishilan",62,16,,1,1
+2349,MISC_063,Shri Ganesh Lambodar Aadi Poojya Deva,63,16,,1,1
+2350,MISC_064,Shri Krishna Naam Ras Dhara Dj 1,64,16,,1,1
+2351,MISC_065,Shri Krishna Naam Ras Dhara Dj 2,65,16,,1,1
+2352,MISC_066,Shri Radhe Naam Ras Dhara Dj,66,16,,1,1
+2353,MISC_067,Shri Sadguru Naam Ras Dhara Dj,67,16,,1,1
+2354,MISC_068,Shyam Rasiya Mere Man Basiya,68,16,,1,1
+2355,MISC_069,Teri Meharbani Ka,69,16,,1,1
+2356,MISC_070,Tujhsa Kripalu Nahin Govind Radhe,70,16,,1,1
+2357,MISC_071,Wari Rangeeli Mahalwari,71,16,,1,1
+2358,MISC_072,Vinay Geet,72,16,,1,1
+2359,MISC_073,Introduction,73,16,,1,1
+2360,MISC_074,Shri Ramchandra Kripalu Bhaju Man,74,16,,1,1
+2361,MISC_075,Bhaju Man Radhe,75,16,,1,1
+2362,MISC_076,Govardhan Parikrama Kirtan,76,16,,1,1
+2363,MISC_077,Holi Kirtans,77,16,,1,1
+2364,MISC_078,He Maa Padma! He Jagdamba!,78,16,,1,1
+2365,MISC_079,Kripa Karo He Kripalu Guruvar - Guru Vandana,79,16,,1,1
+2366,MISC_080,Shri Maharaj Ji's Charan Stuti   Jai Kamal Komal Sundaram,80,16,,1,1
+2367,MISC_081,"Meri Pranan Pyari, Gahvar Van Vari, Jaki Manuhari Karein Banvari ",81,16,,1,1
+2368,MISC_082,Achyutam Keshavam,82,16,,1,1
+2369,MISC_083,Meri Rasna Bole Hari Hari,83,16,,1,1
+2370,MISC_084,Jyot Se Jyot Jagado Ram ,84,16,,1,1
+2371,MISC_085,Jai Radhe Radhe Radhe Jai Giridhar Gopala,85,16,,1,1
+2372,MISC_086,Radhe Radhe Radhe Shyam Govind Radhe Shyam,86,16,,1,1
+2373,MISC_087,Meri Bhori Bhari Radhe,87,16,,1,1
+2374,MISC_088,Radharani Radharani Radharani Radharani,88,16,,1,1
+2375,MISC_089,Radhe Radhe Gokul Ke Pyare Radhe,89,16,,1,1
+2376,MISC_090,Joi Nandnandan Soi Vrindavan,90,16,,1,1
+2377,MISC_091,Aju Hari Aye Vidur Ghar Pavna,91,16,,1,1
+2378,MISC_092,Aao Aao Radhe,92,16,,1,1
+2379,MISC_093,Bhaj Govindam Bhaj Govindam Govindam Bhaj Mudh Mate,93,16,,1,1
+2380,MISC_094,Naam Rakh Kar Sabmein Apni,94,16,,1,1
+2381,MISC_095,Radhe Radhe Govind Govind Radhe - Radha Meri Thakurani Main To Radha Ki Diwani,95,16,,1,1
+2382,MISC_096,Radhe Radhe Govind Govind Radhe - Radherani Binu Rah Govind Aadhe,96,16,,1,1
+2383,MISC_097,Jai Jai Shyama Jai Jai Shyam Jai Jai Braj Jai Jai Brajbham,97,16,,1,1
+2384,MISC_098,Hamari Radhe Ju,98,16,,1,1
+2385,MISC_099,Mere Nandnandan Mere Nandnandan,99,16,,1,1
+2386,NS_001,"Mero Gopala, Mero Nandlala",1,15,,1,1
+2387,NS_002,Bhajo Radhe Govind Govind Radhe,2,15,,1,1
+2388,NS_003,Bhajo Raghupati Raghav Raja Ram,3,15,,1,1
+2389,NS_004,Radhe Radhe Govind Bolo Re,4,15,,1,1
+2390,NS_005,Gaur Bhajo Gaur Bhajo Gaur Gun Dham,5,15,,1,1
+2391,NS_006,Gopal Radhe Krishna Govind Govind,6,15,,1,1
+2392,NS_007,Gopijan Jeevan Dhana,7,15,,1,1
+2393,NS_008,Govind Gokul Ayo,8,15,,1,1
+2394,NS_009,Govind Govind Gopal Radhe Krishna,9,15,,1,1
+2395,NS_010,Govind Jai Jai Gopal Jai Jai,10,15,,1,1
+2396,NS_011,Govind Radhe,11,15,,1,1
+2397,NS_012,Guruvar Aru Gopal,12,15,,1,1
+2398,NS_013,Jai Jai Gopala Gopala Radha Vallabh Gopala,13,15,,1,1
+2399,NS_014,Jai Jai Kripalu He Bhagwan,14,15,,1,1
+2400,NS_015,Jai Jai Nand Baba Jai Jai Yashumati Mai,15,15,,1,1
+2401,NS_016,"Jai Radhe Radhe, Jai Radhe Radhe Radhe",16,15,,1,1
+2402,NS_017,Jai Siya Ram Jai Jai Hanuman,17,15,,1,1
+2403,NS_018,"Jai Vallabh Vitthal Giridhari, Yamuna Ji Ki Balihari",18,15,,1,1
+2404,NS_019,Jai Ho Mere Guruvar,19,15,,1,1
+2405,NS_020,Jai Radhe Krishna Radhe Jai Radhe Krishna Radhe,20,15,,1,1
+2406,NS_021,Jai Radhe Radhe Radhe Jai Jai Jai Shri Radhe,21,15,,1,1
+2407,NS_022,"Radhe Govind, Govind Radhe",22,15,,1,1
+2408,NS_023,Keshav Madhav Govind Bol Re,23,15,,1,1
+2409,NS_024,Krishna Govind Govind Gopala,24,15,,1,1
+2410,NS_025,Krishna Kanhaiya Bua Ji Ke Bhaiya,25,15,,1,1
+2411,NS_026,Maa Bhagvati Ghar Bajat Badhai,26,15,,1,1
+2412,NS_027,Meri Pyari Braj Ras Barsane Vari,27,15,,1,1
+2413,NS_028,Meri Radherani Meri Radherani,28,15,,1,1
+2414,NS_029,Meri Sita Maa Meri Sita Maa,29,15,,1,1
+2415,NS_030,Mero Radhe Govind,30,15,,1,1
+2416,NS_031,Mukund Madhav Govind Bol,31,15,,1,1
+2417,NS_032,Radha Radha Radha Radha Radha Radha,32,15,,1,1
+2418,NS_033,Radha Vallabh Radha Vallabh Radha Vallabh,33,15,,1,1
+2419,NS_034,Radhe Govinda Bhajo,34,15,,1,1
+2420,NS_035,Radhe Govinda Radhe Govinda,35,15,,1,1
+2421,NS_036,Radhe Radhe Govinda Radhe Radhe Radhe Radhe Govinda,36,15,,1,1
+2422,NS_037,Radhe Radhe Jai Shri Radhe,37,15,,1,1
+2423,NS_038,Radhe Radhe Radhe Barsane Vari Radhe,38,15,,1,1
+2424,NS_039,Radhe Radhe Radhe Govinda,39,15,,1,1
+2425,NS_040,Radhe Radhe Radhe Jai Jai Jai Shri Radhe,40,15,,1,1
+2426,NS_041,Radhe Rani Ki Jai Maharani Ki Jai,41,15,,1,1
+2427,NS_042,Radherani Radherani Radherani Radhe Radhe Radherani,42,15,,1,1
+2428,NS_043,Shri Krishna Chaitanya Prabhu Nityananda,43,15,,1,1
+2429,NS_044,Shri Radhe Radhe Govind Govind Radhe,44,15,,1,1
+2430,NS_045,"Hari Bol Hari Bol, Bol Re",45,15,,1,1
+2431,NS_046,Ram Ram Ram Ram Ram Sita Sita Sita Sita Ram,46,15,,1,1
+2432,NS_047,Jai Siyaram Jai Jai Siyaram,47,15,,1,1
+2433,NS_048,Mere Guruvar Mere Giridhar ,48,15,,1,1
+2434,NS_049,"Bhaju Radhe Govind, Bhaju Radhe Govind",49,15,,1,1
+2435,NS_050,Radhe Govind Radhe,50,15,,1,1
+2436,NS_051,Radhe Govinda Radhe Radhe Radhe Govinda ,51,15,,1,1
+2437,NS_052,Radhe Radhe Radhe Jai Jai Jai Shri Radhe,52,15,,1,1
+2438,NS_053,Radhe Radhe Radhe Radhe Radhe Radhe Shri Radhe,53,15,,1,1
+2439,NS_054, Jagannath Jagannath Jagannath Jagannath,54,15,,1,1

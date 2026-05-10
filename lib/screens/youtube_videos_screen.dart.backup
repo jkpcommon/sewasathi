@@ -1,0 +1,394 @@
+import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
+import '../models/youtube_video_model.dart';
+import '../services/youtube_video_service.dart';
+
+class YoutubeVideosScreen extends StatefulWidget {
+  const YoutubeVideosScreen({super.key});
+
+  @override
+  State<YoutubeVideosScreen> createState() => _YoutubeVideosScreenState();
+}
+
+class _YoutubeVideosScreenState extends State<YoutubeVideosScreen> {
+  late Future<List<YoutubeVideoModel>> futureVideos;
+  List<YoutubeVideoModel> allVideos = [];
+  List<YoutubeVideoModel> filteredVideos = [];
+  final TextEditingController searchController = TextEditingController();
+  bool isLoading = true;
+
+  @override
+  void initState() {
+    super.initState();
+    debugPrint('🎬 YoutubeVideosScreen: initState called');
+    futureVideos = YoutubeVideoService.fetchVideos(perPage: 50);
+    futureVideos
+        .then((videos) {
+          debugPrint(
+            '🎬 YoutubeVideosScreen: Received ${videos.length} videos from service',
+          );
+          setState(() {
+            allVideos = videos;
+            filteredVideos = videos;
+            isLoading = false;
+            debugPrint(
+              '🎬 YoutubeVideosScreen: State updated - allVideos.length: ${allVideos.length}',
+            );
+          });
+        })
+        .catchError((error) {
+          debugPrint('❌ YoutubeVideosScreen: Error loading videos: $error');
+          setState(() {
+            isLoading = false;
+          });
+        });
+    searchController.addListener(_filterVideos);
+  }
+
+  void _filterVideos() {
+    final query = searchController.text.toLowerCase();
+    setState(() {
+      if (query.isEmpty) {
+        filteredVideos = allVideos;
+      } else {
+        filteredVideos =
+            allVideos
+                .where(
+                  (video) =>
+                      video.title.toLowerCase().contains(query) ||
+                      (video.channelName?.toLowerCase().contains(query) ??
+                          false),
+                )
+                .toList();
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    searchController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _openYouTubeVideo(YoutubeVideoModel video) async {
+    final Uri url = Uri.parse(video.url);
+    if (await canLaunchUrl(url)) {
+      await launchUrl(url, mode: LaunchMode.externalApplication);
+    } else {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Could not open video: ${video.url}')),
+        );
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('YouTube Videos'),
+        backgroundColor: Colors.red,
+        foregroundColor: Colors.white,
+        elevation: 0,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.refresh),
+            onPressed: () {
+              setState(() {
+                isLoading = true;
+                futureVideos = YoutubeVideoService.fetchVideos(perPage: 50);
+                futureVideos.then((videos) {
+                  setState(() {
+                    allVideos = videos;
+                    filteredVideos = videos;
+                    isLoading = false;
+                  });
+                });
+              });
+            },
+          ),
+        ],
+      ),
+      body: Column(
+        children: [
+          // Search bar
+          Padding(
+            padding: const EdgeInsets.all(12.0),
+            child: TextField(
+              controller: searchController,
+              decoration: InputDecoration(
+                hintText: 'Search videos...',
+                prefixIcon: const Icon(Icons.search),
+                suffixIcon:
+                    searchController.text.isNotEmpty
+                        ? IconButton(
+                          icon: const Icon(Icons.clear),
+                          onPressed: () {
+                            searchController.clear();
+                            _filterVideos();
+                          },
+                        )
+                        : null,
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                filled: true,
+                fillColor: Colors.grey[100],
+              ),
+              onChanged: (_) {
+                setState(() {});
+              },
+            ),
+          ),
+
+          // Video count
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16.0),
+            child: Text(
+              filteredVideos.isEmpty
+                  ? 'No videos found'
+                  : '${filteredVideos.length} video${filteredVideos.length == 1 ? '' : 's'}',
+              style: TextStyle(
+                fontSize: 14,
+                color: Colors.grey[600],
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+          ),
+
+          // Video list
+          Expanded(
+            child:
+                isLoading
+                    ? const Center(child: CircularProgressIndicator())
+                    : filteredVideos.isEmpty
+                    ? Center(
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Icon(
+                            Icons.ondemand_video,
+                            size: 64,
+                            color: Colors.grey[300],
+                          ),
+                          const SizedBox(height: 16),
+                          Text(
+                            searchController.text.isEmpty
+                                ? 'No videos available'
+                                : 'No videos match your search',
+                            style: TextStyle(
+                              fontSize: 16,
+                              color: Colors.grey[500],
+                            ),
+                          ),
+                        ],
+                      ),
+                    )
+                    : GridView.builder(
+                      padding: const EdgeInsets.all(6),
+                      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: _getGridColumns(context),
+                        childAspectRatio: 2.0,
+                        mainAxisSpacing: 10,
+                        crossAxisSpacing: 3,
+                      ),
+                      itemCount: filteredVideos.length,
+                      itemBuilder: (context, index) {
+                        return YoutubeVideoTile(
+                          video: filteredVideos[index],
+                          onTap: () => _openYouTubeVideo(filteredVideos[index]),
+                        );
+                      },
+                    ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  int _getGridColumns(BuildContext context) {
+    final width = MediaQuery.of(context).size.width;
+    // Desktop: 5 columns (1800+), 4 columns (1400+), 3 columns (900+)
+    // Mobile: 2 columns (600+), 1 column (small)
+    if (width > 1800) {
+      return 5;
+    } else if (width > 1400) {
+      return 4;
+    } else if (width > 900) {
+      return 3;
+    } else if (width > 600) {
+      return 2;
+    } else {
+      return 1;
+    }
+  }
+}
+
+class YoutubeVideoTile extends StatelessWidget {
+  final YoutubeVideoModel video;
+  final VoidCallback onTap;
+
+  const YoutubeVideoTile({super.key, required this.video, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      margin: const EdgeInsets.all(0),
+      elevation: 2,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(8),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // Thumbnail
+            Stack(
+              children: [
+                ClipRRect(
+                  borderRadius: const BorderRadius.vertical(
+                    top: Radius.circular(8),
+                  ),
+                  child: Image.network(
+                    video.thumbnail,
+                    height: 120,
+                    width: double.infinity,
+                    fit: BoxFit.cover,
+                    errorBuilder: (context, error, stackTrace) {
+                      return Container(
+                        height: 120,
+                        color: Colors.grey[300],
+                        child: const Center(
+                          child: Icon(
+                            Icons.image_not_supported,
+                            size: 40,
+                            color: Colors.grey,
+                          ),
+                        ),
+                      );
+                    },
+                    loadingBuilder: (context, child, loadingProgress) {
+                      if (loadingProgress == null) return child;
+                      return Container(
+                        height: 120,
+                        color: Colors.grey[200],
+                        child: const Center(child: CircularProgressIndicator()),
+                      );
+                    },
+                  ),
+                ),
+                // Play button overlay
+                Positioned.fill(
+                  child: Center(
+                    child: Container(
+                      width: 48,
+                      height: 48,
+                      decoration: BoxDecoration(
+                        color: Colors.red.withOpacity(0.9),
+                        shape: BoxShape.circle,
+                      ),
+                      child: const Icon(
+                        Icons.play_arrow,
+                        color: Colors.white,
+                        size: 24,
+                      ),
+                    ),
+                  ),
+                ),
+                // Duration badge
+                if (video.duration != null)
+                  Positioned(
+                    bottom: 8,
+                    right: 8,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 4,
+                        vertical: 2,
+                      ),
+                      decoration: BoxDecoration(
+                        color: Colors.black87,
+                        borderRadius: BorderRadius.circular(3),
+                      ),
+                      child: Text(
+                        video.formattedDuration,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 10,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+
+            // Video info
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  // Title
+                  Text(
+                    video.title,
+                    style: const TextStyle(
+                      fontSize: 12,
+                      fontWeight: FontWeight.w600,
+                      color: Colors.black87,
+                    ),
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+
+                  const SizedBox(height: 4),
+
+                  // Channel name only
+                  if (video.channelName != null)
+                    Text(
+                      video.channelName!,
+                      style: TextStyle(
+                        fontSize: 10,
+                        color: Colors.grey[600],
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  String _formatDate(DateTime date) {
+    final now = DateTime.now();
+    final difference = now.difference(date);
+
+    if (difference.inDays == 0) {
+      return 'Today';
+    } else if (difference.inDays == 1) {
+      return 'Yesterday';
+    } else if (difference.inDays < 7) {
+      return '${difference.inDays}d ago';
+    } else if (difference.inDays < 30) {
+      return '${(difference.inDays / 7).floor()}w ago';
+    } else if (difference.inDays < 365) {
+      return '${(difference.inDays / 30).floor()}m ago';
+    } else {
+      return '${(difference.inDays / 365).floor()}y ago';
+    }
+  }
+
+  String _formatViewCount(int count) {
+    if (count >= 1000000) {
+      return '${(count / 1000000).toStringAsFixed(1)}M';
+    } else if (count >= 1000) {
+      return '${(count / 1000).toStringAsFixed(1)}K';
+    } else {
+      return count.toString();
+    }
+  }
+}

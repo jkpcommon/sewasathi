@@ -1,0 +1,150 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+lib/.env
+
+# Python virtual environments
+.venv/
+venv/
+
+# Local release bundles and archives
+*.apk
+*.aab
+*.ipa
+*.exe
+*.zip
+KN_Manager_Release/
+KN_Manager_Standalone/
+installer/
+
+# Local backups, caches, tools, and logs
+backup/
+cmdline-tools/
+nuget.exe
+stderr.txt
+stdout.txt
+run_output.txt
+response.json
+app_error.log
+flutter_*.log
+prod_config_check.log
+verification_run.log
+build_output.txt
+build_apk_log.txt
+buildlog.txt
+full_output.txt
+import_lyrics_log.txt
+backend_deploy.log
+
+# Local screenshots and shortcuts
+*.lnk
+*.png
+*.jpeg
+*.jpg
+
+# Server and deployment state
+backend.zip
+backend/storage/
+backend/bootstrap/cache/*.php
+backend/database.sqlite
+
+# Local admin, import, verification, and deployment helpers
+analyze_*.py
+check_*.py
+cleanup_all.py
+clear_cache_and_test.py
+create_app_icons_guru.py
+create_icons.py
+create_ios_icons.py
+db_manage_*.py
+db_query.py
+debug_api.py
+delete_sankirtan_data.py
+deploy_*.py
+deploy_taskcontroller.php
+diagnose_db.py
+extract_*.py
+fetch_youtube_videos.py
+fix_*.py
+import_*.py
+import_*.php
+query_*.py
+recreate_table.py
+search_jev.py
+show_keertan_sample.py
+test_api.py
+test_db_connection.php
+test_detail_endpoint.py
+test_task_creation.py
+verify_*.py
+
+# Backend local maintenance scripts
+backend/analyze_*.php
+backend/check_*.php
+backend/convert_excel_to_csv.py
+backend/debug_*.php
+backend/fetch_*.py
+backend/fix_*.php
+backend/import*.php
+backend/insert_*.php
+backend/list_all_tables.php
+backend/manage_users.php
+backend/quick_check.php
+backend/search_*.php
+backend/setup_test_data.php
+backend/simple_import.php
+backend/test_*.php
+backend/update_channel_names.php
+backend/verify_*.php

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "323282470746",
+    "project_id": "sewasathi-785a6",
+    "storage_bucket": "sewasathi-785a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323282470746:android:d53bda4130b891bd78d563",
+        "android_client_info": {
+          "package_name": "jkp.sewasathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvtWqHfpp4-EX7YtJn6nevbmZhZ-sWdA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
